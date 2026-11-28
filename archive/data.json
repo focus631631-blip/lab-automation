@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-08-20",
-  "pmid": "42613553",
-  "title": "A Translational Paradigm for Univentricular Heart Disease: Single-Stage Neonatal Repair with Adaptive Control of Cavopulmonary Flow.",
-  "doi": "10.1007/s13239-026-00856-8",
-  "source": "PubMed",
-  "journal": "Cardiovasc Eng Technol",
-  "rank": "中科院医学4区(心脏和心血管系统4区/工程：生物医学4区) · IF 2.4 · JCR Q2",
-  "country": "São Paulo",
-  "institution": "Dante Pazzanese Institute of Cardiology",
-  "corr_author": "Duarte Junior PC",
-  "corr_email": "paulo.duarte@dantepazzanese.org.br",
-  "summary": "- 研究目的：提出并验证一种单期新生儿手术策略，通过组织工程血管移植物和差动流量控制阀实现腔肺血流的渐进调节，以替代传统三阶段姑息手术。\n- 核心发现/数据：窗孔直径从14 mm逐渐减小至0 mm时，静脉血流从以右心房分流为主逐步转为以肺灌注为主；全身静脉压随窗孔缩小从4.2 mmHg升至10.6 mmHg。窗孔直径在5–6 mm区间时，肺灌注与右心房分流达到平衡，对应中间型腔肺血流状态，证明该概念在血流动力学上可行。\n- 临床启示：该策略有望避免传统分期手术带来的多次住院和累积风险，为未来个体化、实验性及转化研究提供基础，可能改变单心室心脏病的外科治疗范式。",
-  "abstract": "Univentricular heart defects remain one of the greatest challenges in pediatric cardiovascular surgery. Although well-established, the traditional approach consisting of three serial palliative procedures (Norwood, Glenn, and Fontan) entails cumulative risks, repeated hospitalizations, high healthcare costs, and significant psychosocial impact. This study proposes a single-stage neonatal surgical strategy integrating a tissue-engineered vascular graft and a differential flow control valve to enable adaptive and gradual modulation of cavopulmonary flow, avoiding abrupt physiological transitions. To evaluate the hemodynamic feasibility of the proposed concept, a three-dimensional computational fluid dynamics model was developed and analyzed under controlled flow conditions. A three-dimensional model of the total cavopulmonary connection was developed to evaluate the hemodynamic feasibility of the surgical proposal. The fenestration diameter was reduced from 14 to 0 mm, representing progressive hemodynamic conditions. Computational fluid dynamics simulations were conducted under standardized physiological conditions, with neonatal pulmonary vascular resistance represented by porous zones. Flow distributions, pressure gradients, and hemodynamic equilibrium points were evaluated. Progressive reduction of fenestration diameter from 14 to 0 mm promoted gradual redistribution of venous flow from predominant right atrial diversion to predominant pulmonary perfusion. Systemic venous pressure increased from 4.2 to 10.6 mmHg as fenestration diameter decreased. An intermediate functional range between 5 and 6 mm provided a balanced distribution between pulmonary perfusion and right atrial diversion, consistent with an intermediate cavopulmonary flow condition. Within the assumptions of this proof-of-concept computational model, the proposed strategy demonstrated hemodynamic feasibility for progressive cavopulmonary flow modulation. By integrating tissue engineering, adaptive flow control, and computational modeling, the proposed concept provides a foundation for future patient-specific, experimental, and translational investigations in the treatment of univentricular heart defects."
- },
- {
-  "date": "2026-08-20",
   "pmid": "42613491",
   "title": "16S rRNA Gene Sequencing Analysis and Caspase-3 Expression by Propolis Ameliorated Oxaliplatin-Induced Toxicity in Female Rattus norvegicus Pre- and During Pregnancy.",
   "doi": "10.1007/s12011-026-05292-2",
@@ -14998,5 +14983,20 @@
   "corr_email": "",
   "summary": "- 研究目的：评估合并唐氏综合征的先天性巨结肠患者行拖出术的诊断时间线",
   "abstract": "The association of Hirschsprung disease (HSCR) with Down Syndrome (DS) is well recognized. Patients with both HSCR and DS have higher rates of enterocolitis and postoperative complications, poorer functional outcome and increased mortality. Specific data concerning the early clinical course and diagnostic workup of coexisting HSCR and DS is limited. The aim of this study was to assess the diagnostic timeline, surgical management, and early postoperative outcomes in patients with HSCR and coexisting DS. This retrospective study collected data for all patients with HSCR that had undergone pull-through in Sweden from 1st of July 2013 to 30th of June 2023. Patients with DS were compared to patients without DS regarding diagnostics, surgical treatment, unplanned procedures under general anesthesia or readmissions within 90 days after pull-through, and complications (Clavien-Madadi grade ≥3) up to 30 days after pull-through. A total of 188 patients were included from four treating centers, of which 16 (8.5%) had DS. Comparing patients with DS to those with HSCR alone showed no significant differences in age at biopsy (median 9 vs. 4 days), need for re-biopsy (6.3 vs. 22.7%), age at diagnosis (median 22 vs. 28 days), preoperative stoma rates (6.3 vs 20.3%), or time from diagnosis to pull-through (median 25 vs. 32.5 days). Surgical method did not vary between groups. Patients with DS had significantly more unplanned readmissions within 90 days post-pull through (6/16 (37.5%) vs. 26/172 (15.1%); p=0.034), however, severe complications within 30 days (12.5 vs. 7.6%), HAEC rates (18.8 vs. 16.3%) and unplanned procedures within 90 days (18.8 vs. 14%) did not differ. The most common indication for readmission among DS patients was bowel or outlet obstruction (n=3), while among non-DS patients, HAEC and bowel or outlet obstruction were equally common (n=9 each). Within this retrospective, nationwide cohort, patients with DS undergoing pull-through for HSCR experienced significantly more unplanned readmissions within 90 days, but were otherwise comparable to non-DS patients in early postoperative outcomes. No evidence of delayed diagnosis or treatment was identified, although the small DS cohort warrants cautious interpretation."
+ },
+ {
+  "date": "2026-11-28",
+  "pmid": "43106126",
+  "title": "Quadratus lumborum block for omphalophlebectomy in neonatal foals: A pilot study.",
+  "doi": "10.1002/evj.70371",
+  "source": "PubMed",
+  "journal": "Equine Vet J",
+  "rank": "中科院农林科学2区(兽医学1区) · IF 2.4 · JCR Q2",
+  "country": "西班牙",
+  "institution": "Veterinary Teaching Hospital",
+  "corr_author": "Granados MDM",
+  "corr_email": "",
+  "summary": "- 研究目的：评估腰方肌（QL）阻滞在行脐静脉切除术的马驹中的可行性和镇痛有效性。\n- 核心发现/数据：在3具马驹尸体上描述QL区超声解剖，染料注射后沿QL与腰大肌之间纵向扩散，累及最后2对胸神经、前3–4对腰神经及交感干（Th17–L3）。临床2只马驹接受双侧超声引导QL阻滞，每侧0.5 mL/kg 0.2%利多卡因（总剂量2 mg/kg），术中仅在闭合时需有限补救镇痛，恢复平稳，术后1只马驹需额外镇痛。样本量小。\n- 临床启示：QL阻滞在马驹中可行，可为脐部手术提供围术期镇痛并减少补救镇痛需求，但其临床疗效和安全性仍需进一步评估。",
+  "abstract": "Perioperative analgesia is essential in foals undergoing umbilical surgery, yet evidence on the use of regional techniques in this population is scarce. The quadratus lumborum (QL) block has been described successfully in multiple species. To date, no clinical data exist regarding its use in foals. To evaluate the feasibility and efficacy of the QL block in foals undergoing omphalophlebectomy. Preliminary cadaveric evaluation followed by prospective observational clinical study. Ultrasonographic anatomy of the QL region was described in three foals. The ultrasound transducer was positioned caudal and parallel to the last rib. Bilateral injections of methylene blue: lidocaine 2% (1:1) were performed at the level of L1 with the needle advanced in-plane from ventro-lateral to dorso-medial. Dissection was carried out to assess dye distribution. In the clinical phase, two foals undergoing abdominal surgery received bilateral ultrasound-guided QL blocks using 0.5 mL/kg of 0.2% lidocaine (2 mg/kg total dose) per hemiabdomen. Anaesthesia was monitored intraoperatively, and rescue analgesia was given if mean arterial pressure increased >20% from baseline. Post-operatively, methadone was administered if EQUUS-FAP FOAL scores ≥4. The QL muscle was identified ventral to the transverse processes and adjacent to the psoas muscle, with ventral branches of the thoracic and lumbar nerves running between them. Ultrasound examination consistently visualised the QL and psoas muscles. Dye injection spread longitudinally between the QL and psoas muscles, involving the last two thoracic and first three to four lumbar nerves and the sympathetic trunk (Th17-L3). Intraoperatively, both foals required limited rescue analgesia during closure, and recoveries were smooth. Postoperatively, one foal required additional analgesia. Small sample size. The QL block was feasible in foals and provided perioperative analgesia for these procedures with minimal rescue analgesia required. Further evaluation of clinical efficacy and safety is warranted."
  }
 ]
