@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-08-27",
-  "pmid": "42650017",
-  "title": "Detection of Low Levels of DNAJB1::PRKACA Fusion KinaseRequires the Utilization of Sensitive Assays and CarefulMethodological Planning. Reply to Palaz et al. Independent Multi-Cohort RNA-Seq Analysis Does Not Support Recurrent DNAJB1::PRKACA Fusion in Hepatoblastoma or Biliary Atresia. Comment on \"Fleifil et al. DNAJB1-PKAc Kinase Is Expressed in Young Patients with Pediatric Liver Cancers and Enhances Carcinogenic Pathways. ",
-  "doi": "10.3390/cancers18162706",
-  "source": "PubMed",
-  "journal": "Cancers (Basel)",
-  "rank": "中科院医学3区(肿瘤学3区) · IF 4.8 · JCR Q2",
-  "country": "美国",
-  "institution": "Cincinnati Children's Hospital Medical Center",
-  "corr_author": "Timchenko N",
-  "corr_email": "",
-  "summary": "- 研究目的：回应Palaz等人的质疑，证实DNAJB1::PRKACA融合激酶确实存在于部分肝母细胞瘤（HBL）和胆道闭锁（BA）患者中，并强调检测低水平融合需要敏感方法和周密设计。\n- 核心发现/数据：在约70%的HBL样本中检测到不同水平的DNAJB1::PRKACA表达，其中15–20%融合阳性样本的表达水平与纤维板层肝细胞癌（FLC）相当，其余水平较低；通过RT-PCR产物Sanger测序，在多个HBL和3个BA样本中均确认存在与FLC相同的DNAJB1::PRKACA融合转录本。Palaz等人使用Arriba分析RNA-Seq数据未检出该融合，提示该方法对低水平融合不敏感，尤其当样本与融合阴性HBL混合时。\n- 临床启示：诊断或研究HBL/BA中的DNAJB1::PRKACA融合时，需采用免疫分析、RT-PCR测序等高灵敏方法，并以FLC作为对照，对每个患者进行个体化分析，避免漏检低水平融合事件。",
-  "abstract": "In 2024, we published a paper which described the identification of the fusion DNAJB1::PRKACA kinase in young patients with aggressive hepatoblastoma (HBL) and with biliary atresia (BA). In our study, we used sensitive molecular and cellular techniques and found that about 70% of our analyzed HBL samples showed varying levels of DNAJB1::PRKACA expression. In total, 15-20% of those fusion-positive HBL samples had DNAJB1::PRKACA levels comparable to those observed in FLC, whereas the remaining samples exhibited lower kinase levels. Palaz et al. analyzed five HBL datasets and one BA RNA-Seq dataset with Arriba and found no DNAJB1::PRKACA fusion transcript. Based on their analysis, the authors concluded that DNAJB1::PRKACA is not expressed in HBL patients. They further stated that the identification of DNAJB1::PRKACA fusion in either HBL or BA requires orthogonal molecular validation to confirm the fusion event at the DNA or RNA level. Therefore, we conducted Sanger sequencing on RT-PCR products from several fusion-positive HBL samples and three BA samples. Both HBL and BA cases showed the presence of the DNAJB1::PRKACA fusion transcript, identical to that detected in FLC. These results verify that DNAJB1::PRKACA is present in some HBL and BA patients, as has already been demonstrated using sensitive molecular and cellular techniques. Arriba analysis of current RNA-Seq data may not be sensitive enough for detecting low DNAJB1::PRKACA levels in HBL cases, especially if they are mixed with fusion-negative HBL specimens. Thus, we found that several independent methods, such as immunoanalysis and RT-PCR sequencing, effectively detect DNAJB1::PRKACA in HBL and BA cases. Our study also highlights that detecting low levels of DNAJB1::PRKACA requires individual analysis of HBL and BA patients within the same study, using FLC as the control."
- },
- {
-  "date": "2026-08-27",
   "pmid": "42659616",
   "title": "Impact of additional myocardial perfusion on renal function after neonatal arch repair.",
   "doi": "10.1177/02676591261485069",
@@ -14998,5 +14983,20 @@
   "corr_email": "",
   "summary": "- 研究目的：比较单期与多期修复肛门直肠畸形后的伤口相关并发症及长期功能结局，重点关注伤口灌注、裂开和血管愈合动态。\n- 核心发现/数据：共纳入19项研究、1,972例患者；单期修复的伤口裂开风险显著高于多期修复（OR 3.31，95% CI 1.90-5.79）。单期修复的手术部位感染率和长期功能结局与多期手术相当，但可减少多次手术负担，同时使会阴组织暴露于粪便污染和潜在微血管应激。\n- 临床启示：新生儿重建手术中应重视组织灌注、静脉引流和局部张力，采用保留血管完整性、减少张力并保护手术区域的技术，以优化术后愈合并降低伤口裂开风险。",
   "abstract": "Anorectal malformations (ARMs) are managed using either single-stage or multistage surgical repair. However, concerns persist regarding wound-related complications and long-term functional outcomes, which remain inconsistently reported across surgical approaches. To compare wound-related complications and long-term functional outcomes following single-stage versus multistage repair of ARMs, with emphasis on wound perfusion, dehiscence, and vascular healing dynamics. A systematic review and meta-analysis were conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines and registered in the International Prospective Register of Systematic Reviews (PROSPERO; CRD420251006245). PubMed and the Cochrane Central Register of Controlled Trials (CENTRAL) were searched for studies published between 2000 and 2024 comparing single-stage and staged ARM repair in neonates and infants. Outcomes included wound dehiscence, surgical site infection (SSI), stenosis, prolapse, redo surgery, constipation, soiling, and voluntary bowel movements. Pooled odds ratios (ORs) with 95% confidence intervals (CIs) were calculated using a random-effects model. Study quality was assessed using the Methodological Index for Non-Randomized Studies (MINORS). Nineteen studies involving 1,972 patients were included. Single-stage repair was associated with a significantly higher risk of wound dehiscence (OR 3.31; 95% CI 1.90-5.79;  Single-stage repair provides comparable infection rates and long-term functional outcomes to multistage surgery but carries an increased risk of wound dehiscence. Optimizing tissue perfusion and minimizing tension are essential to improve outcomes. This study highlights the important role of vascular and wound-healing mechanisms in determining outcomes after anorectal malformation (ARM) repair. While single-stage surgery reduces the burden of multiple procedures, it exposes perineal tissues to fecal contamination and potential microvascular stress, which may increase the risk of wound complications.An understanding of tissue perfusion, venous drainage, and local tissue tension is critical during neonatal reconstructive surgery. Incorporating techniques that preserve vascular integrity, minimize tension, and protect the surgical site can help optimize postoperative healing and reduce the risk of wound dehiscence."
+ },
+ {
+  "date": "2026-12-05",
+  "pmid": "43130999",
+  "title": "Bifidobacterium longum Subspecies infantis and Retinopathy of Prematurity Severity.",
+  "doi": "10.1001/jamaophthalmol.2026.5495",
+  "source": "PubMed",
+  "journal": "JAMA Ophthalmol",
+  "rank": "中科院医学1区(眼科学1区) · IF 10.5 · JCR Q1",
+  "country": "Portland",
+  "institution": "Casey Eye Institute",
+  "corr_author": "Young BK",
+  "corr_email": "",
+  "summary": "- 研究目的：评估补充长双歧杆菌婴儿亚种与极低出生体重儿早产儿视网膜病变严重程度之间的关联。\n- 核心发现/数据：所提供的摘要仅说明本研究为队列研究，未报告样本量、效应值（如OR/RR）或ROP严重程度的具体结果数据。因此无法从该摘要判断补充与ROP严重程度是否存在关联及其强度。\n- 临床启示：当前摘要信息不足以支持临床实践改变；需待完整结果明确获益与安全性后，再考虑是否将特定益生菌用于极低出生体重儿ROP风险干预。",
+  "abstract": "This cohort study evaluates the association between Bifidobacterium longum subspecies infantis supplementation and severity of retinopathy of prematurity in very low-birth-weight infants."
  }
 ]
