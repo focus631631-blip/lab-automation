@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-08-27",
-  "pmid": "42645606",
-  "title": "Robotic redo surgery in hirschsprung disease: results, considerations and perspectives.",
-  "doi": "10.1007/s00383-026-06604-2",
-  "source": "PubMed",
-  "journal": "Pediatr Surg Int",
-  "rank": "中科院医学3区(儿科3区/外科3区) · IF 1.8 · JCR Q2",
-  "country": "Alessandria",
-  "institution": "Umberto Bosio Center for Digestive Diseases",
-  "corr_author": "Forlini V",
-  "corr_email": "valeforlini01@gmail.com",
-  "summary": "- 研究目的：评估机器人辅助再次手术在先天性巨结肠（HSCR）中的可行性、安全性与有效性，并与腹腔镜及开放再次手术比较。\n- 核心发现/数据：共完成16例机器人再次拖出术、3例直肠残端 pouch 切除及2例 Miles 样手术，术中无并发症，术后重大并发症（Clavien≥III）为13%（拖出术组），直肠 pouch 切除及 Miles 样手术组无重大并发症且控便功能优。机器人 vs 腹腔镜 vs 开放再次拖出术的术中并发症分别为0%、10%、40%（p=0.40, p=0.05），术后并发症分别为19%、40%、40%（p=0.40, p=0.50），机器人组与腹腔镜组控便功能相当。\n- 临床启示：机器人再次手术在HSCR中安全有效，尤其适用于盆腔解剖困难病例，但需更多数据进一步证实。",
-  "abstract": "Redo surgery in Hirschsprung disease(HSCR) can be very challenging. Historically, open surgery has been regarded as the preferred approach for complex redo procedures. Aim of the study is to present a single-center experience with Robotic Redo surgery in HSCR. A retrospective cohort study was conducted. Charts of all HSCR patients previously subjected to pull-trough(P-T) that underwent Robotic Redo Surgery(Redo P-T, Redundant Rectal Pouch Excision and Miles-like procedure) in our Center between 2017 and 2025 were reviewed. The Primary objective is to state feasibility, safeness and effectiveness of Robotic Redo Surgery in HSCR. A secondary objective is to compare safety and effectiveness of Robotic Redo P-T with Laparoscopic and Open Redo P-T. 16 Robotic Redo P-T, 3 Redundant Rectal Pouch Excisions and 2 Miles-like procedures were performed. Overall, no intraoperative complications were registered and post-operative major complication rate (Clavien Madadi > = III) was acceptable (13% of Robotic Redo P-T procedures, none in the Rectal Pouch Excision and Miles-like groups). Continence was optimal for the latter two procedures and, in accordance with the literature, suboptimal for Redo P-T(excellent-good in 64% of patients). When comparing Robotic Redo P-T(n:16) VS Laparoscopic(n:10) and VS Open Redo P-T(n:5), intra-operative complications were respectively 0, 10% and 40%(p:0.40, p:0.05) and post-operative complications were 19%, 40% and 40%(p:0.40, p:0.50). Continence was comparable for robotic and laparoscopy. Robotic redo surgery in HSCR is feasible, safe and effective. Robotic surgery qualities can be particularly advantageous in case of potential challenging pelvic dissection. More data are required to confirm our results."
- },
- {
-  "date": "2026-08-27",
-  "pmid": "42645574",
-  "title": "Machine learning-based prediction model for postoperative blood transfusion in pediatric patients with Hirschsprung's disease.",
-  "doi": "10.1007/s00383-026-06594-1",
-  "source": "PubMed",
-  "journal": "Pediatr Surg Int",
-  "rank": "中科院医学3区(儿科3区/外科3区) · IF 1.8 · JCR Q2",
-  "country": "中国",
-  "institution": "Capital Institute of Pediatrics",
-  "corr_author": "Li Q",
-  "corr_email": "35036091@qq.com",
-  "summary": "- 研究目的：建立并验证基于机器学习的小儿先天性巨结肠（HD）术后输血风险预测模型。\n- 核心发现/数据：共纳入889例患儿，术后输血发生率为17.4%（155例）；LASSO筛选出5项关键预测因子（血红蛋白、HD分型、红细胞计数、凝血酶原时间、总蛋白）；支持向量机（SVM）模型表现最佳，测试集AUC为0.8361，准确率77.15%，敏感度76.60%，特异度77.27%，阴性预测值93.92%；血红蛋白为最重要预测因子。\n- 临床启示：该模型可辅助围术期决策，尤其有助于识别低风险患儿，减少不必要的交叉配血；临床应用前需进行外部多中心验证。",
-  "abstract": "Children undergoing Hirschsprung's disease (HD) surgery are at risk of postoperative transfusion, which may cause complications and increase resource use. Current decisions are often empirical and lack individualized prediction tools. We retrospectively analyzed 889 pediatric patients who underwent HD corrective surgery at a tertiary center (2015-2025). Postoperative transfusion was defined as ≥ 0.5 units of packed red blood cells within 72 h after surgery. Forty-seven preoperative variables were collected; least absolute shrinkage and selection operator (LASSO) regression identified key predictors. Seven machine learning models, including support vector machine (SVM), were developed and evaluated by AUC, sensitivity, specificity, calibration, and decision curve analysis (DCA). Model interpretability was assessed using SHAP analysis. Of 889 patients, 155 (17.4%) required postoperative transfusion, while intraoperative transfusions were rare. LASSO selected five predictors: hemoglobin, HD classification, red blood cell count, prothrombin time, and total protein. The SVM model achieved the best performance in testing cohort (AUC 0.8361; accuracy 77.15%; sensitivity 76.60%; specificity 77.27%; negative predictive value 93.92%). Calibration and DCA supported good reliability and clinical net benefit. Hemoglobin was the most influential predictor. We developed an interpretable preoperative machine learning model for predicting transfusion risk after HD surgery in children. The SVM model demonstrated good discrimination and may assist in perioperative planning, particularly for identifying low-risk patients who may not require routine crossmatching. External multi-center validation is needed before clinical implementation."
- },
- {
-  "date": "2026-08-27",
   "pmid": "42650017",
   "title": "Detection of Low Levels of DNAJB1::PRKACA Fusion KinaseRequires the Utilization of Sensitive Assays and CarefulMethodological Planning. Reply to Palaz et al. Independent Multi-Cohort RNA-Seq Analysis Does Not Support Recurrent DNAJB1::PRKACA Fusion in Hepatoblastoma or Biliary Atresia. Comment on \"Fleifil et al. DNAJB1-PKAc Kinase Is Expressed in Young Patients with Pediatric Liver Cancers and Enhances Carcinogenic Pathways. ",
   "doi": "10.3390/cancers18162706",
@@ -14998,5 +14968,35 @@
   "corr_email": "",
   "summary": "- 研究目的：总结儿童先天性肺畸形急性及复杂表现的诊断陷阱、围产期与出生后多模态影像、手术时机、手术策略及长期结局。\n- 核心发现/数据：本叙述性综述检索2000年1月至2026年4月PubMed/MEDLINE、Embase、Web of Science Core Collection和Scopus中关于CPAM、肺隔离症、先天性肺叶气肿",
   "abstract": "Congenital lung malformations are heterogeneous developmental anomalies that are increasingly detected prenatally, but a subset presents with life-threatening respiratory, infective, hemorrhagic, or vascular complications. Acute presentations can mimic common pediatric thoracic emergencies and complicate diagnosis and surgical timing. This narrative review summarizes diagnostic pitfalls, perinatal and postnatal imaging, surgical timing, operative strategy, and long-term outcomes. PubMed/MEDLINE, Embase, Web of Science Core Collection, and Scopus were searched from January 2000 through April 2026 for literature on congenital pulmonary airway malformation (CPAM), pulmonary sequestration, congenital lobar emphysema or overinflation, bronchogenic cysts, and hybrid lesions in pediatric populations. Peer-reviewed reviews, consensus statements, observational studies, case series, and clinically informative case reports were narratively synthesized around clinical decision points. Acute presentations include neonatal respiratory failure, mediastinal shift, pneumothorax or tension physiology, infection or empyema-like disease, hemothorax, vascular torsion with necrosis, and tumor-like mimics. Prenatal ultrasonography helps stratify perinatal risk, while chest radiography, computed tomography (CT) and CT angiography (CTA), Doppler ultrasound, and magnetic resonance imaging (MRI) define postnatal anatomy, vascular supply, and tissue viability. Management can be organized into emergency, early elective, delayed elective, or structured surveillance pathways. Thoracoscopy is preferred in many stable patients, whereas open surgery remains important when rapid exposure or vascular control is required. A physiology-first, imaging-guided, and individualized approach can support timely diagnosis and safe surgical decision-making. Prospective multicenter studies are needed to refine operative-timing thresholds and long-term functional follow-up."
+ },
+ {
+  "date": "2026-12-05",
+  "pmid": "43138949",
+  "title": "Long-term breastfeeding duration in neonates undergoing frenotomy: a Danish prospective cohort study.",
+  "doi": "10.1016/j.ijporl.2026.113098",
+  "source": "PubMed",
+  "journal": "Int J Pediatr Otorhinolaryngol",
+  "rank": "中科院医学4区(耳鼻喉科学4区/儿科4区) · IF 1.6 · JCR Q2",
+  "country": "Hvidovre",
+  "institution": "Copenhagen University Hospital Hvidovre",
+  "corr_author": "Skaaning D",
+  "corr_email": "diana.skaaning@regionh.dk",
+  "summary": "- 研究目的：评估接受舌系带切开术的新生儿长期母乳喂养持续时间及结局。\n- 核心发现/数据：100名健康足月疑似舌系带过短婴儿中97例行舌系带切开术；入组时纯母乳喂养率89%，4月龄78%，6月龄39%，6月龄部分母乳喂养43%，仅18%完全停止母乳。停止母乳最常见原因为添加半固体食物（54%）；未接受术后护理者纯母乳喂养持续时间更长（p=0.02）。多数转诊来自医疗专业人员，23%为自我转诊。\n- 临床启示：舌系带过短婴儿多在母乳喂养停止前接受手术，6月龄母乳喂养率较高提示舌系带切开术未对母乳喂养结局产生负面影响，但无法确定因果。临床应个体化评估手术指征并关注术后护理，同时需进一步开展大队列和对照试验。",
+  "abstract": "Exclusive breastfeeding is recommended for the first six months of life, but ankyloglossia may impede successful breastfeeding and lead to the surgical procedure frenotomy. There is limited evidence on long-term breastfeeding outcomes following frenotomy, and diagnostic and management practices vary considerably. In this prospective cohort study, 100 healthy, term-born infants suspected of ankyloglossia were recruited from three Danish clinical settings and followed until six months of age. Data were collected at inclusion, after assessment by an ear, nose, and throat specialist, and again at 4 and 6 months of age via structured interviews. The primary outcome was breastfeeding duration. When, why, and by whom tongue-tie was suspected, the number of frenotomies, whether aftercare exercises were performed, and the reasons for breastfeeding cessation were recorded. Of the 100 infants enrolled, 97 underwent frenotomy. At inclusion, 89% were exclusively breastfed; at 4 and 6 months, the exclusive breastfeeding rates were 78% and 39%, respectively. Partial breastfeeding continued in 43% at six months, and only 18% had ceased breastfeeding entirely. The leading reason for cessation was the introduction of semi-solid foods (54%). Infants who did not receive post-frenotomy aftercare had a longer duration of exclusive breastfeeding (p = 0.02). The majority of referrals were made by healthcare professionals, but 23% were self-referred. Nearly all infants with ankyloglossia received frenotomy, often before breastfeeding cessation. Breastfeeding rates remained high at six months, suggesting frenotomy did not negatively impact breastfeeding outcomes. However, causality cannot be established. Further cohort and large-scale, controlled trials are warranted."
+ },
+ {
+  "date": "2026-12-05",
+  "pmid": "42112665",
+  "title": "Vascular and Wound-Healing Implications of Single-Stage Versus Multistage Repair of Anorectal Malformations: A Systematic Review and Meta-Analysis.",
+  "doi": "10.1080/08941939.2026.2666959",
+  "source": "PubMed",
+  "journal": "J Invest Surg",
+  "rank": "",
+  "country": "中国",
+  "institution": "The Affiliated Hospital of Changchun University of Traditional Chinese Medicine",
+  "corr_author": "Zhao J",
+  "corr_email": "",
+  "summary": "- 研究目的：比较单期与多期修复肛门直肠畸形后的伤口相关并发症及长期功能结局，重点关注伤口灌注、裂开和血管愈合动态。\n- 核心发现/数据：共纳入19项研究、1,972例患者；单期修复的伤口裂开风险显著高于多期修复（OR 3.31，95% CI 1.90-5.79）。单期修复的手术部位感染率和长期功能结局与多期手术相当，但可减少多次手术负担，同时使会阴组织暴露于粪便污染和潜在微血管应激。\n- 临床启示：新生儿重建手术中应重视组织灌注、静脉引流和局部张力，采用保留血管完整性、减少张力并保护手术区域的技术，以优化术后愈合并降低伤口裂开风险。",
+  "abstract": "Anorectal malformations (ARMs) are managed using either single-stage or multistage surgical repair. However, concerns persist regarding wound-related complications and long-term functional outcomes, which remain inconsistently reported across surgical approaches. To compare wound-related complications and long-term functional outcomes following single-stage versus multistage repair of ARMs, with emphasis on wound perfusion, dehiscence, and vascular healing dynamics. A systematic review and meta-analysis were conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines and registered in the International Prospective Register of Systematic Reviews (PROSPERO; CRD420251006245). PubMed and the Cochrane Central Register of Controlled Trials (CENTRAL) were searched for studies published between 2000 and 2024 comparing single-stage and staged ARM repair in neonates and infants. Outcomes included wound dehiscence, surgical site infection (SSI), stenosis, prolapse, redo surgery, constipation, soiling, and voluntary bowel movements. Pooled odds ratios (ORs) with 95% confidence intervals (CIs) were calculated using a random-effects model. Study quality was assessed using the Methodological Index for Non-Randomized Studies (MINORS). Nineteen studies involving 1,972 patients were included. Single-stage repair was associated with a significantly higher risk of wound dehiscence (OR 3.31; 95% CI 1.90-5.79;  Single-stage repair provides comparable infection rates and long-term functional outcomes to multistage surgery but carries an increased risk of wound dehiscence. Optimizing tissue perfusion and minimizing tension are essential to improve outcomes. This study highlights the important role of vascular and wound-healing mechanisms in determining outcomes after anorectal malformation (ARM) repair. While single-stage surgery reduces the burden of multiple procedures, it exposes perineal tissues to fecal contamination and potential microvascular stress, which may increase the risk of wound complications.An understanding of tissue perfusion, venous drainage, and local tissue tension is critical during neonatal reconstructive surgery. Incorporating techniques that preserve vascular integrity, minimize tension, and protect the surgical site can help optimize postoperative healing and reduce the risk of wound dehiscence."
  }
 ]
