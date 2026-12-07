@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-08-28",
-  "pmid": "42662841",
-  "title": "Accelerated Conservative Management of Severe Congenital Knee Hyperextension in a Low-Resource Setting: A Case Report.",
-  "doi": "10.2147/IMCRJ.S608712",
-  "source": "PubMed",
-  "journal": "Int Med Case Rep J",
-  "rank": "中科院医学4区(医学：内科4区) · IF 0.7",
-  "country": "Somaliland",
-  "institution": "School of Medicine and Surgery",
-  "corr_author": "Aye AD",
-  "corr_email": "",
-  "summary": "- 研究目的：报告在资源有限环境下，对严重先天性膝关节过伸（Leveuf I/II型）新生儿采用加速保守治疗的成功经验。\n- 核心发现/数据：一名1日龄女性新生儿接受为期14天的两阶段连续石膏固定联合针对性物理治疗，3周内畸形完全矫正、功能完全恢复；3个月随访显示关节稳定性持久且运动发育达年龄相应水平。\n- 临床启示：早期、个体化的加速保守治疗可作为手术或长期矫形器治疗的廉价有效替代方案，尤其适用于骨科资源匮乏地区。",
-  "abstract": "Congenital knee hyperextension (CKH), or congenital genu recurvatum, is a rare orthopedic anomaly in neonates that requires prompt intervention to prevent long-term disability. This case report presents the successful non-surgical management of a one-day-old female neonate presenting with severe unilateral CKH (Leveuf Type I/II) in a resource-limited setting. The novelty of this case lies in the application of an accelerated, two-stage serial casting protocol spanning just 14 days, followed by targeted physiotherapy. This approach resulted in the complete resolution of the deformity and full functional recovery within three weeks. Clinical follow-up at 3 months confirmed durable joint stability and age-appropriate motor development. This case highlights the efficacy of early, tailored conservative intervention, offering a cost-effective alternative to surgical management or prolonged orthotic therapy in settings where advanced orthopedic resources are scarce."
- },
- {
-  "date": "2026-08-28",
-  "pmid": "42662268",
-  "title": "Mandibular Fracture in A 12-Hour-Old Neonate: Successful Conservative Management With Excellent Long-Term Functional and Craniofacial Growth Outcomes.",
-  "doi": "10.1002/ccr3.73415",
-  "source": "PubMed",
-  "journal": "Clin Case Rep",
-  "rank": "中科院医学4区(医学：内科4区) · IF 0.6",
-  "country": "Faculty of Health Sciences University of Nairobi Nairobi Kenya",
-  "institution": "Faculty of Health Sciences University of Nairobi Nairobi Kenya",
-  "corr_author": "Kabutu J",
-  "corr_email": "",
-  "summary": "- 研究目的：报告一例出生12小时新生儿下颌骨骨折经保守治疗成功，并评估其长期功能与颅面生长结局。\n\n- 核心发现/数据：新生儿下颌骨骨折极为罕见，本例通过及时保守治疗及解剖复位获得成功；尽管存在与分娩相关的严重颌面创伤，新生儿下颌骨显示出显著再生能力，长期随访至成年期，下颌生长、咬合、功能及面部美观均保持良好。\n\n- 临床启示：对新生儿下颌骨骨折，保守治疗可有效替代手术干预，且能保障远期颅面发育与功能恢复。",
-  "abstract": "Neonatal mandibular fractures are exceptionally rare but can be successfully managed with timely conservative treatment and anatomical reduction. Despite severe birth-related maxillofacial trauma, the neonatal mandible demonstrates remarkable regenerative capacity, allowing excellent long-term mandibular growth, occlusion, function, and facial aesthetics into adulthood."
- },
- {
-  "date": "2026-08-28",
   "pmid": "42662107",
   "title": "Quantification of Infant Distress Across Serial Clubfoot Casting Visits: A Prospective Pilot Study.",
   "doi": "10.1177/24730114261471169",
@@ -14998,5 +14968,35 @@
   "corr_email": "",
   "summary": "- 研究目的：通过肠道上皮内淋巴细胞转录组分析，探索并预测先天性巨结肠相关性小肠结肠炎（HAEC）的免疫学机制。\n- 核心发现/数据：研究纳入6例HAEC、6例无小肠结肠炎的HSCR和4例儿科对照，发现HAEC vs HSCR、HAEC vs 对照、HSCR vs 对照分别有1、3、12个转录本显著差异表达，另有15个基因达边界显著性（q≤0.10），并包含既往与炎症性肠病相关的基因。PIP5K1A呈HAEC特异性表达改变，SPINK4在HAEC中较单纯HSCR失调更强；HAEC以免疫和炎症通路激活为特征，而单纯HSCR总体呈通路抑制。3例HAEC和3例HSCR的PBMC分析显示，在p≤0.05的转录本中log2倍变化方向一致率为76.3%，提示血液可能作为较无创的替代样本但尚需验证。\n- 临床启示：HAEC与其他肠道炎症性疾病可能共享炎症遗传背景，为其分子机制和潜在生物标志物研究提供了依据。外周血转录组有望用于无创评估HAEC风险或炎症状态，但需进一步验证后方可应用于临床。",
   "abstract": "Hirschsprung's disease (HSCR) is a congenital gut malformation caused by the absence of enteric innervation. One of its most severe complications is Hirschsprung-associated enterocolitis (HAEC), a potentially lethal condition with an incidence of approximately 20%. Despite its clinical relevance, the biological mechanisms underlying HAEC remain poorly understood and its onset is difficult to predict. We performed a transcriptome analysis on IntraEpithelial Lymphocytes (IELs) from gut resections of 6 HAEC patients, 6 HSCR patients without enterocolitis (HSCR), and 4 pediatric controls (CTRL). One, three, and twelve transcripts were significantly over- or under-expressed in HAEC vs. HSCR, HAEC vs. CTRL, and HSCR vs. CTRL, respectively, in addition to 15 genes that showed borderline significance (q ≤ 0.10). These differentially expressed genes included genes previously implicated in inflammatory bowel diseases. Several transcripts were specifically associated with HAEC, showing unique expression levels compared to both HSCR and controls (PIP5K1A), or stronger dysregulation than in HSCR alone (SPINK4). HAEC was characterized by distinct pathways and activation of immune and inflammatory pathways, while HSCR alone showed overall pathway suppression. In addition, the analysis on PBMCs for 3 HAEC and 3 HSCR with available samples showed a consistency rate of 76.3% in the log2 fold-change directions for transcripts with p-values ≤ 0.05, pointing to blood as a less invasive alternative to gut tissue collections that requires future validation. Overall, our findings suggest a shared inflammatory genetic background between HAEC and other gut inflammatory disorders and provide further insight into the molecular mechanisms underlying gut inflammation."
+ },
+ {
+  "date": "2026-12-07",
+  "pmid": "43144882",
+  "title": "Pregnancy in patients after previous resective-reconstructive uterine repair for placenta accreta spectrum disorders.",
+  "doi": "10.1080/14767058.2026.2730538",
+  "source": "PubMed",
+  "journal": "J Matern Fetal Neonatal Med",
+  "rank": "",
+  "country": "俄罗斯",
+  "institution": "Ministry of Health of the Russian Federation",
+  "corr_author": "Kochev D",
+  "corr_email": "",
+  "summary": "- 研究目的：探讨胎盘植入谱系疾病（PAS）患者接受保留器官的子宫切除-重建修复术后再次妊娠的可能性、PAS复发及分娩结局。\n- 核心发现/数据：713例异常胎盘孕妇中检出PAS 266例（37.3%），其中243例（91.4%）接受保留器官手术；该组56例（23.0%）再次妊娠。56例接受子宫重建修复者均获得后续成功妊娠，仅8例发生PAS；两亚组贫血发生率分别为35.4%和62.5%。\n- 临床启示：该原创手术技术可使绝大多数PAS患者保留子宫并实现后续妊娠，但再次妊娠仍需警惕PAS复发、贫血及围产期风险，建议进行多学科孕前和孕期管理。",
+  "abstract": "This study aims to investigate the possibility of subsequent pregnancy, recurrence of PAS, and delivery after the proposed original organ-preserving surgery for placenta accreta spectrum disorders (PAS). Retrospective observational study. Perinatal Center of the Omsk District Clinical Hospital. 713 pregnant women. Analysis is based on absolute and relative frequencies for qualitative and quantitative variables. The first set of data consider previous history, number of uterine scars, depth of placental invasion, volume of blood loss, and method of suturing the uterus. Second set considers two subgroups: subgroup I ( 713 pregnant women with abnormal placentation were delivered. PAS was detected in 266 cases (37.3%); 243 (91.4%) patients with PAS underwent organ-preserving surgery. Out of this group, 56 (23,0%) became pregnant again. Anemia was present in both subgroups, 35.4% in subgroup I, 62.5% in subgroup II. Statistically significant higher volume of blood loss ( Our original technique in PAS allows organ-preserving surgery in 91.4% of cases and subsequent pregnancy without severe complications. 56 patients who underwent reconstructive uterine repair had a subsequent successful pregnancy, only in 8 cases did PAS occur."
+ },
+ {
+  "date": "2026-12-07",
+  "pmid": "43144879",
+  "title": "Occupational heavy metal exposure in blood donors: An overlooked potential risk of transfusion for neonatal and pediatric patients.",
+  "doi": "10.1111/vox.70438",
+  "source": "PubMed",
+  "journal": "Vox Sang",
+  "rank": "中科院医学4区(血液学4区) · IF 1.6 · JCR Q3",
+  "country": "土耳其",
+  "institution": "Transfusion Center",
+  "corr_author": "Uzun B",
+  "corr_email": "",
+  "summary": "- 研究目的：调查金属电镀工人的献血习惯及重金属负荷，评估其对新生儿和儿科受血者的潜在暴露风险。\n- 核心发现/数据：98名金属电镀工人中75.5%有献血史或潜在献血可能；铅暴露队列中位血铅为16.00 μg/dL（IQR 8.50-27.57），显著超过新生儿静脉参考剂量阈值3.1 μg/dL，规律献血者中位达22.70 μg/dL，且不同献血类别间铅水平差异显著（H=6.588，p=0.0371）。镉中位水平为3.20 μg/L（IQR 2.77-3.60），超过新生儿阈值1.80 μg/L；铅水平与年龄（r=0.244，p=0.036）及男性（r=0.260，p=0.026）正相关。暴露工人工作场所金属负荷符合成人工业安全标准，但超过宫内及新生儿输血的计算安全限值。\n- 临床启示：新生儿和儿科输血安全需关注献血者职业性重金属暴露史，应将职业史筛查作为降低脆弱患儿输血暴露风险的重要预防措施。",
+  "abstract": "Although transfusion safety protocols primarily emphasize infectious disease screening, occupational exposure to toxic metals among blood donors is an underestimated concern. This study investigates blood donation patterns and heavy metal burdens in industrial metal-plating workers to assess potential exposure risks for vulnerable neonatal recipients. Survey and biomonitoring data were analyzed from 98 metal-plating workers. Participants were categorized into biomarker-specific exposure cohorts: lead (Pb, n = 74), cadmium (Cd, n = 36), nickel (Ni, n = 28), copper (Cu, n = 28), chromium (Cr, n = 28), cobalt (Co, n = 24), silver (Ag, n = 24), and zinc (Zn, n = 19). Donation habits were classified as regular, irregular/need-based, or non-donor. Continuous variables (median [interquartile range, IQR]) were evaluated using the Kruskal-Wallis H-test and Spearman correlations. Overall, 75.5% of workers reported a donation history or potential. In the lead cohort, median blood lead was 16.00 μg/dL (IQR: 8.50-27.57), significantly exceeding the calculated neonatal intravenous reference dose threshold of 3.1 μg/dL. Lead levels differed significantly across donation categories (H = 6.588, p = 0.0371), with regular donors showing a median of 22.70 μg/dL. Median cadmium was 3.20 μg/L (IQR: 2.77-3.60), surpassing the neonatal threshold of 1.80 μg/L. Lead levels correlated positively with age (r = 0.244, p = 0.036) and male gender (r = 0.260, p = 0.026). Workplace metal burdens in exposed workers comply with adult industrial safety standards but exceed calculated safety limits for intrauterine and neonatal transfusions. Screening donor occupational history represents a crucial preventive measure for pediatric transfusion safety."
  }
 ]
