@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-08-28",
-  "pmid": "42663349",
-  "title": "Endoarch Repair of Ruptured Extra-Anatomic Ascending to Descending Bypass Graft in Hypoplastic Arch With Coarctation.",
-  "doi": "10.1016/j.jaccas.2026.110034",
-  "source": "PubMed",
-  "journal": "JACC Case Rep",
-  "rank": "",
-  "country": "美国",
-  "institution": "Oregon Health and Science University",
-  "corr_author": "Bhamidipati CM",
-  "corr_email": "bhamidip@ohsu.edu",
-  "summary": "- 研究目的：探讨一例新生儿期升主动脉-降主动脉旁路移植术后，因胸部钝性创伤导致移植物破裂合并菌血症的复杂成人先天性心脏病患者的腔内修复治疗策略。\n- 核心发现/数据：36岁女性患者，因胸部钝性创伤导致非移位性骨折刺破主动脉移植物，发生局限性破裂和菌血症；在延迟诊断后出现失代偿，经左胸切口行复杂胸主动脉腔内修复术，联合6周抗生素及保守管理获得安全结局。\n- 临床启示：对于多次胸骨切开、需广泛清创及需终身抗生素抑制的破裂移植物患者，初始腔内治疗是合理选择；成人先天性心脏病患者需高度警惕早期识别，应考虑将腔内修复用于弓部病变。",
-  "abstract": "Hypoplastic arch and residual coarctation are treated with ascending to descending extra-anatomic bypasses and are challenging to manage. A 36-year-old woman with several sternotomies had undergone ascending to descending extra-anatomic bypass as a neonate. She experienced blunt force trauma to her chest, and significant delay in diagnosis led to decompensation. A nondisplaced fracture lacerated the aortic graft and led to a contained rupture and bacteremia. She underwent left thoracotomy and complex thoracic endovascular aortic repair. Six weeks of antibiotics and careful conservative management led to a safe outcome. Management of a ruptured extra-anatomic bypass in the setting of bacteremia with thoracic endovascular aortic repair is controversial. Given multiple prior sternotomies, the degree of required tissue debridement, and anticipated lifelong antibiotic suppression, an initial endovascular approach seemed warranted. Unconventional approaches to complex adult congenital heart disease (ACHD) lesions are necessary to increase longevity and mitigate disease. Patients with ACHD require early recognition with a high index of suspicion. Endovascular repair in ACHD arch pathology should be considered."
- },
- {
-  "date": "2026-08-28",
   "pmid": "42662841",
   "title": "Accelerated Conservative Management of Severe Congenital Knee Hyperextension in a Low-Resource Setting: A Case Report.",
   "doi": "10.2147/IMCRJ.S608712",
@@ -14998,5 +14983,20 @@
   "corr_email": "",
   "summary": "- 研究目的：识别接受玻璃体腔抗血管生成单药治疗的早产儿视网膜病变（ROP）发生再激活的相关风险因素。\n- 核心发现/数据：纳入10项观察性研究、共2007只眼，玻璃体腔抗血管生成单药治疗后ROP再激活的合并发生率为26.6%，平均复发间隔为8.5周。显著风险因素包括较低胎龄（OR 0.71，95% CI 0.61-0.83）、I区病变（OR 3.81，95% CI 1.74-8.34）、多胎妊娠（OR 1.96，95% CI 1.03-3.74）、气管插管（OR 4.31，95% CI 1.96-9.46）及呼吸窘迫（OR 1.97，95% CI 1.39-2.78）。败血症和坏死性小肠结肠炎与再激活无显著关联。\n- 临床启示：对于具有疾病严重程度及围产期并发症相关高危因素的早产儿，应加强治疗后监测并制定个体化随访策略，以及时识别ROP再激活。",
   "abstract": "To identify risk factors associated with retinopathy of prematurity (ROP) reactivation in infants treated with intravitreal anti-angiogenic (AA) monotherapy. A systematic review and meta-analysis (PROSPERO: CDR420251070473) was conducted using PubMed, EMBASE, CENTRAL, and Scopus through May 2025. Studies evaluating risk factors for ROP reactivation after intravitreal AA monotherapy were included. Risk of bias was assessed using the ROBINS-I tool. Of 1024 screened articles, 10 observational studies met the inclusion criteria, encompassing 2007 eyes. The mean gestational age at birth was 27.0 weeks (range, 24.7-30), and the mean birth weight was 929 g (range, 645-1216). The pooled reactivation rate following intravitreal AA monotherapy was 26.6%, with a mean recurrence interval of 8.5 weeks (range, 7.2-18). Meta-analysis identified several significant risk factors for ROP reactivation, including lower gestational age (OR, 0.71; 95% CI, 0.61-0.83), zone I disease (OR, 3.81; 95% CI, 1.74-8.34), multiple gestation (OR, 1.96; 95% CI, 1.03-3.74), endotracheal intubation (OR, 4.31; 95% CI, 1.96-9.46), and respiratory distress (OR, 1.97; 95% CI, 1.39-2.78). Sepsis and necrotizing enterocolitis were not significantly associated with reactivation. Several clinical factors-particularly indicators of disease severity and perinatal morbidity-are associated with ROP reactivation after intravitreal AA monotherapy. Identification of these risk profiles may help refine surveillance strategies and individualized follow-up in premature infants at higher risk of recurrence."
+ },
+ {
+  "date": "2026-12-07",
+  "pmid": "43075811",
+  "title": "Transcriptome Profiling Predicts Immunological Mechanisms in Hirschsprung Associated Enterocolitis.",
+  "doi": "10.1111/cts.70778",
+  "source": "PubMed",
+  "journal": "Clin Transl Sci",
+  "rank": "",
+  "country": "意大利",
+  "institution": "University of Genoa",
+  "corr_author": "Lantieri F",
+  "corr_email": "",
+  "summary": "- 研究目的：通过肠道上皮内淋巴细胞转录组分析，探索并预测先天性巨结肠相关性小肠结肠炎（HAEC）的免疫学机制。\n- 核心发现/数据：研究纳入6例HAEC、6例无小肠结肠炎的HSCR和4例儿科对照，发现HAEC vs HSCR、HAEC vs 对照、HSCR vs 对照分别有1、3、12个转录本显著差异表达，另有15个基因达边界显著性（q≤0.10），并包含既往与炎症性肠病相关的基因。PIP5K1A呈HAEC特异性表达改变，SPINK4在HAEC中较单纯HSCR失调更强；HAEC以免疫和炎症通路激活为特征，而单纯HSCR总体呈通路抑制。3例HAEC和3例HSCR的PBMC分析显示，在p≤0.05的转录本中log2倍变化方向一致率为76.3%，提示血液可能作为较无创的替代样本但尚需验证。\n- 临床启示：HAEC与其他肠道炎症性疾病可能共享炎症遗传背景，为其分子机制和潜在生物标志物研究提供了依据。外周血转录组有望用于无创评估HAEC风险或炎症状态，但需进一步验证后方可应用于临床。",
+  "abstract": "Hirschsprung's disease (HSCR) is a congenital gut malformation caused by the absence of enteric innervation. One of its most severe complications is Hirschsprung-associated enterocolitis (HAEC), a potentially lethal condition with an incidence of approximately 20%. Despite its clinical relevance, the biological mechanisms underlying HAEC remain poorly understood and its onset is difficult to predict. We performed a transcriptome analysis on IntraEpithelial Lymphocytes (IELs) from gut resections of 6 HAEC patients, 6 HSCR patients without enterocolitis (HSCR), and 4 pediatric controls (CTRL). One, three, and twelve transcripts were significantly over- or under-expressed in HAEC vs. HSCR, HAEC vs. CTRL, and HSCR vs. CTRL, respectively, in addition to 15 genes that showed borderline significance (q ≤ 0.10). These differentially expressed genes included genes previously implicated in inflammatory bowel diseases. Several transcripts were specifically associated with HAEC, showing unique expression levels compared to both HSCR and controls (PIP5K1A), or stronger dysregulation than in HSCR alone (SPINK4). HAEC was characterized by distinct pathways and activation of immune and inflammatory pathways, while HSCR alone showed overall pathway suppression. In addition, the analysis on PBMCs for 3 HAEC and 3 HSCR with available samples showed a consistency rate of 76.3% in the log2 fold-change directions for transcripts with p-values ≤ 0.05, pointing to blood as a less invasive alternative to gut tissue collections that requires future validation. Overall, our findings suggest a shared inflammatory genetic background between HAEC and other gut inflammatory disorders and provide further insight into the molecular mechanisms underlying gut inflammation."
  }
 ]
