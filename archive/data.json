@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-08-30",
-  "pmid": "42668976",
-  "title": "Hyperglycemia 72 h before necrotizing enterocolitis onset and mortality among premature and term infants in Kenya.",
-  "doi": "10.7717/peerj.21601",
-  "source": "PubMed",
-  "journal": "PeerJ",
-  "rank": "中科院生物学3区(综合性期刊3区) · IF 2.9 · JCR Q2",
-  "country": "Kenya",
-  "institution": "Thika Level V Hospital",
-  "corr_author": "Migowa A",
-  "corr_email": "",
-  "summary": "- 研究目的：明确早产儿和足月儿在坏死性小肠结肠炎（NEC）发病前72小时的高血糖发生率及其相关临床因素，并探究高血糖与院内死亡风险的关系。\n- 核心发现/数据：在肯尼亚内罗毕Aga Khan大学医院2014—2024年收治的NEC患儿中，发病前72小时高血糖的比例为46.3%；高血糖诊断与院内死亡无显著关联。参与者中20.9%出现院内死亡（原文数据截断，具体分组死亡率未完整呈现）。\n- 临床启示：NEC发病前高血糖较为常见，但不应将其简单视为预后不良的死亡预测指标；未来需更大规模、充分把握度的研究验证后再考虑临床干预策略。",
-  "abstract": "Necrotizing enterocolitis (NEC) is a common complication among preterm infants but can also occur in term babies. A potential relationship between the onset of NEC and hyperglycemia has been suggested, but some studies report no association, necessitating further research to clarify the link between the two conditions. This study aimed to determine the proportion of NEC cases with hyperglycemia 72 h before its onset in preterm and term infants, identify clinical factors associated with hyperglycemia in these infants, and investigate the relationship between hyperglycemia and in-hospital mortality. A retrospective cohort study was conducted at the Aga Khan University Hospital in Nairobi, Kenya. The participants included preterm and term infants treated for NEC at the hospital between January 1, 2014, and December 31, 2024. Patient data were retrieved from the electronic health records and paper files. Random blood sugar records 72 h before the diagnosis of NEC were assessed. Hyperglycemia was diagnosed based on a minimum of two blood glucose measurements exceeding 8.3 mmol/l (150 mg/dl). The study outcomes were proportion of NEC cases with hyperglycemia 72 h before its onset and in-hospital mortality. A generalized linear regression model with binomial probability distribution was used to identify the factors associated with hyperglycemia incidence in neonates diagnosed with NEC. The proportion of NEC cases with hyperglycemia 72 h before its onset in preterm and term infants was 46.3%. Among the participants, 20.9% ( The results show that nearly half (46.3%) of the preterm and term infants with NEC were diagnosed with hyperglycemia 72 h before its onset. The diagnosis of hyperglycemia was not associated with in-hospital mortality. These findings should be validated in larger, adequately powered studies before clinical application."
- },
- {
-  "date": "2026-08-30",
-  "pmid": "42668411",
-  "title": "Factors Influencing Breastfeeding Practices for Women at Discharge in a Regional Hospital in Australia.",
-  "doi": "10.1177/08903344261470634",
-  "source": "PubMed",
-  "journal": "J Hum Lact",
-  "rank": "",
-  "country": "澳大利亚",
-  "institution": "",
-  "corr_author": "Fotheringham P",
-  "corr_email": "",
-  "summary": "- 研究目的：评估澳大利亚一家地区医院产妇出院时纯母乳喂养的相关影响因素。\n- 核心发现/数据：2018至2022年共纳入14,291名符合条件的产妇，其中11,612名（81%）出院时纯母乳喂养，2,679名（19%）未纯母乳喂养；产妇、分娩及新生儿特征与出院时纯母乳喂养状态显著相关。\n- 临床启示：在设计母乳喂养干预措施时考虑这些因素，有助于采取更有针对性、以个体为中心的护理策略。",
-  "abstract": "Most data investigating factors influencing exclusive breastfeeding in Australia is metropolitan based. This study aims to evaluate how maternal, birth, and neonatal characteristics relate to exclusive breastfeeding at discharge at a regional Australian hospital. This was a retrospective observational study of perinatal data from 2018 to 2022. Exclusion criteria included maternal mastectomy, unknown breastfeeding status at discharge, maternal medications precluding breastfeeding and preterm birth. Univariate and multivariate analyses were completed against the outcome of breastfeeding status at discharge. Breastfeeding status was determined by recorded feeding status at discharge, which may not reflect feeding practices during the admission. There were 14,291 eligible participants including 11,612 (81%) who exclusively breastfed at discharge, and 2679 (19%) who did not. Statistically significant ( Considering these factors while designing breastfeeding interventions may allow for a more targeted and person-centered approach."
- },
- {
-  "date": "2026-08-30",
   "pmid": "42667927",
   "title": "Laparoscopic Repair of Primary Hiatal Hernia in Children: Systematic Review of Surgical Techniques and Outcomes.",
   "doi": "10.1055/a-2947-1085",
@@ -14998,5 +14968,35 @@
   "corr_email": "",
   "summary": "- 研究目的：比较高容量中心长段型食管闭锁（LGEA）的管理策略、确定性修复时机及早期结局。\n- 核心发现/数据：纳入138例LGEA，2例未手术死亡；136例中83.1%采用胸腔镜入路、16.9%开放，转开胸4%。策略包括早期一期吻合8%、内牵引延长29%、外牵引延长22%、延迟一期吻合29%、食管替代12%；达到食管连续的中位年龄分别为延迟一期吻合110天、内牵引30天、外牵引14.5天。内/外牵引的胸腔镜分期延长可缩短至食管连续时间，而一期吻合仅少数病例可行，各中心早期术后并发症均相对少见。\n- 临床启示：LGEA应在高容量中心个体化选择分期策略并优先保留自体食管；胸腔镜牵引延长有助于更早实现食管连续，但需结合解剖条件和资源选择内或外牵引。",
   "abstract": "Management of long-gap esophageal atresia (LGEA) remains challenging, with no consensus on optimal strategy or timing of definitive repair and limited comparative evidence. This study compares management strategies and outcomes across high-volume centers. LGEA patients (type A and B) treated in 2008 to 2024 were retrospectively analyzed for demographics, surgical treatment, timing of definitive repair, and early postoperative outcomes. A total of 138 patients were included. Two died before any surgical intervention. Among the remaining 136, surgical approaches were thoracoscopic in 113/136 (83.1%; final anastomosis by thoracotomy in 5), open in 23/136 (16.9%), with conversion in 4/113 (4%). Surgical strategies were: primary early esophageal anastomosis in 11 of 136 (8%); esophageal lengthening using internal traction in 40 (29%), with anastomosis achieved in 38: 35 using internal traction alone, 1 requiring Collis-Nissen, and 2 requiring Collis gastroplasty as definitive management; esophageal lengthening using external traction in 30 of 136 (22%), with 1 requiring gastric pull-up; delayed primary anastomosis (DPA) in 39 of 136 (29%), and esophageal replacement in 16 of 136 (12%). Median age at esophageal continuity was 110 days for DPA, 30 days for internal traction and 14.5 days for external traction. Internal traction was associated with earlier age at continuity than DPA ( Management of children with LGEA in high-volume centers is crucial for optimizing outcomes and preserving native esophagus. Thoracoscopic staged esophageal lengthening using either external or internal traction was associated with shorter time to esophageal continuity, when primary esophageal anastomosis was feasible only in rare cases. Early postoperative complications were similarly relatively rare across centers, regardless of surgical strategy."
+ },
+ {
+  "date": "2026-12-09",
+  "pmid": "43157647",
+  "title": "Early and Delayed Presentation of Neonatal Intestinal Atresia in Uganda: A Case Series of Type IIIb Jejunal and Type IIIa Colonic Atresia.",
+  "doi": "10.2147/IMCRJ.S654148",
+  "source": "PubMed",
+  "journal": "Int Med Case Rep J",
+  "rank": "中科院医学4区(医学：内科4区) · IF 0.7",
+  "country": "Uganda",
+  "institution": "Faculty of Clinical Medicine and Dentistry",
+  "corr_author": "Abbas HAM",
+  "corr_email": "",
+  "summary": "- 研究目的：总结乌干达两例新生儿肠闭锁（IIIb型空肠闭锁与IIIa型结肠闭锁）早发与延迟表现的临床特点及个体化手术结局。\n- 核心发现/数据：病例1为3日龄男婴，产前超声提示胎儿肠管扩张，表现为胆汁性呕吐、腹胀及未排胎粪，开腹证实距Treitz韧带25 cm的IIIb型（苹果皮样）空肠闭锁，行无肠切除一期空肠吻合，术后第6天出院。病例2为21日龄男婴，出生体重1500 g、入院1450 g，出生起有白色血性直肠分泌物并进展性腹胀、呕吐，同日开腹证实IIIa型结肠闭锁（升结肠与横结肠完全离断），行无肠切除一期结肠吻合，术后第2天排便、第6天出院，20天随访临床良好。两例短期结局均良好，但样本量小、随访有限，且病例2未行组织学排除Hirschsprung病。\n- 临床启示：资源有限环境下应结合产前超声和临床表现早期识别新生儿肠梗阻，并根据闭锁部位和肠管条件实施个体化一期吻合手术。短期恢复良好不能替代长期随访及必要病理排除，以评估远期并发症和安全性。",
+  "abstract": "Neonatal intestinal atresia is a major cause of congenital bowel obstruction requiring prompt surgical intervention. In resource-limited settings, diagnostic delays are common. This descriptive, consecutive, single-center two-case series reports two neonates with surgically confirmed intestinal atresia presenting in September 2025. All eligible cases during the case-collection period were included, with no exclusions. We report two male neonates from Uganda with contrasting presentations of intestinal atresia. Case 1: A 3-day-old with antenatal ultrasound findings of dilated fetal bowel loops presented with bilious vomiting, abdominal distension, and failure to pass meconium. Laparotomy revealed type IIIb (apple-peel) jejunal atresia 25 cm from the ligament of Treitz. Primary jejunal anastomosis without bowel resection was successful, with discharge on postoperative day 6. Case 2: A 21-day-old born at home presented with history of whitish, blood-tinged rectal discharge from birth, progressive abdominal distension, and vomiting. Birth weight was 1500 g; admission weighs 1450 g. Same-day laparotomy demonstrated type IIIa colonic atresia with complete discontinuity between ascending and transverse colon. Primary colonic anastomosis without bowel resection was performed. Stool passed on day 2, discharge on day 6, and clinical wellness at day 20 follow-up. The cases illustrate individualized surgical management of anatomically distinct intestinal atresias in a resource-constrained setting. Both infants had favorable short-term outcomes; however, the small sample size, limited follow-up, and lack of histological exclusion of Hirschsprung disease in Case 2 constrain interpretation. These findings do not establish comparative effectiveness or long-term safety. Intestinal atresia is a blockage of the intestine present at birth. Babies may vomit, develop a swollen abdomen, and fail to pass normal stool. We describe two newborns treated in Uganda. One had a suspected blockage before birth and presented at three days of age; the other arrived at hospital three weeks after birth with a blockage of the large intestine. Both underwent surgery to remove the affected segment and reconnect the bowel. Both recovered well during the documented early postoperative period. The cases illustrate different surgical challenges and limitations in diagnostic resources. Longer follow-up is needed to assess later complications."
+ },
+ {
+  "date": "2026-12-09",
+  "pmid": "43156693",
+  "title": "Nasopharyngeal Glial Heterotopia Causing Recurrent Extubation Failure in a Term Neonate: A Case Report.",
+  "doi": "10.2147/IMCRJ.S660983",
+  "source": "PubMed",
+  "journal": "Int Med Case Rep J",
+  "rank": "中科院医学4区(医学：内科4区) · IF 0.7",
+  "country": "伊朗",
+  "institution": "Sinus and Surgical Endoscopic Research Center",
+  "corr_author": "Fayez SM",
+  "corr_email": "",
+  "summary": "- 研究目的：探讨足月新生儿反复拔管失败时应考虑结构性上气道梗阻，尤其是鼻咽部胶质异位症这一罕见先天性病变。\n- 核心发现/数据：一名38周、出生体重3040 g的男婴出生后即出现严重呼吸窘迫并需气管插管，在新生儿重症监护期间3次拔管失败；内镜发现鼻咽/口咽肿物，完全内镜下切除后病理示成熟神经胶质组织，符合鼻咽胶质异位症。术后呼吸症状缓解，随访3个月无复发或呼吸并发症。\n- 临床启示：足月新生儿在撤机参数可接受的情况下反复拔管失败，应警惕结构性上气道病变，早期行综合内镜气道评估可明确诊断并实现根治性治疗。",
+  "abstract": "Recurrent extubation failure in a term neonate should raise concern for structural upper-airway obstruction, particularly when pulmonary and neuromuscular causes do not explain the clinical course. Nasopharyngeal glial heterotopia is a rare congenital lesion that may obstruct the neonatal airway. A male neonate born at 38 weeks of gestation by vaginal delivery, with a birth weight of 3040 g, developed severe respiratory distress immediately after birth and required endotracheal intubation. Three extubation attempts failed during a prolonged neonatal intensive care unit admission. Because laryngomalacia was suspected, an otolaryngology evaluation was requested. Endoscopic airway examination demonstrated a nasopharyngeal/oropharyngeal mass without laryngomalacia. The lesion was completely resected endoscopically. Histopathologic examination showed mature neuroglial tissue in a fibrillary background without atypia or mitotic activity, consistent with nasopharyngeal glial heterotopia. Respiratory symptoms resolved after resection, and no recurrence or respiratory complication was identified during 3 months of follow-up. A structural upper-airway lesion should be considered when a term neonate repeatedly fails extubation despite otherwise acceptable weaning parameters. Early comprehensive endoscopic airway evaluation can establish the diagnosis and permit definitive treatment."
  }
 ]
