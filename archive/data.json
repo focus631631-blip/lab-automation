@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-08-30",
-  "pmid": "42667927",
-  "title": "Laparoscopic Repair of Primary Hiatal Hernia in Children: Systematic Review of Surgical Techniques and Outcomes.",
-  "doi": "10.1055/a-2947-1085",
-  "source": "PubMed",
-  "journal": "Eur J Pediatr Surg",
-  "rank": "",
-  "country": "Katowice",
-  "institution": "Medical University of Silesia",
-  "corr_author": "Saxena AK",
-  "corr_email": "",
-  "summary": "- 研究目的：系统评价儿童原发性食管裂孔疝腹腔镜修补术的临床表现、手术技术及术后结局。\n- 核心发现/数据：纳入27项研究共353例患者，证据级别低，中转开放率1.4%，复发率6.3%（21/331）；补片加强修复的复发率高于单纯修补但无统计学差异（OR 2.63，95% CI 0.54-12.8；p=0.24）；术后食管狭窄最常见（12.1%），Nissen-Rossetti术式较Thal术式更易发生（OR 2.63，95% CI 1.11-6.25；p=0.027）。\n- 临床启示：儿童原发性食管裂孔疝腹腔镜修补术可行，围手术期并发症低、复发率可接受；但证据质量低，不建议常规使用补片加强修复，且完全胃底折叠术与狭窄的关联需谨慎解读。",
-  "abstract": "This systematic review analyzed laparoscopic repair of primary hiatal hernia (HH) in children, focusing on presentation, diagnosis, surgical techniques and postoperative outcomes. Studies published between 2000 and 2025 on laparoscopic repair of primary pediatric HH were identified according to PRISMA guidelines (PROSPERO: CRD420261295203). Due to heterogeneity in study design and outcome reporting, a meta-analysis was not feasible. Data were summarized descriptively. Selected comparisons used Fisher's exact test and odds ratios (ORs) with 95% confidence intervals (CIs)(p < 0.05) Results: Twenty-seven studies reporting 353 patients met the inclusion criteria. The evidence was of low certainty, consisting predominantly of case reports (n=12) and case series (n=10), with only five retrospective cohorts and no prospective studies. Estimated median age was 18.6 months (range 6 days-16 years). Gastroesophageal reflux disease was the most common symptom. Laparoscopic repair was performed in all patients, with 1.4% conversion rate and one intraoperative complication. Recurrence occurred in 21/331 (6.3%). Patch-reinforced repair showed a non-significantly higher recurrence rate than primary repair (OR 2.63, 95% CI 0.54-12.8; p=0.24). Esophageal stenosis was the most frequent postoperative complication (n=40/331; 12.1%) and was more common after Nissen-Rossetti than Thal fundoplication (OR 2.63, 95% CI 1.11-6.25; p=0.027), although heterogenous reporting and missing data limit this comparison. Laparoscopic repair of primary pediatric HH appears feasible, with low reported perioperative morbidity and acceptable recurrence rates, but evidence is low certainty. Fundoplication appears reasonable but the observed association of complete wraps with stenosis requires cautious interpretation.. Current evidence does not support routine patch reinforcement."
- },
- {
-  "date": "2026-08-30",
-  "pmid": "42668279",
-  "title": "Bifidobacterium modulates gut microbiota and aryl hydrocarbon receptor signaling in necrotizing enterocolitis rat model.",
-  "doi": "10.1038/s41390-026-05388-4",
-  "source": "PubMed",
-  "journal": "Pediatr Res",
-  "rank": "中科院医学3区(儿科2区) · IF 3.3 · JCR Q1",
-  "country": "中国",
-  "institution": "The Graduate School of Fujian Medical University",
-  "corr_author": "Xu J",
-  "corr_email": "lin3259627@163.com",
-  "summary": "- 研究目的：探讨双歧杆菌BB-12在新生大鼠坏死性小肠结肠炎（NEC）模型中的保护作用及其通过调节肠道菌群和芳香烃受体（AhR）信号通路的分子机制。\n- 核心发现/数据：双歧杆菌显著减轻NEC症状、降低肠道损伤、提高生存率，并抑制炎症因子；其恢复肠道菌群多样性，增加有益菌（Bacteroidetes、Actinobacteria、Bifidobacterium），减少致病菌（Proteobacteria、Shigella-Escherichia），同时上调AhR/CYP1A1表达并负向关联组织损伤。代谢组学显示吲哚-3-乳酸（ILA）、吲哚-3-甲醛和3-羟基邻氨基苯甲酸水平升高；体外实验证实ILA通过AhR通路抑制脂多糖诱导的炎症，而AhR敲低几乎消除该效应。\n- 临床启示：双歧杆菌可能成为NEC的潜在预防或治疗策略，微生物代谢产物（如ILA）或AhR激动剂可作为新的干预靶点，为早产儿NEC管理提供思路。",
-  "abstract": "Neonatal necrotizing enterocolitis (NEC) is linked to gut microbiota dysbiosis and inflammation. Bifidobacterium-mediated tryptophan metabolites, including indole-3-lactic acid (ILA), may exert anti-inflammatory effects via the aryl hydrocarbon receptor (AhR) pathway. This study investigated the protective effects and mechanisms of Bifidobacterium BB-12 in NEC. Neonatal rats were assigned to a control, NEC, and Bifidobacterium-treated NEC groups. Clinical symptoms, survival, serum cytokines, intestinal pathology, microbiota structure (16S rRNA sequencing), and AhR/CYP1A1 expression (quantitative reverse transcription polymerase chain reaction, western blotting) were evaluated. Colon metabolomics and in vitro lipopolysaccharide (LPS)-induced intestinal epithelial cell assays with AhR knockdown were performed to assess the role of ILA. Bifidobacterium markedly alleviated symptoms, reduced intestinal damage, increased survival, and suppressed inflammatory factors. It restored gut microbiota diversity by increasing beneficial taxa (Bacteroidetes, Actinobacteria, Bifidobacterium), and decreasing pathogenic bacteria (Proteobacteria, Shigella-Escherichia). AhR/CYP1A1 expression was upregulated and negatively correlated with tissue damage. Metabolomics revealed elevated levels of ILA, indole-3-aldehyde, and 3-hydroxyanthranilic acid. In vitro, ILA inhibited LPS-induced inflammation and upregulated AhR/CYP1A1, while AhR knockdown largely abolished these effects. Bifidobacterium BB-12 protects against NEC by reshaping the gut microbiota, activating the AhR-CYP1A1 pathway, and regulating tryptophan metabolites, with ILA partially mediating its anti-inflammatory effects. Neonatal necrotizing enterocolitis is a severe inflammatory bowel disease in premature infants with limited treatment options, highlighting the need for new preventive and therapeutic strategies. Bifidobacterium is an effective probiotic, but its molecular mechanisms in NEC through host metabolic-immune interactions remain unclear. This study strongly suggest that in a neonatal rat NEC model, Bifidobacterium alleviates intestinal inflammation and tissue damage by reshaping the gut microbiota, elevating tryptophan metabolites like ILA, and activating the AhR-CYP1A1 signaling pathway. The findings provide a framework for understanding probiotic-mediated gut protection and potential targets for interventions using microbial metabolites or AhR agonists."
- },
- {
-  "date": "2026-08-30",
   "pmid": "42667733",
   "title": "Autologous cricoid graft reconstruction of complete transglottic laryngeal atresia: Case report.",
   "doi": "10.1016/j.ijporl.2026.112999",
@@ -14998,5 +14968,35 @@
   "corr_email": "",
   "summary": "- 研究目的：探讨足月新生儿反复拔管失败时应考虑结构性上气道梗阻，尤其是鼻咽部胶质异位症这一罕见先天性病变。\n- 核心发现/数据：一名38周、出生体重3040 g的男婴出生后即出现严重呼吸窘迫并需气管插管，在新生儿重症监护期间3次拔管失败；内镜发现鼻咽/口咽肿物，完全内镜下切除后病理示成熟神经胶质组织，符合鼻咽胶质异位症。术后呼吸症状缓解，随访3个月无复发或呼吸并发症。\n- 临床启示：足月新生儿在撤机参数可接受的情况下反复拔管失败，应警惕结构性上气道病变，早期行综合内镜气道评估可明确诊断并实现根治性治疗。",
   "abstract": "Recurrent extubation failure in a term neonate should raise concern for structural upper-airway obstruction, particularly when pulmonary and neuromuscular causes do not explain the clinical course. Nasopharyngeal glial heterotopia is a rare congenital lesion that may obstruct the neonatal airway. A male neonate born at 38 weeks of gestation by vaginal delivery, with a birth weight of 3040 g, developed severe respiratory distress immediately after birth and required endotracheal intubation. Three extubation attempts failed during a prolonged neonatal intensive care unit admission. Because laryngomalacia was suspected, an otolaryngology evaluation was requested. Endoscopic airway examination demonstrated a nasopharyngeal/oropharyngeal mass without laryngomalacia. The lesion was completely resected endoscopically. Histopathologic examination showed mature neuroglial tissue in a fibrillary background without atypia or mitotic activity, consistent with nasopharyngeal glial heterotopia. Respiratory symptoms resolved after resection, and no recurrence or respiratory complication was identified during 3 months of follow-up. A structural upper-airway lesion should be considered when a term neonate repeatedly fails extubation despite otherwise acceptable weaning parameters. Early comprehensive endoscopic airway evaluation can establish the diagnosis and permit definitive treatment."
+ },
+ {
+  "date": "2026-12-10",
+  "pmid": "43159443",
+  "title": "Interfacial Tension-Dependent Spatiotemporal Dynamics of an Intrinsically Disordered Protein in Artificial Cell-like Droplets.",
+  "doi": "10.1021/acs.biomac.6c02488",
+  "source": "PubMed",
+  "journal": "Biomacromolecules",
+  "rank": "中科院化学1区(有机化学1区/高分子科学1区/生化与分子生物学2区) · IF 5.9 · JCR Q1",
+  "country": "中国",
+  "institution": "Children's Hospital",
+  "corr_author": "Hyun J",
+  "corr_email": "",
+  "summary": "- 研究目的：探究油水界面条件（界面张力和表面活性剂吸附）如何调控受限人工细胞样液滴内内在无序蛋白凝聚体的空间组织与动态。\n- 核心发现/数据：低油溶性表面活性剂浓度、高界面张力下，温度诱导的ELP凝聚体向液滴界面迁移并积聚；高表面活性剂浓度、低界面张力下，富含ELP的结构域融合为单一内部凝聚体；中间条件同时出现界面积聚和内部融合，且不同油系统表现相似组装模式。\n- 临床启示：该研究提示界面张力和表面活性剂可调控蛋白凝聚体的空间分布，为理解相分离相关疾病机制及设计蛋白凝聚体相关递送/干预体系提供依据；目前仍需转化研究验证其在新生儿外科临床中的实际价值。",
+  "abstract": "Liquid-liquid phase separation (LLPS) of intrinsically disordered proteins (IDPs) contributes to membraneless compartment formation in cells. However, how interfacial conditions regulate the spatial organization of protein condensates under confinement remains incompletely understood. Here, an elastin-like polypeptide (ELP) was encapsulated in water-in-oil (W/O) droplets as a model IDP to investigate condensate organization in artificial cell-like compartments. Varying oil-soluble surfactant concentration altered interfacial tension and adsorption conditions. At low surfactant concentrations and high interfacial tension, temperature-induced ELP condensates migrated toward and accumulated at the droplet interface. At high surfactant concentrations and low interfacial tension, ELP-rich domains coalesced into a single internal condensate. Intermediate conditions yielded both interfacial accumulation and internal coalescence. Similar assembly patterns occurred across different oil systems. These findings support a model in which surfactant occupation reduces ELP interfacial retention and favors internal coalescence, identifying tunable W/O interfacial conditions as a means of directing ELP condensate organization and dynamics under confinement."
+ },
+ {
+  "date": "2026-12-10",
+  "pmid": "43159423",
+  "title": "Birth prevalence, perinatal determinants, and associated anomalies of congenital clubfoot: A population-based Iranian registry study.",
+  "doi": "10.1371/journal.pone.0363062",
+  "source": "PubMed",
+  "journal": "PLoS One",
+  "rank": "中科院综合性期刊3区(综合性期刊3区) · IF 2.8 · JCR Q2",
+  "country": "伊朗",
+  "institution": "Breastfeeding Research Center",
+  "corr_author": "Sadeghimoghadam P",
+  "corr_email": "",
+  "summary": "- 研究目的：基于伊朗国家登记数据估算先天性马蹄内翻足的出生患病率，描述相关先天畸形和短期新生儿结局，并评估母亲及新生儿相关因素。\n- 核心发现/数据：2018—2023年共纳入4,875,585例出生，其中4,269例马蹄内翻足，出生患病率为8.76/10,000总出生（95% CI：8.50—9.02）；96.60%为孤立型，3.40%为非孤立型，非孤立型中最常见的相关畸形为神经管缺陷。与非马蹄内翻足新生儿相比，马蹄内翻足患儿死亡（aRR 5.05）、早期死亡（aRR 14.16）、晚期死亡（aRR 2.84）、NICU入住（aRR 1.98）和死产（aRR 2.04）的调整风险均更高。最终GLMM显示臀位、出生体重、母亲居住地、教育程度和母亲BMI与马蹄内翻足状态相关。\n- 临床启示：对马蹄内翻足患儿应仔细评估相关先天畸形并安排及时临床随访，尤其关注非孤立型病例；基于登记数据的关联需谨慎解释，不能据此作出因果或一级预防结论。",
+  "abstract": "Congenital talipes equinovarus (clubfoot) is a common musculoskeletal birth defect. We aimed to estimate its birth prevalence in Iran, describe associated congenital anomalies and short-term neonatal outcomes, and evaluate maternal and neonatal factors associated with clubfoot using national registry data from 2018 to 2023. We conducted a nationwide retrospective registry study using data from the Iranian Maternal and Neonatal Network (IMaN). Eligible registered live births and stillbirths were classified as no clubfoot, isolated clubfoot, or non-isolated clubfoot. Analyses included overall and pairwise group comparisons, modified Poisson regression for adjusted relative risks of neonatal outcomes, a province-level generalized linear mixed model (GLMM) for factors associated with clubfoot, and Mann-Kendall trend testing. Among 4,875,585 eligible births, 4,269 had clubfoot, corresponding to a birth prevalence of 8.76 per 10,000 total births (95% CI: 8.50-9.02). Of clubfoot cases, 4,124 (96.60%) were isolated and 145 (3.40%) were non-isolated. Neural tube defects were the most frequent associated anomaly among non-isolated cases. Compared with neonates without clubfoot, all clubfoot cases had higher adjusted risks of death (aRR: 5.05; 95% CI: 4.41-5.78), early death (aRR: 14.16; 95% CI: 11.41-17.57), late death (aRR: 2.84; 95% CI: 2.33-3.47), NICU admission (aRR: 1.98; 95% CI: 1.84-2.14), and stillbirth (aRR: 2.04; 95% CI: 1.62-2.57). In the final GLMM, breech presentation, birth weight, maternal residence, education, and maternal BMI were associated with clubfoot status. The birth prevalence of clubfoot in this national registry was 8.76 per 10,000 total births, and most cases were isolated. Non-isolated clubfoot was accompanied by a greater burden of congenital anomalies and adverse neonatal outcomes. These registry-based associations should be interpreted with caution due to potential ascertainment differences, missing data, and residual confounding. The findings support careful assessment for associated anomalies and timely clinical follow-up rather than causal claims about primary prevention."
  }
 ]
