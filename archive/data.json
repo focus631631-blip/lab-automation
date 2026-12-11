@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-09-01",
-  "pmid": "42674254",
-  "title": "Perinatal Management of High-Risk Congenital Lung Malformations: A Multicenter Analysis.",
-  "doi": "10.1016/j.jpedsurg.2026.163433",
-  "source": "JPS 圣刊",
-  "journal": "J Pediatr Surg",
-  "rank": "中科院医学2区(儿科1区/外科2区) · IF 2.3 · JCR Q2",
-  "country": "美国",
-  "institution": "University of Missouri Kansas City School of Medicine",
-  "corr_author": "Lobeck IN",
-  "corr_email": "Inna.Lobeck@gmail.com",
-  "summary": "- 研究目的：评估先天性肺畸形（CLMs）高危病例围产期干预（EXIT、STR、ER）的结局，为产前咨询和分娩规划提供数据参考。\n- 核心发现/数据：在1756例产前诊断的CLM患者中，仅25例（1.4%）接受围产期干预，其中EXIT 15例（0.9%）、STR 4例（0.2%）、ER 6例（0.3%）。EXIT、STR、ER的手术存活率分别为100%、100%、83%，30天存活率分别为87%、100%、50%；所有EXIT病例均有纵隔移位，33%存在胎儿水肿，病灶CVR中位数2.3。\n- 临床启示：围产期干预在CLM中极为罕见，但EXIT和STR的短期生存率良好，应基于CVR、纵隔移位及水肿等特征谨慎筛选可能受益于出生时干预的高危病例，并个体化制定分娩方案。",
-  "abstract": "Congenital lung malformations (CLMs) are often diagnosed prenatally, with high-risk cases potentially benefiting from perinatal intervention. We report outcomes following perinatal intervention for CLMs across a national multicenter cohort. Retrospective analysis of prenatally diagnosed CLMs (2016-2024) from a 17-center consortium was performed. Prenatal characteristics, procedural details, and outcomes were analyzed for patients undergoing ex utero intrapartum treatment (EXIT), cesarean section-to-immediate resection (STR), or emergent resection within 24 hours of birth (ER). Of 1756 CLM patients, 25 (1.4%) underwent perinatal intervention: 15 EXIT (0.9%), 4 STR (0.2%), and 6 ER (0.3%). Among EXIT cases, 11 (73%) underwent EXIT-to-resection and 4 (27%) EXIT-to-airway. Most lesions were large, with a median congenital pulmonary airway malformation volume ratio (CVR) at delivery of 2.3 (IQR 1.57-2.70). Mediastinal shift was universal (100%), while hydrops was present in 33%. Congenital pulmonary airway malformation (CPAM) was the most common pathology-based diagnosis among EXIT patients (87%). Procedural survival was 15/15 (100%) for EXIT, 4/4 (100%) for STR, and 5/6 (83%) for ER. Thirty-day survival was 13/15 (87%) for EXIT, 4/4 for STR, and 3/6 for ER. ECMO was used in 2/15 EXIT, 1/4 STR, and 1/6 ER neonates. Median NICU length of stay for survivors was 30 days (EXIT), 24 days (STR), and 25 days (ER). Perinatal intervention for CLM remains rare. These findings provide contemporary multicenter data on EXIT, STR, and ER and may help inform prenatal counseling and delivery planning. Further study is warranted to refine patient selection for perinatal intervention and delivery modification."
- },
- {
-  "date": "2026-09-01",
   "pmid": "42674253",
   "title": "Pediatric Injury Survivorship and the Pediatric Trauma Quality of Life Clinic: A Year in Review.",
   "doi": "10.1016/j.jpedsurg.2026.163431",
@@ -14998,5 +14983,20 @@
   "corr_email": "mweems@uthsc.edu",
   "summary": "- 研究目的：评估常规新生儿前列腺素E1（PGE1）治疗是否与先天性膈疝（CDH）患者死亡或需ECLS风险降低相关。\n- 核心发现/数据：在这项36例CDH患者的回顾性前后对照研究中，PGE1组未调整的死亡或ECLS风险显著降低（OR 0.19，95%CI 0.04–0.87，p=0.032）。调整出生体重和肝脏位置后，PGE1与主要结局不再独立相关（OR 0.028，95%CI 0.03–2.3，p=0.24）。PGE1组早期吸入一氧化氮（iNO）使用率显著下降（57% vs 0%，p<0.001）。\n- 临床启示：常规PGE1可能减少CDH患者缺氧性心肺衰竭，但其独立获益在多变量调整后不显著，需更大样本研究进一步验证。",
   "abstract": "Prostaglandin E1 (PGE1) has been shown to improve cardiac output in patients with congenital diaphragmatic hernia (CDH). We hypothesize PGE1 is associated with reduced death or extracorporeal life support (ECLS). This is a retrospective study evaluating pre- and post-implementation of routine PGE1 for 36 CDH patients. Univariate and multivariate logistic regression was used to determine associations between PGE1 use and the primary outcome of death or ECLS. The PGE1 group had an unadjusted reduction in death or ECLS (OR 0.19, 95% CI 0.04-0.87, p = 0.032). After adjusting for birthweight and liver position, PGE1 was no longer independently associated with the primary outcome (OR 0.028, 95% CI 0.03-2.3, p = 0.24). The PGE1 group had decreased early use of iNO (57% vs 0%, p < 0.001). Routine PGE1 may reduce hypoxic cardiorespiratory failure in patients with CDH."
+ },
+ {
+  "date": "2026-12-11",
+  "pmid": "43170745",
+  "title": "Neo-Aortic Aneurysm and Regurgitation After Arterial Switch Treated With Personalized External Aortic Root Support.",
+  "doi": "10.1016/j.jaccas.2026.111826",
+  "source": "PubMed",
+  "journal": "JACC Case Rep",
+  "rank": "",
+  "country": "Rio Grande do Sul",
+  "institution": "Hospital Moinhos de Vento",
+  "corr_author": "Meneguzzo PE",
+  "corr_email": "pmeneguzzo@gmail.com",
+  "summary": "- 研究目的：探讨个性化外主动脉根支持（PEARS）用于动脉调转术（ASO）后新主动脉根动脉瘤伴反流的保留瓣膜治疗价值。\n- 核心发现/数据：一名26岁既往新生儿期行ASO的男性患者出现直径52 mm的新主动脉根动脉瘤、中重度反流及左心室重构，影像提示瓣叶形态保留且反流主要与根部几何异常导致的对合不良相关。行患者特异性PEARS而不直接干预瓣膜后，主动脉根降至34.5 mm、反流降至微量，且24个月随访保持稳定。\n- 临床启示：当ASO后新主动脉反流以根部几何异常为主时，PEARS可能实现保留瓣膜；机制导向的多模态影像有助于筛选合适患者，但比较证据和长期数据仍有限。",
+  "abstract": "Late neo-aortic root dilatation and regurgitation are recognized complications after arterial switch operation (ASO). Personalized external aortic root support (PEARS) is a valve-preserving technique with limited experience after ASO. A 26-year-old man with prior neonatal ASO developed a 52-mm neo-aortic root aneurysm, moderate-to-severe regurgitation, and left ventricular remodeling. Imaging showed preserved leaflet morphology and root-related malcoaptation. Patient-specific PEARS restored root geometry without direct valve intervention, reducing the root to 34.5 mm and regurgitation to trivial. Findings remained stable at 24 months. PEARS may offer valve preservation when regurgitation is predominantly geometric, but comparative evidence and long-term data remain limited. Mechanism-based multimodality imaging can identify selected patients in whom restoration of neo-aortic root geometry may preserve valve competence."
  }
 ]
