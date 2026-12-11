@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-09-01",
-  "pmid": "42486722",
-  "title": "Spectrum and determinants of acute and chronic pancreatitis in choledochal cyst.",
-  "doi": "10.1016/j.pan.2026.07.010",
-  "source": "PubMed",
-  "journal": "Pancreatology",
-  "rank": "",
-  "country": "英国",
-  "institution": "Asian Institute of Gastroenterology",
-  "corr_author": "Kant K",
-  "corr_email": "kislay.kant@gmail.com",
-  "summary": "- 研究目的：探讨胆总管囊肿（CDC）患者中急性和慢性胰腺炎的发生率及其预测因素。\n- 核心发现/数据：654例CDC切除患者中，23.1%存在胰腺炎（急性14.2%，慢性8.9%）；儿童急性胰腺炎显著更常见（18.99% vs. 11.11%，p=0.006），儿童年龄与急性胰腺炎独立相关（OR 2.05，p=0.002），胰腺分裂与慢性胰腺炎独立相关（OR 3.69，p=0.002）。术后胰腺炎复发率在急性组为6.9%、慢性组为7.7%。\n- 临床启示：儿童CDC患者需警惕急性胰腺炎风险；存在胰腺分裂的CDC患者应关注慢性胰腺炎可能，但影像评估的非标准化提示结果需谨慎解读。",
-  "abstract": "Pancreatitis is associated with choledochal cyst (CDC). We aimed to investigate the occurrence of acute and chronic pancreatitis in a cohort of pediatric and adult patients with CDC and the predictive factors for pancreatitis. We conducted a retrospective cohort study of 654 consecutive patients who underwent choledochal cyst excision between July 2004 and July 2024 at a tertiary care center. Patients were classified as having acute pancreatitis (AP), chronic pancreatitis (CP), or no pancreatitis (NP) based on preoperative clinical, biochemical, and imaging criteria. Outcomes were compared between pediatric (<18 years) and adult (≥18 years) patients. Multivariable logistic regression was used to identify factors independently associated with AP and CP. Pancreatitis was present in 151 patients (23.1%): 93 (14.2%) had AP and 58 (8.9%) had CP. AP was significantly more frequent in pediatric patients (18.99% vs. 11.11%, p = 0.006). Adults had significantly longer duration of symptoms and biliary interventions. On multivariate analysis, pediatric age (<18 years) was independently associated with a higher likelihood of AP (odds ratio [OR] 2.05, p = 0.002). Pancreas divisum was independently associated with CP (OR 3.69, p = 0.002). Pancreatitis recurrence after CDC excision was 6.9% and 7.7% in the AP and CP groups which might be an under-estimation because of low follow-up (55.6%; median 96.5 months), CONCLUSIONS: Acute pancreatitis predominates in pediatric patients. Apart from a higher prevalence of pancreas divisum, no predictive factors were found for CP. This should be interpreted cautiously because of retrospective non standardized imaging assessment."
- },
- {
-  "date": "2026-09-01",
   "pmid": "42674254",
   "title": "Perinatal Management of High-Risk Congenital Lung Malformations: A Multicenter Analysis.",
   "doi": "10.1016/j.jpedsurg.2026.163433",
@@ -14998,5 +14983,20 @@
   "corr_email": "dwl654321@163.com",
   "summary": "- 研究目的：探讨胆道闭锁患儿父母在不同疾病管理阶段如何经历和管理疾病不确定感，以及这些经历如何影响其适应。\n- 核心发现/数据：对16名父母的半结构访谈分析识别出4个主题和13个亚主题，涵盖疾病不确定感的形成、在持续不确定感中“悬置”生活、积极应对及在不确定感中重构家庭生活。不确定感贯穿各阶段，但其焦点随临床情况、治疗决策和照护需求而变化；父母虽对医疗决策感到有责任，却对结局控制有限。父母通过将控制转向可管理的照护行动、借助专业/家庭/同伴支持，以及在未来风险难以承受时聚焦眼前问题来应对，并据此调整家庭生活。\n- 临床启示：护士应针对各阶段父母的具体关切提供清晰一致的信息，促进共享决策，帮助其识别可管理的照护任务，并评估家庭能否持续维持照护安排。",
   "abstract": "Parents of children with biliary atresia may experience persistent illness uncertainty. This study explored how parents experienced and managed uncertainty across stages of disease management and how these experiences shaped adaptation. A qualitative descriptive study was conducted with 16 parents purposively recruited from a tertiary children's hospital. Semi-structured interviews were analyzed using directed qualitative content analysis guided by Mishel's Uncertainty in Illness Theory, with inductive coding for data beyond the theoretical framework. Four themes and 13 subthemes were identified: formation of illness uncertainty, living in limbo amid persistent illness uncertainty, active coping with illness uncertainty, and restructuring of family life while living with illness uncertainty. Uncertainty persisted across stages, but its focus varied with clinical circumstances, treatment decisions, and caregiving demands. Parents felt responsible for medical decisions despite having limited control over outcomes. They managed uncertainty by redirecting control toward manageable caregiving actions, drawing on professional, family, and peer support, and focusing on immediate concerns when future risks became overwhelming. Even as illness uncertainty persisted and its focus shifted across stages of biliary atresia management, parents adapted by focusing on what they could control in daily care and reorganizing family life. Nurses should tailor support to parents' concerns at each stage by providing clear and consistent information, facilitating shared decision-making, helping parents identify manageable caregiving tasks, and assessing whether families can sustain their caregiving arrangements."
+ },
+ {
+  "date": "2026-12-11",
+  "pmid": "43167387",
+  "title": "Congenital diaphragmatic hernia outcomes with routine neonatal prostaglandin therapy.",
+  "doi": "10.1038/s41372-026-02938-w",
+  "source": "PubMed",
+  "journal": "J Perinatol",
+  "rank": "",
+  "country": "美国",
+  "institution": "Le Bonheur Children's Hospital",
+  "corr_author": "Weems MF",
+  "corr_email": "mweems@uthsc.edu",
+  "summary": "- 研究目的：评估常规新生儿前列腺素E1（PGE1）治疗是否与先天性膈疝（CDH）患者死亡或需ECLS风险降低相关。\n- 核心发现/数据：在这项36例CDH患者的回顾性前后对照研究中，PGE1组未调整的死亡或ECLS风险显著降低（OR 0.19，95%CI 0.04–0.87，p=0.032）。调整出生体重和肝脏位置后，PGE1与主要结局不再独立相关（OR 0.028，95%CI 0.03–2.3，p=0.24）。PGE1组早期吸入一氧化氮（iNO）使用率显著下降（57% vs 0%，p<0.001）。\n- 临床启示：常规PGE1可能减少CDH患者缺氧性心肺衰竭，但其独立获益在多变量调整后不显著，需更大样本研究进一步验证。",
+  "abstract": "Prostaglandin E1 (PGE1) has been shown to improve cardiac output in patients with congenital diaphragmatic hernia (CDH). We hypothesize PGE1 is associated with reduced death or extracorporeal life support (ECLS). This is a retrospective study evaluating pre- and post-implementation of routine PGE1 for 36 CDH patients. Univariate and multivariate logistic regression was used to determine associations between PGE1 use and the primary outcome of death or ECLS. The PGE1 group had an unadjusted reduction in death or ECLS (OR 0.19, 95% CI 0.04-0.87, p = 0.032). After adjusting for birthweight and liver position, PGE1 was no longer independently associated with the primary outcome (OR 0.028, 95% CI 0.03-2.3, p = 0.24). The PGE1 group had decreased early use of iNO (57% vs 0%, p < 0.001). Routine PGE1 may reduce hypoxic cardiorespiratory failure in patients with CDH."
  }
 ]
