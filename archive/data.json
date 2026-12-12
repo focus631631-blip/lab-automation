@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-09-01",
-  "pmid": "42676939",
-  "title": "In vitro Fertilisation and Prolonged Continuous Positive Airway Pressure are Associated with Treatment-Requiring Retinopathy of Prematurity in a Tertiary Referral Cohort: An Exploratory Clinical Epidemiology Study.",
-  "doi": "10.2147/OPTH.S624688",
-  "source": "PubMed",
-  "journal": "Clin Ophthalmol",
-  "rank": "中科院医学4区(眼科学3区) · IF 2.5",
-  "country": "Iraq",
-  "institution": "Ibinsina Modern Eye and Retina Center",
-  "corr_author": "Abdullah OO",
-  "corr_email": "",
-  "summary": "- 研究目的：探究试管婴儿受孕及长期持续气道正压通气（CPAP）与需治疗性早产儿视网膜病变（ROP）之间的关联。\n- 核心发现/数据：试管婴儿受孕患儿中需治疗ROP发生率为85.0%（17/20），显著高于自然受孕患儿的45.0%（18/40），粗OR=6.93（95%CI 1.75-27.43），绝对风险差为40.0%。CPAP>10天组需治疗ROP发生率为67.3%（35/52），而CPAP≤10天或无CPAP组为0%（0/8），连续性校正OR=34.49（95%CI 1.88-632.45），但存在完全分离及数据稀疏问题。\n- 临床启示：这些发现仅为探索性关联，因混杂与样本局限不能推断因果，临床筛查仍应坚持以胎龄和出生体重为基础的标准，需更大规模前瞻性研究验证。",
-  "abstract": "To investigate the associations of in vitro fertilisation (IVF) conception and prolonged continuous positive airway pressure (CPAP) with treatment-requiring retinopathy of prematurity (ROP) among infants with established ROP referred to a tertiary vitreoretinal center. This retrospective exploratory referral-cohort study included 60 consecutive infants with established ROP evaluated at a tertiary retina center in Erbil, Iraq, between April 2023 and April 2025. The primary outcome was treatment-requiring ROP, defined as disease requiring laser photocoagulation, intravitreal anti-vascular endothelial growth factor therapy, or vitreoretinal surgery because of Type 1, aggressive, or Stage 4-5 ROP. The primary exposures were IVF conception and CPAP duration (>10 vs ≤10 days, including no CPAP). Associations were summarized using crude odds ratios (ORs), absolute risk differences with 95% confidence intervals (CIs), and two-sided Fisher's exact tests. Because of sparse data, complete outcome separation, overlap between IVF and prolonged CPAP, non-independence among twin observations, and incomplete neonatal covariate documentation, adjusted regression analyses were not presented. Treatment-requiring ROP occurred in 17 of 20 IVF-conceived infants (85.0%) compared with 18 of 40 spontaneously conceived infants (45.0%), corresponding to a crude OR of 6.93 (95% CI, 1.75-27.43) and an absolute risk difference of 40.0% points (95% CI, 14.1-57.3; Fisher's exact P=0.0048). Treatment-requiring ROP occurred in 35 of 52 infants (67.3%) requiring CPAP for >10 days and in none of eight infants receiving no CPAP or CPAP for ≤10 days. The continuity-corrected descriptive OR was 34.49 (95% CI, 1.88-632.45), reflecting complete outcome separation and substantial statistical uncertainty. Three term infants with prolonged neonatal respiratory morbidity also developed treatment-requiring ROP. All findings were interpreted as exploratory associations within a selected referral population. Among infants with established ROP referred to a tertiary vitreoretinal center, treatment-requiring disease occurred more frequently in IVF-conceived infants and in those requiring prolonged CPAP. However, these associations were strongly influenced by exposure overlap, sparse data, referral selection, and incomplete neonatal information, precluding reliable causal inference. The findings should therefore be regarded as hypothesis-generating and require confirmation in adequately powered prospective multicenter studies before informing screening strategies or clinical practice. Retinopathy of prematurity (ROP) is a potentially blinding retinal disease that primarily affects premature infants. Current screening programmes are largely based on gestational age and birth weight because these remain the strongest established predictors of disease. During routine clinical practice at our tertiary vitreoretinal referral center, we observed that some infants requiring treatment for ROP had experienced prolonged respiratory support after birth or had been conceived through in vitro fertilisation (IVF). We therefore reviewed our clinical experience to determine whether these factors were more frequently observed among infants with treatment-requiring ROP. We reviewed the records of 60 infants with established ROP referred to our center. Treatment-requiring ROP occurred more frequently among infants conceived through IVF and among those requiring prolonged continuous positive airway pressure (CPAP). However, because this was a small retrospective study of referred infants rather than a population-based neonatal cohort, the findings cannot determine whether IVF or prolonged CPAP independently increase the risk of severe ROP. Instead, this study identifies clinically important patterns that warrant confirmation in larger prospective multicenter studies incorporating comprehensive neonatal respiratory and oxygen-exposure data. Until such evidence becomes available, established ROP screening criteria based on gestational age and birth weight should remain the foundation of clinical practice."
- },
- {
-  "date": "2026-09-01",
-  "pmid": "42675774",
-  "title": "Association between depression and anxiety and adverse obstetric and neonatal outcomes: A retrospective National Inpatient Sample database study.",
-  "doi": "10.1097/MD.0000000000050353",
-  "source": "PubMed",
-  "journal": "Medicine (Baltimore)",
-  "rank": "中科院医学4区(医学：内科4区) · IF 2.0 · JCR Q2",
-  "country": "中国",
-  "institution": "School of Health",
-  "corr_author": "Dong M",
-  "corr_email": "",
-  "summary": "- 研究目的：评估产妇抑郁和焦虑与多种不良产科及新生儿结局之间的关联。\n- 核心发现/数据：共纳入6,815,408例分娩住院记录，其中323,705例产妇被诊断为抑郁或焦虑。多因素分析显示，伴有抑郁或焦虑诊断的分娩住院其不良结局风险显著升高，包括胎儿畸形、重度子痫前期、绒毛膜羊膜炎、严重产褥感染、宫内死亡、前置胎盘、胎膜早破、产后出血、胎儿生长受限、子宫内膜炎、子宫破裂、胎盘早剥及早产。\n- 临床启示：在围产期风险评估和护理计划中应考虑产妇精神健康史，并继续在产前及产后开展心理健康筛查、简短干预和转诊。",
-  "abstract": "Maternal depression and anxiety are common perinatal conditions; however, large-scale, nationally representative evidence on their association with a comprehensive range of obstetric and neonatal outcomes remains limited. The study utilized the International Classification of Diseases, 9th and 10th Revisions, Clinical Modification (ICD-9-CM and ICD-10-CM) to identify diagnostic codes for depression, anxiety, and obstetric outcomes. Data from the National Inpatient Sample were analyzed. Categorical variable differences were assessed via the chi-square test. Univariate and multivariate regression analyses were conducted to evaluate the relationship between maternal depression and anxiety and obstetric outcomes, with forest plots displaying odds ratios and 95% confidence intervals. A total of 6815,408 birth hospitalizations were included, with 323,705 women diagnosed with depression or anxiety. Multivariable analysis showed that birth hospitalizations with a documented diagnosis of depression or anxiety had higher odds of several adverse obstetric and neonatal outcomes, including malformation, severe preeclampsia, chorioamnionitis, major puerperal infection, intrauterine death, placenta previa, premature rupture of membranes, postpartum hemorrhage, fetal growth restriction, endometritis, uterine rupture, placental abruption, and preterm birth. These findings suggest that depression and anxiety diagnoses during birth hospitalization are associated with several adverse obstetric and neonatal outcomes. Maternal mental health history should be considered when assessing perinatal risk and planning care. The results also support continued screening, brief intervention, and referral for mental health concerns during prenatal and postpartum care. Future prospective studies with predelivery mental health assessment are needed to better evaluate the temporal sequence and potential causal pathways."
- },
- {
-  "date": "2026-09-01",
   "pmid": "42675199",
   "title": "Comparative Ion Channel Transcriptomes of NK1R and Somatostatin Neurons in the PreBötzinger Complex of the Ventrolateral Medulla.",
   "doi": "10.1007/s12035-026-06162-7",
@@ -14998,5 +14968,35 @@
   "corr_email": "tainaka.takahisa.g2@f.mail.nagoya-u.ac.jp",
   "summary": "- 研究目的：评估无法一期吻合的食管闭锁患儿行多阶段修复后的长期功能与生长结局。\n- 核心发现/数据：纳入12例患儿，分期修复指征包括长段食管闭锁9例、低出生体重2例、呼吸不稳定1例。确定性重建中位年龄34天，11例恢复自体食管连续性、1例行胃上提；管饲依赖和呼吸支持分别从1岁时5例和5例降至5岁时2例和0例。中位年龄别体重Z评分1岁和5岁分别为-1.9和-2.7；6例需球囊扩张、4例需胃底折叠，随访期间1例死亡。\n- 临床启示：多阶段修复可在部分患儿中保留自体食管并促进功能逐步改善，但持续生长受损和频繁再干预提示需长期多学科随访。",
   "abstract": "To evaluate the long-term functional and growth outcomes after multistage repair for esophageal atresia (EA) when primary anastomosis was infeasible. We retrospectively reviewed patients who underwent multistage repair for EA between 2008 and 2018. Tube feeding dependence, respiratory support, and weight-for-age Z-scores were assessed at 1, 3, and 5 years of age. Postoperative interventions and mortality were also evaluated. Data were analyzed descriptively. Twelve patients were included. The indications for staged repair were long-gap EA in nine patients, low birth weight in two, and respiratory instability in one. Definitive reconstruction was performed at a median age of 34 days. Native esophageal continuity was achieved in 11 patients; one underwent gastric pull-up. Tube feeding and respiratory support decreased from five and five at 1 year to two and none at 5 years, respectively. The median weight-for-age Z-scores remained low, at - 1.9 and - 2.7 at 1 and 5 years, respectively. Balloon dilatation and fundoplication were required in six and four patients, respectively. One patient died during follow-up. Multistage repair may preserve the native esophagus and allow gradual functional improvement in selected patients with EA. However, persistent growth impairment and frequent reintervention support the need for long-term multidisciplinary follow-up."
+ },
+ {
+  "date": "2026-12-12",
+  "pmid": "43177767",
+  "title": "Disrupted gut IDO1-AhR signaling depletes ",
+  "doi": "10.1080/19490976.2026.2775799",
+  "source": "PubMed",
+  "journal": "Gut Microbes",
+  "rank": "中科院医学1区(微生物学1区/胃肠肝病学2区) · IF 15.3 · JCR Q1",
+  "country": "中国",
+  "institution": "Department of General Medical Ward",
+  "corr_author": "Li X",
+  "corr_email": "",
+  "summary": "- 研究目的：探讨Williams综合征神经行为异常是否由肠道IDO1-AhR信号紊乱驱动的肠-脑信号级联介导。\n- 核心发现/数据：研究刻画了一条与Williams综合征过度社交、认知障碍和焦虑等神经行为异常相关的肠-脑信号级联，并提示其由肠道IDO1-AhR信号破坏所驱动。可见摘要未提供具体关键数据，无法总结效应量或统计结果。\n- 临床启示：提示肠道IDO1-AhR轴可能成为Williams综合征神经行为症状的潜在干预靶点；但需完整研究数据验证其临床转化价值。",
+  "abstract": "Williams syndrome (WS) is a neurodevelopmental disorder defined by hallmark phenotypes including hypersociability, cognitive impairment and anxiety, and its pathogenic mechanisms remain incompletely understood. Here, we characterize a gut-brain signaling cascade linked to the neurobehavioral abnormalities driven by"
+ },
+ {
+  "date": "2026-12-12",
+  "pmid": "43173235",
+  "title": "Matched cohort comparison of primary laser vs primary anti-VEGF and deferred laser in the treatment of retinopathy of prematurity.",
+  "doi": "10.1038/s41433-026-05087-8",
+  "source": "PubMed",
+  "journal": "Eye (Lond)",
+  "rank": "中科院医学3区(眼科学3区) · IF 4.4 · JCR Q1",
+  "country": "美国",
+  "institution": "Boston Children's Hospital",
+  "corr_author": "Patel NA",
+  "corr_email": "Nimesh_patel2@meei.harvard.edu",
+  "summary": "- 研究目的：比较一期激光光凝与一期抗VEGF治疗后延期激光治疗早产儿视网膜病变（ROP）的视力和解剖结局。\n- 核心发现/数据：匹配后一期激光组70眼（37例）、抗VEGF后延期激光组70眼（36例）；抗VEGF组Zone 1病变比例显著更高（41% vs 2.9%，p<0.001）。2、4、6年等效球镜、最终视力（p=0.56）、视网膜脱离、斜视、弱视及不良事件均无显著差异。抗VEGF后延期激光组发育迟缓（59% vs 38%，p=0.008）和坏死性小肠结肠炎（44% vs 14%，p=0.009）更常见。\n- 临床启示：尽管抗VEGF后延期激光组Zone 1病变更多，其长期视力与解剖安全性结局与一期激光相当，可作为临床选择之一。但需关注该组更高的全身合并症负担并进行个体化评估和随访。",
+  "abstract": "To compare visual and anatomic outcomes between primary laser photocoagulation and or anti-VEGF therapy followed by deferred laser for peripheral avascular retina. This retrospective cohort study included patients treated for ROP between 2013-2023. Patients who underwent primary laser were matched 1:1 with patients who underwent anti-VEGF followed by deferred laser based on birth weight and gestational age. Primary outcomes included visual acuity, refractive error, and structural complications. After matching, 70 eyes of 37 patients (primary laser) and 70 eyes of 36 patients (anti-VEGF with deferred laser) were included. Zone 1 disease was significantly more prevalent in the anti-VEGF with deferred laser group (41% vs 2.9%; p < 0.001). Despite this difference in disease location, cycloplegic refraction spherical equivalent did not differ between groups at 2, 4, or 6 years (all p > 0.05). Visual acuity at final follow-up did not differ (p = 0.56). Retinal detachment, strabismus, and amblyopia rates were similar between groups (all p > 0.05). Adverse events were infrequent in both groups (2.9% vs 1.4%, p = 0.68). Developmental delay was more common in the anti-VEGF with deferred laser group (59% vs 38%; p = 0.008), which also had higher rates of necrotising enterocolitis (44% vs 14%; p = 0.009). Our matched cohort found no statistically significant differences in safety profiles or long-term outcomes, including visual acuity, amblyopia, strabismus, and refraction, between primary laser and anti-VEGF with deferred laser for the treatment of ROP, despite a 14-fold higher prevalence of zone 1 disease in the anti-VEGF with deferred laser group."
  }
 ]
