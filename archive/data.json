@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-09-02",
-  "pmid": "42680665",
-  "title": "Cochlear implantation for sensorineural hearing loss caused by neonatal hyperbilirubinemia.",
-  "doi": "10.1016/j.semperi.2026.152293",
-  "source": "PubMed",
-  "journal": "Semin Perinatol",
-  "rank": "中科院医学2区(妇产科学2区/儿科2区) · IF 3.2 · JCR Q1",
-  "country": "美国",
-  "institution": "Keck School of Medicine of the University of Southern California",
-  "corr_author": "Oghalai JS",
-  "corr_email": "oghalai@usc.edu",
-  "summary": "- 研究目的：综述新生儿高胆红素血症所致感音神经性听力损失及听神经病谱系障碍患者接受人工耳蜗植入的关键方面。\n- 核心发现/数据：胆红素对新生儿听觉通路具有神经毒性，导致严格听力测定标准难以确立；助听器试戴兼具诊断与治疗双重作用，可筛选适合或不适合人工耳蜗植入的患儿；最佳植入时机需平衡诊断确定性与早期干预，术后总体预后良好但个体差异较大。\n- 临床启示：临床应强调听力学监测、审慎选择植入时机并开展现实结果咨询，以优化患儿筛选和围手术期照护。",
-  "abstract": "Hyperbilirubinemia is a leading cause of sensorineural hearing loss (SNHL) and auditory neuropathy spectrum disorder (ANSD) in neonates. This review synthesizes current evidence to describe key aspects of cochlear implantation (CI) in neonates with hyperbilirubinemia. To educate a wide audience on the pathophysiology, audiometric challenges, hearing aid trial considerations, optimal timing, and expected outcomes of CI in neonates with bilirubin-induced hearing loss. A comprehensive review was conducted on PubMed and Cochrane databases to explore current clinical practice guidance for evaluating neonates with hyperbilirubinemia for CI. Bilirubin has neurotoxic effects on the auditory pathway in neonates, making it challenging to have strict audiometric criteria for CI. Hearing trials serve the dual purpose of diagnosis and therapy for infants with hearing loss and can identify strong candidates for CI or, conversely, exclude children who may not benefit from CI. Optimal timing of CI balances diagnostic certainty with earlier intervention. Provider counseling is crucial in preparing families for expected outcomes after CI, which are generally favorable, but can vary among infants depending on factors such as interdisciplinary care coordination. Audiologic monitoring, careful CI decision-making, and realistic outcome counseling optimize candidate selection and care for neonates with bilirubin-induced hearing loss."
- },
- {
-  "date": "2026-09-02",
   "pmid": "42680521",
   "title": "Implementation and evaluation of a quality improvement initiative for central venous catheter management in neonates undergoing therapeutic hypothermia for perinatal asphyxia.",
   "doi": "10.1136/bmjpo-2026-004817",
@@ -14998,5 +14983,20 @@
   "corr_email": "",
   "summary": "- 研究目的：报告一例胆总管囊肿内伴浸润性癌的胆管导管内乳头状肿瘤（IPNB）病例，并强调囊肿组织病理学检查及术后长期监测的重要性。\n- 核心发现/数据：患者为58岁女性，因梗阻性黄疸就诊，影像学发现大型Todani I型胆总管囊肿并有两个可疑恶性的实性壁结节。胆道引流后行完整囊肿切除、胆囊切除及Roux-en-Y肝管空肠吻合术，病理示2型IPNB伴高级别异型增生及浸润性腺癌灶。术后恢复顺利，随访3年临床状况良好且无复发证据。\n- 临床启示：胆总管囊肿可能伴发IPNB及浸润性胆道恶性肿瘤，应进行彻底的组织病理学检查。囊肿切除后仍需长期监测，以警惕复发或相关恶性肿瘤。",
   "abstract": "Choledochal cysts are congenital biliary abnormalities associated with an increased risk of pancreaticobiliary malignancy. Intraductal papillary neoplasm of the bile duct (IPNB) is a rare biliary neoplasm with variable malignant potential. We report a 58-year-old woman who presented with obstructive jaundice and underwent investigation revealing a large Todani type I choledochal cyst with two solid mural components suspicious for malignancy. Following biliary drainage, she underwent complete cyst excision, cholecystectomy, and Roux-en-Y hepaticojejunostomy. Histopathological examination demonstrated type 2 IPNB with high-grade dysplasia and foci of invasive adenocarcinoma. Her postoperative recovery was uneventful, and she remained clinically well without evidence of recurrence at three years. This case highlights the importance of thorough histopathological examination of choledochal cysts, given the potential for associated biliary neoplasia and invasive malignancy. Long-term surveillance remains important following cyst excision."
+ },
+ {
+  "date": "2026-12-14",
+  "pmid": "43181044",
+  "title": "Norwood Timing in Neonates with Hypoplastic Left Heart Syndrome: Impact on In-Hospital Outcomes.",
+  "doi": "10.1177/21501351261507037",
+  "source": "PubMed",
+  "journal": "World J Pediatr Congenit Heart Surg",
+  "rank": "中科院医学4区(心脏和心血管系统4区) · IF 0.9",
+  "country": "美国",
+  "institution": "Ward Family Heart Center",
+  "corr_author": "Parra DA",
+  "corr_email": "",
+  "summary": "- 研究目的：评估足月新生儿左心发育不良综合征（HLHS）行Norwood手术的时机对住院结局的影响。\n- 核心发现/数据：共纳入2718例患儿，53.7%（1459/2718）在3-6天手术，总体院内死亡率为10%（272/2718），各手术年龄组间无差异。多变量分析显示手术年龄与死亡或复合不良结局（死亡、移植、术后ECMO、心脏骤停）无关；限制性立方样条提示死亡率呈U形趋势，最低点在3-6天（非线性关系）。\n- 临床启示：存活至手术的足月HLHS新生儿中，3-6天手术与最低死亡趋势相关，但手术年龄并非独立预后因素，临床决策仍需个体化。",
+  "abstract": "BackgroundThe optimal timing of the Norwood procedure in neonates with hypoplastic left heart syndrome (HLHS) remains uncertain.MethodsWe analyzed the Pediatric Health Information System (PHIS) database (2016-2025) for term neonates who survived to undergo the Norwood procedure within 30 days of age. Patients were stratified by operative age (0-2, 3-6, 7-14, and 15-30 days). Mixed-effects logistic regression and restricted cubic splines assessed associations between operative age and outcomes. Hybrid palliation was examined separately.ResultsOf 2718 neonates, 53.7% (1459/2718) underwent surgery at 3-6 days. Overall in-hospital mortality was 10% (272/2718), with no difference across groups. On multivariable analysis, age was not associated with mortality or composite adverse outcome (death, transplant, postoperative extracorporeal membrane oxygenation [ECMO], cardiac arrest). Spline analysis demonstrated a U-shaped mortality trend with the nadir at 3-6 days (nonlinear"
  }
 ]
