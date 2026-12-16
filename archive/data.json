@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-09-03",
-  "pmid": "42686003",
-  "title": "Anti-inflammatory mechanisms of breast milk exosomes in neonatal immune development.",
-  "doi": "10.1016/j.lfs.2026.124668",
-  "source": "PubMed",
-  "journal": "Life Sci",
-  "rank": "中科院医学3区(药学2区/医学：研究与实验3区) · IF 6.4 · JCR Q1",
-  "country": "希腊",
-  "institution": "Medical School",
-  "corr_author": "Piperi C",
-  "corr_email": "cpiperi@med.uoa.gr",
-  "summary": "- 研究目的：探讨母乳外泌体（BMEs）在新生儿免疫发育中的抗炎机制及其潜在临床应用价值。  \n- 核心发现/数据：BMEs为30-150 nm的细胞外囊泡，通过携带miRNA、蛋白质和脂质等生物活性分子调节先天性和适应性免疫，并维持肠道上皮屏障完整性。其可通过调控TLR4/MyD88/NF-κB、MAPK和PI3K/AKT等关键信号通路，减轻坏死性小肠结肠炎（NEC）等炎症性肠病症状，抗炎效应一致且显著。  \n- 临床启示：BMEs有望作为药物纳米载体用于高危新生儿炎症性疾病的治疗，但需解决异质性、大规模分离与处理等挑战，未来多组学研究可进一步推动其临床转化。",
-  "abstract": "Breast milk exosomes (ΒΜΕs) are extracellular vesicles of 30-150 nm that have currently attracted research attention due to their protective role in neonatal immune development. Their bioactive cargos, including miRNAs, proteins and lipids, have been shown to facilitate cellular communication and regulate various physiological processes. In the present article, we explore known molecular mechanisms through which ΒΜΕs affect innate and adaptive immunity as well as the integrity of the intestinal epithelial barrier. BMEs can reduce symptoms of inflammatory intestinal diseases, such as necrotizing enterocolitis (NEC) by regulating key signaling pathways, including TLR4/MyD88/NF-κB, MAPK and PI3K/AKT. Their unique characteristics highlight the potential to serve as drug nanocarriers for therapeutic interventions especially in high-risk neonatal inflammatory diseases. Although the clinical application of ΒΜΕs needs to overcome several challenges such as heterogeneity, large-scale isolation and processing of ΒΜΕs, their anti-inflammatory effects are consistent and significant. Future multi-omics analyses for the comprehensive understanding of the molecular mechanisms through which exosomes exert immunomodulation are expected to reveal new opportunities to improve the health of vulnerable neonates."
- },
- {
-  "date": "2026-09-03",
-  "pmid": "42684416",
-  "title": "Antimicrobial-associated adverse events in neonates: an integrated literature review and FAERS pharmacovigilance analysis.",
-  "doi": "10.1007/s00210-026-05873-x",
-  "source": "PubMed",
-  "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-  "rank": "中科院医学4区(药学4区) · IF 4.0 · JCR Q2",
-  "country": "中国",
-  "institution": "Rizhao Hospital of Traditional Chinese Medicine",
-  "corr_author": "Zhuang L",
-  "corr_email": "rzszyyyzjzx@rz.shandong.cn",
-  "summary": "- 研究目的：综合新生儿抗菌药物相关不良事件的文献证据，并结合FAERS药物警戒数据分析其安全性信号。\n- 核心发现/数据：文献将新生儿抗菌药物相关AE归为继发/耐药感染、急性器官毒性、远期发育或代谢后遗症三类；FAERS分析纳入639例新生儿报告，识别出97个不成比例信号，涉及20个SOC，常见PT包括系统性念珠菌感染、新生儿坏死性小肠结肠炎、败血症等。突出信号包括：氟康唑和氨苄西林与肠梗阻相关（ROR分别为75.95和59.51），两性霉素B和氟康唑与毛细血管渗漏综合征相关（ROR分别为312.26和296.66），伏立康唑和氟康唑与多器官功能障碍综合征相关（ROR分别为65.13和52.86）。\n- 临床启示：应谨慎且个体化使用新生儿抗菌药物，在NICU中强化抗菌药物管理、个体化给药及器官特异性监测，并将结果视为关联而非因果证据。",
-  "abstract": "Antimicrobials are among the most frequently used drug classes in neonates, yet their safety profile remains incompletely characterized because neonatal pharmacokinetics, organ immaturity, off-label prescribing, and under-reporting complicate adverse event (AE) detection. This review aimed to synthesize published evidence on antimicrobial-associated AEs in neonates and to contextualize these findings using pharmacovigilance signals from the FDA Adverse Event Reporting System (FAERS). A structured literature review was conducted in PubMed, Embase, and the Cochrane Library to identify studies reporting AEs associated with antimicrobial exposure in neonates and preterm infants. In parallel, FAERS reports from Q1 2004 to Q2 2024 were retrieved through OpenVigil 2.1 for 12 commonly used antimicrobial agents: gentamicin, vancomycin, fluconazole, ampicillin, amphotericin B, metronidazole, piperacillin, meropenem, amikacin, amoxicillin, voriconazole, and cefotaxime. Reporting odds ratio, proportional reporting ratio, and Bayesian confidence propagation neural network analyses were used to identify disproportionality signals. AEs were classified using MedDRA Preferred Terms(PTs) and System Organ Classes (SOCs). Published evidence grouped neonatal antimicrobial-associated AEs into three clinically relevant categories: secondary or resistant infections, immediate organ toxicity, and longer-term developmental or metabolic sequelae. The FAERS analysis identified 639 eligible neonatal reports and 97 disproportionality signals across 20 SOCs. The most frequently represented categories were infections and infestations, gastrointestinal disorders, and hepatobiliary disorders. Prominent PTs included systemic Candida infection, necrotizing enterocolitis neonatal, sepsis, respiratory disorder, multiple organ dysfunction syndrome, liver abscess, intestinal obstruction, hepatotoxicity, and tubulointerstitial nephritis. Notably, intestinal obstruction was associated with fluconazole (ROR: 75.95) and ampicillin (ROR: 59.51); capillary leak syndrome was detected for amphotericin B (ROR: 312.26) and fluconazole (ROR: 296.66); and multiple organ dysfunction syndrome was observed with voriconazole (ROR: 65.13) and fluconazole (ROR: 52.86). These signals are insufficiently characterized in the neonatal antimicrobial safety literature and warrant further investigation. This review provides a comprehensive synthesis of literature and pharmacovigilance data to support cautious and individualized antimicrobial use in neonates. Given the multifactorial nature of neonatal outcomes, these findings should be interpreted as associations rather than definitive causal relationships. Clinically, our results support conservative antimicrobial stewardship, individualized dosing, and organ-specific monitoring in routine neonatal intensive care unit (NICU) care. Future research should prioritize gestational age-stratified analyses and prospective registries linking antimicrobial exposure to long-term outcomes to define drug-specific safety profiles."
- },
- {
-  "date": "2026-09-03",
   "pmid": "42686207",
   "title": "Potential Neonatal Donors in Australia: A National Cohort Study.",
   "doi": "10.1542/peds.2025-075110",
@@ -14998,5 +14968,35 @@
   "corr_email": "",
   "summary": "- 研究目的：开发一种基于3D打印与硅胶混合制造的患者特异性儿童腹膜后手术模拟器，并初步评估其解剖真实性与在高危术中场景（如模拟大血管损伤）中的教育实用性。\n- 核心发现/数据：12名小儿外科医生（6名主治医师、6名受训医师）参与多学科模拟手术室工作坊并填写5分制Likert问卷。解剖代表性评分4.3/5、空间关系4.7/5、整体真实感4.6/5，而组织质地一致性评分相对较低（3.6/5）；在支持手术决策（4.8/5）、手术入路规划（4.6/5）及多学科团队协作（5.0/5）方面均获好评，参与者强烈支持将该模型纳入小儿外科培训体系。\n- 临床启示：该模拟器具有良好的解剖真实感和感知教育价值，可作为可重复、可推广的工具用于复杂儿童腹膜后肿瘤手术及罕见高危术中事件的团队化训练，弥补真实病例暴露不足；但组织质感等有待改进，尚需进一步验证其对真实手术能力的迁移效果。",
   "abstract": "BackgroundTraining in pediatric oncologic retroperitoneal surgery is challenging because of complex anatomical relationships, tumor-related anatomical distortion, and limited opportunities for exposure to rare, high-risk intraoperative events. Three-dimensional (3D) printing offers opportunities to develop anatomically realistic models for simulation-based surgical education. This study aimed to develop a patient-specific pediatric retroperitoneal simulator and preliminarily evaluate its anatomical realism and perceived educational usefulness in a high-acuity surgical scenario.MethodsA pediatric retroperitoneal simulator was developed using a hybrid manufacturing approach combining 3D-printed structural components and silicone-based anatomical structures. The model was incorporated into a multidisciplinary simulated operating room workshop involving an open surgical approach to a pre-exposed retroperitoneum and the management of a simulated major vascular injury. Twelve pediatric surgeons (6 attending surgeons and 6 trainees) participated and completed an individual questionnaire using a five-point Likert scale to assess anatomical realism, tissue characteristics, perceived educational usefulness, and potential training applications.ResultsParticipants provided favorable ratings for anatomical representation (4.3/5), spatial relationships (4.7/5), and overall realism (4.6/5), while tissue consistency received a comparatively lower score (3.6/5). The simulator was also rated favorably for supporting surgical decision-making (4.8/5), surgical approach planning (4.6/5), and multidisciplinary team coordination (5.0/5). Participants expressed strong support for incorporating the model into pediatric surgical training.ConclusionsThis patient-specific pediatric retroperitoneal simulator demonstrated high perceived anatomical realism and perceived educational usefulness, supporting its potential as an innovative, reproducible training tool for complex surgical scenarios."
+ },
+ {
+  "date": "2026-12-16",
+  "pmid": "43192766",
+  "title": "Diagnostic Accuracy and Clinical Feasibility of Smartphone-Based Retinal Imaging for Retinopathy of Prematurity: A Systematic Review.",
+  "doi": "10.1016/j.oret.2026.12.007",
+  "source": "PubMed",
+  "journal": "Ophthalmol Retina",
+  "rank": "中科院医学2区(眼科学1区) · IF 5.9",
+  "country": "加拿大",
+  "institution": "The University of British Columbia",
+  "corr_author": "Dotchin SA",
+  "corr_email": "sadotchi@ucalgary.ca",
+  "summary": "- 研究目的：评估智能手机眼底成像（SBFI）用于早产儿或低出生体重儿ROP筛查的诊断准确性、图像可分级性、可行性和实施特征，并与公认参考标准比较。\n- 核心发现/数据：共纳入7个国家11项研究、627名婴儿（1364眼）；5项报告诊断准确性，灵敏度55%～100%、特异度81.5%～100%，随疾病阈值、成像系统和研究方法而异。6项报告图像可分级率78.6%～98.4%，运动伪影、对焦不佳、瞳孔扩张受限和外周视野受限是常见不可分级原因；9项报告实施结局，外周视野受限和操作者培训需求是主要推广障碍。因疾病定义、成像系统、参考标准和诊断四格表报告异质性大，未能进行Meta分析。\n- 临床启示：现有证据支持SBFI作为ROP筛查的可行辅助手段，尤其在资源有限地区，但敏感度不稳定，对轻度病变的可靠性有限。需统一诊断阈值、报告框架和图像采集方案，以明确其作为眼科医师检查辅助工具的作用。",
+  "abstract": "To evaluate the diagnostic accuracy, image gradability, feasibility, and implementation characteristics of smartphone-based fundus imaging (SBFI) for retinopathy of prematurity (ROP) screening in preterm or low-birth-weight infants compared with accepted reference standards. Retinopathy of prematurity is a leading cause of preventable childhood blindness worldwide. Although binocular indirect ophthalmoscopy (BIO) remains the reference standard for diagnosis, access to experienced ophthalmologists is limited in many low-resource settings. SBFI may provide a portable, lower-cost alternative to improve access to ROP screening; however, its accuracy is unknown. MEDLINE (Ovid), Embase (Ovid), Web of Science Core Collection, Scopus, and the Cochrane Central Register of Controlled Trials (CENTRAL) were searched from inception to August 15, 2025. Eligible studies evaluated SBFI for ROP detection or screening in preterm or low-birth-weight infants using an accepted reference standard (e.g., BIO or RetCam). Two reviewers independently screened studies, extracted data, and assessed risk of bias using QUADAS-3. The review was prospectively registered in PROSPERO (CRD420261353773). Eleven studies comprising 627 infants (1,364 eyes) across seven countries were included. Five studies reported diagnostic accuracy outcomes. Sensitivity ranged from 55% to 100% and specificity from 81.5% to 100%, varying by disease threshold (any ROP, referral-warranted ROP, or treatment-requiring ROP), imaging system, and methodology. Six studies reported image gradability, ranging from 78.6% to 98.4%. Motion artifact, poor image focus, limited pupillary dilation, and restricted peripheral visualization were the most commonly reported causes of ungradable images. Nine studies reported implementation outcomes, with limited peripheral field of view and operator training requirements as the principal barriers to adoption. Meta-analysis was not feasible because of substantial heterogeneity in disease definitions, imaging systems, reference standards, and incomplete reporting of diagnostic contingency data. SBFI demonstrates variable reported diagnostic accuracy for ROP screening, with consistently high specificity but less consistent sensitivity, particularly for milder disease. Current evidence supports SBFI as a feasible adjunctive screening modality, especially in resource-limited settings; however, methodological heterogeneity and inconsistent reporting limit confidence in the evidence base. Standardized diagnostic thresholds, reporting frameworks, and image acquisition protocols are needed to define the role of SBFI as an adjunct to ophthalmologist examination."
+ },
+ {
+  "date": "2026-12-16",
+  "pmid": "43192532",
+  "title": "Delayed diagnosis of a bucket-handle imperforate anus in a seven-week-old infant: A case report.",
+  "doi": "10.1177/19345798261517767",
+  "source": "PubMed",
+  "journal": "J Neonatal Perinatal Med",
+  "rank": "IF 1.0",
+  "country": "法国",
+  "institution": "Nancy Regional University Hospital Center: Children's Hospital",
+  "corr_author": "Lemelle JL",
+  "corr_email": "",
+  "summary": "- 研究目的：报告一例7周婴儿桶柄样肛门闭锁延迟诊断的病例，强调低位肛门直肠畸形可能被新生儿筛查漏诊。\n- 核心发现/数据：肛门直肠畸形发生率约1/5000活产，桶柄样畸形为低位变异，因存在通畅瘘管允许胎便排出，可在早期新生儿筛查中被漏诊。患儿出生时仅依据24小时内排胎便判定肛门正常，未行会阴视诊；7周时会阴检查发现中线皮桥将肛门开口一分为二，形成右侧通畅会阴瘘和左侧盲端瘘，确诊桶柄样肛门闭锁。VACTERL筛查阴性，仅见孤立性卵圆孔未闭；经Hegar扩张器序列扩张及前矢状入路肛门成形术（ASARP）后，4年随访无症状且控便功能良好。\n- 临床启示：新生儿正常排胎便不能排除低位肛门直肠畸形，常规新生儿检查必须包括会阴部视诊，以避免诊断延迟。",
+  "abstract": "Anorectal malformations (ARMs) occur in approximately 1 in 5000 live births. The \"bucket-handle\" deformity is a low-type variant that can elude early neonatal screening if a permeable fistula allows meconium to pass. We report the case of a 7-week-old full-term boy referred for abdominal distension and the inability to insert a prescribed suppository. Routine neonatal assessment at birth had documented a normal anus based solely on the passage of meconium within 24 hours, without a formal perineal inspection. Perineal examination at 7 weeks revealed a midline skin bridge bisecting the anal orifice, creating a permeable right-sided perineal fistula and a blind left-sided fistula, confirming a bucket-handle imperforate anus. Screening for associated VACTERL anomalies was negative, revealing only an isolated patent foramen ovale. Initial management involved serial fistula dilation with Hegar dilators, followed by a definitive minimal anterior sagittal anoplasty (ASARP). Postoperative management included a structured anal dilation protocol. At a 4-year follow-up, the patient remains asymptomatic with excellent functional continence. This case highlights that normal neonatal meconium passage does not exclude low ARMs. It underscores the critical need for mandatory visual perineal inspection during routine newborn checks to avoid prolonged diagnostic delays."
  }
 ]
