@@ -2170,5 +2170,21 @@
  "ophthalmology. retina": {
   "badge": "中科院医学2区(眼科学1区) · IF 5.9",
   "_ts": "2026-12-16"
+ },
+ "zhonghua er ke za zhi = chinese journal of pediatrics": {
+  "badge": "",
+  "_ts": "2026-12-16"
+ },
+ "obesity surgery": {
+  "badge": "中科院医学3区(外科3区) · IF 3.4 · JCR Q1",
+  "_ts": "2026-12-16"
+ },
+ "international journal of legal medicine": {
+  "badge": "中科院医学3区(医学：法1区) · IF 2.6 · JCR Q1",
+  "_ts": "2026-12-16"
+ },
+ "biorxiv : the preprint server for biology": {
+  "badge": "",
+  "_ts": "2026-12-16"
  }
 }
