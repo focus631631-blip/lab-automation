@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-09-03",
-  "pmid": "42684482",
-  "title": "The Use of Inhaled Nitric Oxide After Pediatric Cardiac Surgery.",
-  "doi": "10.1007/s00246-026-04457-z",
-  "source": "PubMed",
-  "journal": "Pediatr Cardiol",
-  "rank": "中科院医学4区(儿科3区/心脏和心血管系统4区) · IF 1.3 · JCR Q3",
-  "country": "美国",
-  "institution": "The Children's Hospital of Philadelphia",
-  "corr_author": "Diddle JW",
-  "corr_email": "diddlej@chop.edu",
-  "summary": "- 研究目的：评估儿童心脏术后吸入一氧化氮（iNO）的当前应用现状及其临床影响。\n- 核心发现/数据：该回顾性分析纳入了儿科心脏重症监护研究联盟（PC4）的全部患者，但摘要未提供具体病例数或结局数据。摘要指出iNO可降低肺血管阻力并改善肺气体交换，但现有关于其在儿童心脏术后使用模式及疗效的数据有限。\n- 临床启示：提示儿童心脏术后iNO的临床应用仍缺乏充分证据，需进一步研究明确其适用人群与获益边界，以指导规范化使用。",
-  "abstract": "Inhaled nitric oxide (iNO) lowers pulmonary vascular resistance and improves pulmonary gas exchange. It has become a common therapy following pediatric cardiac surgery, but there are limited data on its current use or clinical impact in this population. This retrospective analysis reviewed all patients within the Pediatric Cardiac Critical Care Consortium (PC"
- },
- {
-  "date": "2026-09-03",
   "pmid": "42686003",
   "title": "Anti-inflammatory mechanisms of breast milk exosomes in neonatal immune development.",
   "doi": "10.1016/j.lfs.2026.124668",
@@ -14998,5 +14983,20 @@
   "corr_email": "",
   "summary": "- 研究目的：综述胆管畸形（CM）与肝胆恶性肿瘤相关的解剖、病理、分子及外科因素，并总结其恶变风险与监测策略。\n- 核心发现/数据：汇总分析（多来自成人或混合年龄队列）提示CM恶性病变患病率约10%–11%，主要见于Ⅰ型和Ⅳ型；胰胆管合流异常、胆汁淤积、慢性炎症及反复上皮损伤可能驱动化生-异型增生-癌变，但尚无单一明确分子通路。恶性肿瘤以胆管癌最常见，其次为胆囊癌；完整切除可降低但无法消除风险，残留胆管上皮可在数十年后发生异时性癌，现有数据不足以判断重建方式或手术入路是否改变风险。\n- 临床启示：对CM患者应长期随访，尤其ⅣA型、残留组织、既往引流或不完全切除、癌前组织学或反复炎症者；目前尚无经验证的监测方案，可采用临床评估、肝功能、胆道影像、CA19-9及成人期持续监测等务实策略。",
   "abstract": "Choledochal malformations (CM) are congenital biliary abnormalities associated with an increased lifetime risk of hepatobiliary malignancy. This review summarizes anatomical, pathological, molecular, and surgical factors related to malignant transformation and to surveillance. Pooled analyses, largely from adult or mixed-age cohorts, suggest a malignancy prevalence of 10-11%, predominantly in types I and IV CM. Pancreaticobiliary malunion, biliary stasis, chronic inflammation, and repeated epithelial injury may drive metaplasia-dysplasia-carcinoma progression, although no single molecular pathway is established. Cholangiocarcinoma predominates, followed by gallbladder carcinoma. Complete excision reduces but does not eliminate the risk. Metachronous cancers may arise decades later in residual biliary epithelium. Current data are insufficient to determine whether reconstruction or the operative approach alters risk. Lifelong follow-up is justified, especially for patients with type IVA disease, residual tissue, previous drainage or incomplete excision, premalignant histology, or recurrent inflammation. No surveillance protocol has been validated. Pragmatic follow-up may include clinical assessment, liver biochemistry, biliary imaging, carbohydrate antigen 19-9 testing, and surveillance in adults. Koledok malformasyonları (KM), yaşam boyu hepatobiliyer malignite riskini artıran konjenital safra yolu anomalileridir. Bu derleme, malign dönüşümle ilişkili anatomik, patolojik, moleküler ve cerrahi faktörleri ve izlem gerekliliğini özetlemektedir. Çoğunlukla erişkin veya karma yaş gruplarına ait havuzlanmış analizler, malignite prevalansının yaklaşık %10-11 olduğunu ve olguların çoğunun tip I ve IV KM’de görüldüğünü göstermektedir. Pankreatikobiliyer bileşke anomalisi, safra stazı, kronik enflamasyon ve tekrarlayan epitelyal hasar, metaplazi-displazi-karsinom ilerlemesini destekleyebilir; ancak tek bir moleküler yol tanımlanmamıştır. En sık kolanjiyokarsinom, ardından safra kesesi karsinomu görülür. Tam eksizyon riski azaltır ancak ortadan kaldırmaz. Rezidüel safra yolu epitelinden on yıllar sonra metakron tümörler gelişebilir. Rekonstrüksiyon veya cerrahi yaklaşımın riski etkileyip etkilemediğine dair mevcut veriler yetersizdir. Özellikle tip IVA hastalık, rezidüel doku, önceki drenaj veya inkomplet eksizyon, premalign histoloji ya da tekrarlayan enflamasyon varlığında yaşam boyu izlem gereklidir. Doğrulanmış bir izlem protokolü yoktur. Pratik yaklaşım klinik değerlendirme, karaciğer biyokimyası, biliyer görüntüleme, karbonhidrat antijeni 19-9 ve erişkinlikte süren takipten oluşabilir."
+ },
+ {
+  "date": "2026-12-16",
+  "pmid": "43191629",
+  "title": "Development and Preliminary Validation of a Pediatric Retroperitoneal Simulator for High-Acuity Intraoperative Scenarios.",
+  "doi": "10.1177/15533506261518130",
+  "source": "PubMed",
+  "journal": "Surg Innov",
+  "rank": "中科院医学4区(外科4区) · IF 2.2 · JCR Q2",
+  "country": "西班牙",
+  "institution": "Vall d'Hebron Research Institute (VHIR)",
+  "corr_author": "Guillén Burrieza G",
+  "corr_email": "",
+  "summary": "- 研究目的：开发一种基于3D打印与硅胶混合制造的患者特异性儿童腹膜后手术模拟器，并初步评估其解剖真实性与在高危术中场景（如模拟大血管损伤）中的教育实用性。\n- 核心发现/数据：12名小儿外科医生（6名主治医师、6名受训医师）参与多学科模拟手术室工作坊并填写5分制Likert问卷。解剖代表性评分4.3/5、空间关系4.7/5、整体真实感4.6/5，而组织质地一致性评分相对较低（3.6/5）；在支持手术决策（4.8/5）、手术入路规划（4.6/5）及多学科团队协作（5.0/5）方面均获好评，参与者强烈支持将该模型纳入小儿外科培训体系。\n- 临床启示：该模拟器具有良好的解剖真实感和感知教育价值，可作为可重复、可推广的工具用于复杂儿童腹膜后肿瘤手术及罕见高危术中事件的团队化训练，弥补真实病例暴露不足；但组织质感等有待改进，尚需进一步验证其对真实手术能力的迁移效果。",
+  "abstract": "BackgroundTraining in pediatric oncologic retroperitoneal surgery is challenging because of complex anatomical relationships, tumor-related anatomical distortion, and limited opportunities for exposure to rare, high-risk intraoperative events. Three-dimensional (3D) printing offers opportunities to develop anatomically realistic models for simulation-based surgical education. This study aimed to develop a patient-specific pediatric retroperitoneal simulator and preliminarily evaluate its anatomical realism and perceived educational usefulness in a high-acuity surgical scenario.MethodsA pediatric retroperitoneal simulator was developed using a hybrid manufacturing approach combining 3D-printed structural components and silicone-based anatomical structures. The model was incorporated into a multidisciplinary simulated operating room workshop involving an open surgical approach to a pre-exposed retroperitoneum and the management of a simulated major vascular injury. Twelve pediatric surgeons (6 attending surgeons and 6 trainees) participated and completed an individual questionnaire using a five-point Likert scale to assess anatomical realism, tissue characteristics, perceived educational usefulness, and potential training applications.ResultsParticipants provided favorable ratings for anatomical representation (4.3/5), spatial relationships (4.7/5), and overall realism (4.6/5), while tissue consistency received a comparatively lower score (3.6/5). The simulator was also rated favorably for supporting surgical decision-making (4.8/5), surgical approach planning (4.6/5), and multidisciplinary team coordination (5.0/5). Participants expressed strong support for incorporating the model into pediatric surgical training.ConclusionsThis patient-specific pediatric retroperitoneal simulator demonstrated high perceived anatomical realism and perceived educational usefulness, supporting its potential as an innovative, reproducible training tool for complex surgical scenarios."
  }
 ]
