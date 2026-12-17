@@ -2194,5 +2194,9 @@
  "pediatric discovery": {
   "badge": "",
   "_ts": "2026-12-16"
+ },
+ "critical care explorations": {
+  "badge": "IF 2.9",
+  "_ts": "2026-12-17"
  }
 }
