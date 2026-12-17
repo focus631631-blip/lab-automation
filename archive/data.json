@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-09-05",
-  "pmid": "42696645",
-  "title": "Congenital Diaphragmatic Hernia: A Review of Evaluation and Management.",
-  "doi": "10.1097/OGX.0000000000001588",
-  "source": "PubMed",
-  "journal": "Obstet Gynecol Surv",
-  "rank": "中科院医学4区(妇产科学4区) · IF 4.7 · JCR Q1",
-  "country": "美国",
-  "institution": "Duke University School of Medicine",
-  "corr_author": "Kuller JA",
-  "corr_email": "",
-  "summary": "- 研究目的：总结先天性膈疝（CDH）的病因、诊断与管理证据，重点关注风险分层和围产期多学科策略。\n- 核心发现/数据：CDH新生儿存活率与长期结局主要取决于肺发育不良的严重程度。预后相关因素包括胎儿肺组织可测量量、胃及肝脏位置、膈疝侧别（右侧 vs. 左侧）、潜在遗传学诊断及伴随畸形（尤其是心脏畸形）。产前确诊CDH的胎儿应转诊至三级中心进行产前监测和分娩。\n- 临床启示：CDH虽具较高病死率与并发症率，但重视产前诊断和规范化多学科管理，有助于改善患儿的生存质量。",
-  "abstract": "Congenital diaphragmatic hernia (CDH) has significant implications for neonatal morbidity and mortality that require multidisciplinary antenatal and post-delivery care. To describe the current evidence behind the etiology, diagnosis, and management of congenital diaphragmatic hernia, with specific attention to risk stratification, multidisciplinary management strategies, fetal cardiovascular morbidity, genetic evaluation, and surgical management of this condition. Evidence for this review was acquired through a comprehensive search of PubMed-indexed articles using MeSH terms and text to search for concepts related to \"Congenital Diaphragmatic Hernia,\" \"prenatal diagnosis,\" \"genetics,\" \"fetal therapy,\" \"embryology,\" \"extracorporeal life support,\" \"surgical management,\" \"prognosis,\" and their synonyms. Neonatal survival and long-term outcomes vary by severity of CDH and are primarily driven by the development of pulmonary hypoplasia. Various factors, including the amount of measurable fetal lung tissue, stomach and liver position, side (right vs. left) of CDH, underlying genetic diagnoses, and concomitant anomalies (especially cardiac) contribute to the prognosis in the setting of prenatally diagnosed CDH. Given the need for multidisciplinary care coordination and anticipated postnatal surgical management, patients identified with a CDH in their fetus should be referred to a tertiary center for antenatal surveillance and delivery. CDH is associated with high morbidity and mortality; continued attention to prenatal diagnosis and multidisciplinary management of this condition may help improve the quality of life for affected patients."
- },
- {
-  "date": "2026-09-05",
-  "pmid": "42696284",
-  "title": "State-Level Abortion Policies and Infant Health Outcomes.",
-  "doi": "10.1001/jamanetworkopen.2026.30990",
-  "source": "PubMed",
-  "journal": "JAMA Netw Open",
-  "rank": "中科院医学1区(医学：内科1区) · IF 11.7 · JCR Q1",
-  "country": "Oakland",
-  "institution": "University of California",
-  "corr_author": "Ralph L",
-  "corr_email": "",
-  "summary": "- 研究目的：评估美国州级多种堕胎政策与婴儿健康结局（低出生体重、早产、低Apgar评分、婴儿死亡）之间的关联。\n- 核心发现/数据：在64,789,079例活产单胎中，5项堕胎政策与不良婴儿健康结局增加相关：医生-only要求（低出生体重aOR 1.03，早产aOR 1.05）、6周胎儿心跳禁令（早产aOR 1.04）、20周胎儿疼痛禁令（低Apgar评分aOR 1.21）、超声信息要求（低Apgar评分aOR 1.12）、私立保险禁令（早产aOR 1.04）及医院转诊协议要求（低出生体重aOR 1.02，早产aOR 1.02）。相反，等待期（aOR 0.97）和药物流产当面要求（aOR 0.98）与低出生体重减少相关。\n- 临床启示：提示临床医师应关注不仅限于完全堕胎禁令的多种堕胎政策对围产期健康的潜在不利影响，并加强对相关孕妇的产前监测与支持。",
-  "abstract": "Previous research has found associations between abortion policies and infant health. Differing methods complicate understanding which abortion policies matter for infant health. To examine associations between multiple state-level abortion policies and infant health. This retrospective cohort study obtained birth certificate data and cohort-linked birth-infant death files and used logistic regression, adjusting for individual and state controls, state-year combination fixed effects, state-specific time trends, and standard errors clustered by state, with sensitivity analyses to identify robust findings. Participants included liveborn singleton births in the US from 2005 to 2022. Data were analyzed from January 2025, to June 7, 2026. Eleven abortion policies. The primary outcomes were low birth weight (<2500 g), preterm birth (<37 weeks), low Apgar score (<7), and infant death. Among 64 789 079 births, the mean (SD) maternal age was 28.2 (6.0) years; 6.5% (n = 4 193 951) of neonates were low birth weight, 10.3% (n = 6 664 535) were preterm, 1.8% (n = 1 142 835) had a low Apgar score, and 0.53% (n = 341 399) died; 1.6% (n = 1 006 123) of mothers had no prenatal care, and 23.6% (n = 14 449 109) had late prenatal care. Waiting periods (adjusted odds ratio [aOR], 0.97 [95% CI, 0.96-0.99]) and medication abortion in-person requirements (aOR, 0.98 [95% CI, 0.97-0.99]) were associated with decreased low birth weight. For clinician-type qualifications, ambiguity regarding advanced practice clinician provision was associated with decreased infant deaths (aOR, 0.69 [95% CI, 0.58-0.83]), physician-only requirements were associated with increased low birth weight (aOR, 1.03 [95% CI, 1.01-1.05]) and preterm birth (aOR, 1.05 [95% CI, 1.02-1.07]), and advance practice clinician provision of medication abortion only was associated with increased low birth weight (aOR, 1.03 [95% CI, 1.01-1.05]). The 6-week, fetal heartbeat bans were associated with increased preterm births (aOR, 1.04 [95% CI, 1.00-1.07]); the 20-week, fetal pain bans were associated with increased low Apgar score (aOR, 1.21 [95% CI, 1.06-1.38]); ultrasonography information requirements were associated with increased low Apgar scores (aOR, 1.12 [95% CI, 1.02-1.24]); private insurance bans were associated with increased preterm births (aOR, 1.04 [95% CI, 1.01-1.07]); and hospital transfer agreement requirements were associated with increased low birth weight (aOR, 1.02 [95% CI, 1.00-1.03]) and increased preterm births (aOR, 1.02 [95% CI, 1.00-1.03]). In this cohort study of US births, 5 abortion policies were associated with multiple increased adverse infant health outcomes, whereas 2 were associated with decreased low birth weight. Findings suggest multiple types of abortion policies-and not only total abortion bans-are relevant for infant health."
- },
- {
-  "date": "2026-09-05",
   "pmid": "42696043",
   "title": "PHACE syndrome: a systematic literature review and illustrative case report of a patient with severe cerebrovascular and neurodevelopmental sequelae.",
   "doi": "10.1007/s10072-026-09372-y",
@@ -14998,5 +14968,35 @@
   "corr_email": "",
   "summary": "- 研究目的：确定儿童心血管手术后声带麻痹（VCP）的总体发生率，并评估实施普遍新生儿筛查",
   "abstract": "Vocal cord paralysis (VCP) is a recognized complication after pediatric cardiovascular surgery (CVS), particularly in neonates and in procedures involving the aortic arch or ductus arteriosus. VCP increases postoperative morbidity, including respiratory complications, feeding difficulties, and prolonged hospitalization. Its incidence is likely underestimated because of inconsistent screening practices. To determine the overall incidence of VCP after CVS in a pediatric cohort and to evaluate the impact of implementing a universal neonatal screening program at our institution. A single-center analytical, longitudinal observational cohort study was conducted, comparing 2 consecutive cohorts who underwent CVS between 2018 and 2024. Neonates (<30 days) were analyzed in 2 periods: prescreening (P1: 2018-2021) and postscreening (P2: 2022-2024). Laryngeal evaluation was performed only in symptomatic neonates in P1, whereas all neonates underwent systematic screening in P2. Among 767 procedures, the overall incidence of VCP was 6.7%, with a markedly higher incidence in neonates (21%). Neonatal VCP increased from 44% in P1 to 55.8% in P2 (P = .129). Systematic screening enabled the detection of asymptomatic cases (8%) and identified VCP after procedures not involving the aortic arch (37.5% in P2 vs. 0% in P1). Universal neonatal screening may facilitate earlier diagnosis of VCP, safer feeding strategies, and nursing-led airway monitoring. It may also reveal VCP after surgeries traditionally considered low-risk. Further research is needed to assess long-term clinical and functional outcomes."
+ },
+ {
+  "date": "2026-12-17",
+  "pmid": "43199727",
+  "title": "Rare Case of Subperiosteal Abscess in a Neonate With Literature Review.",
+  "doi": "10.1002/lary.71128",
+  "source": "PubMed",
+  "journal": "Laryngoscope",
+  "rank": "中科院医学3区(医学：研究与实验3区/耳鼻喉科学3区) · IF 2.0 · JCR Q2",
+  "country": "美国",
+  "institution": "New York Medical College",
+  "corr_author": "Halderman A",
+  "corr_email": "",
+  "summary": "- 研究目的：报道一例新生儿骨膜下脓肿（SPOA）并结合文献复习，补充这一罕见病的诊疗资料。\n- 核心发现/数据：1959—2023年文献仅报道6例新生儿SPOA，本例为第7例；患儿为14天足月男婴，表现为左眶周水肿、红斑和发热，影像见左眶内侧2×0.8×1.8 cm SPOA及左鼻前外侧壁1.6×0.5×1 cm积液（考虑泪囊破裂），经内镜鼻内引流及分期泪囊鼻腔吻合术处理。既往6例平均发病年龄17天，最常见病因为筛窦炎（4例），金黄色葡萄球菌培养阳性率100%。\n- 临床启示：新生儿SPOA虽极罕见，但面对眶周红肿伴发热应警惕并尽早影像评估；治疗可考虑内镜鼻内引流，合并鼻泪管阻塞或泪囊病变时需分期泪囊鼻腔吻合术，并覆盖金黄色葡萄球菌。",
+  "abstract": "Subperiosteal abscess (SPOA) in neonates is highly unusual due to the lack of sinus pneumatization at the time of birth. From 1959-2023, only six cases of neonatal SPOAs have been reported. To add to the literature about this rare phenomenon, we present a case of SPOA in a neonate and review the pertinent literature. Case report with review of the literature. A search of PubMed was conducted using the search terms \"subperiosteal abscess,\" \"neonate,\" and \"newborn.\" Abstracts and manuscripts were reviewed and included if they reported on a subperiosteal abscess in a neonate (defined as the first 30 days of life). A 14-day-old male born at full term presented with left periorbital edema, erythema, and fever. Imaging revealed a 2 × 0.8 × 1.8 cm SPOA of the left medial orbit with a separate 1.6 × 0.5 × 1 cm fluid collection of the left anterior lateral nasal wall felt to represent rupture of the lacrimal sac. The abscesses were managed by endoscopic endonasal drainage and staged dacryocystorhinostomy. Only 6 cases of neonatal SPOAs have been reported making the current case the seventh. The average age of patients presenting with neonatal SPOA was 17 days. The most common underlying etiology was ethmoiditis (n = 4). Staphylococcus aureus was cultured in 100% of cases. This case highlights the rarity for SPOA arising from nasolacrimal duct obstruction and serves as an important educational tool for future recognition, diagnosis, and treatment of similar cases."
+ },
+ {
+  "date": "2026-12-17",
+  "pmid": "43202978",
+  "title": "Minimal enteral feeding during therapeutic hypothermia in neonates with hypoxic-ischemic encephalopathy: a prospective descriptive observational study.",
+  "doi": "10.1590/1984-0462/2026/44/2026119",
+  "source": "PubMed",
+  "journal": "Rev Paul Pediatr",
+  "rank": "",
+  "country": "巴西",
+  "institution": "",
+  "corr_author": "Méio MDBB",
+  "corr_email": "",
+  "summary": "- 研究目的：描述临床稳定的≥35周中重度缺氧缺血性脑病（HIE）接受治疗性低温新生儿中，最小肠内喂养的实施情况及喂养相关和部分临床结局。\n- 核心发现/数据：111例中77例符合稳定标准并接受最小肠内喂养（方案推荐人乳20 mL/kg/d，低温开始后12小时启动且降温期间不增量），34例未喂养；喂养组中位胎龄39周、出生体重3198 g、启动时间20小时，达到完全肠内喂养中位7天，静脉支持中位8天。未观察到坏死性小肠结肠炎，培养阳性脓毒症4例（5.2%）；65例（84.4%）出院回家，10例（13.0%）转院，2例（2.6%）死亡。\n- 临床启示：对临床稳定的HIE低温治疗新生儿，按机构方案实施最小肠内喂养可行，且本队列未出现NEC；但结果为描述性研究，不能作因果推断，需谨慎用于临床决策。",
+  "abstract": "To describe minimal enteral feeding and feeding-related and selected clinical outcomes among clinically stable neonates born at ≥35 weeks' gestation with moderate or severe hypoxic-ischemic encephalopathy undergoing therapeutic hypothermia. This observational, prospective descriptive study was conducted from December 2019 to March 2026 in a tertiary neonatal unit. Eligibility for feeding required mean arterial pressure ≥40 mmHg, absence of specified gastrointestinal signs, and overall clinical stability. The protocol recommended human milk at 20 mL/kg/day, starting 12 hours after initiation of hypothermia, without volume advancement during cooling. Outcomes were time to full enteral feeding, duration of intravenous support, necrotizing enterocolitis, and culture-positive sepsis. Of 111 neonates, 77 met the stability criteria and received minimal enteral feeding; 34 did not meet the criteria and were not fed. Among fed neonates, median gestational age was 39 weeks (interquartile range: 38-40), birth weight was 3198 g (interquartile range: 2725-3460), and time to feeding initiation was 20 hours (interquartile range: 15-26). Median time to full enteral feeding was seven days (interquartile range: 7-8), and intravenous support lasted eight days (interquartile range: 7-10). No cases of necrotizing enterocolitis were observed; four neonates (5.2%) had culture-positive sepsis. A total of 65 (84.4%) neonates were discharged home, ten (13.0%) were transferred, and two (2.6%) died. Minimal enteral feeding was provided according to an institutional protocol to clinically stable neonates undergoing therapeutic hypothermia. These findings should be interpreted descriptively and do not support causal inference."
  }
 ]
