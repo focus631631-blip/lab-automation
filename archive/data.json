@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-09-06",
-  "pmid": "42699514",
-  "title": "Successful surgical intervention and management of biliary atresia in a 4-month-old infant: a case report.",
-  "doi": "10.1097/RC9.0000000000000888",
-  "source": "PubMed",
-  "journal": "Int J Surg Case Rep",
-  "rank": "中科院医学4区(外科4区) · IF 0.6",
-  "country": "Afghanistan",
-  "institution": "Afghan Arya Specialty Hospital Herat",
-  "corr_author": "Yama M",
-  "corr_email": "",
-  "summary": "- 研究目的：报告一例4月龄婴儿在资源有限环境中晚期就诊的胆道闭锁成功手术治疗的罕见案例。\n- 核心发现/数据：患儿总胆红素18.8 mg/dL、直接胆红素17.2 mg/dL，超声示胆囊闭锁及三角索征；行扩大肝门分离和Roux-en-Y肝门空肠吻合术后，辅以糖皮质激素和熊去氧胆酸治疗，肝功能及临床状况持续改善，随访时黄疸完全消退。\n- 临床启示：即使超过传统60-90天手术窗口，经谨慎选择的晚期胆道闭锁患儿仍可能实现成功胆汁引流；延迟就诊不应自动排除手术治疗。",
-  "abstract": "Biliary atresia (BA) is a progressive fibro-obliterative disorder of the biliary tract that causes cholestasis, cirrhosis, and liver failure if left untreated. Kasai portoenterostomy (KP) is the standard initial treatment, with better outcomes when performed early. We report a rare case of successful surgical management of late-presenting BA at 4 months of age in a resource-limited setting. A 4-month-old girl presented with persistent jaundice, pale stools, dark urine, and hepatomegaly. She had previously been treated for neonatal hepatitis without improvement. Laboratory evaluation showed conjugated hyperbilirubinemia (total bilirubin 18.8 mg/dL, direct bilirubin 17.2 mg/dL). Ultrasonography demonstrated an atretic gallbladder and a triangular cord sign suggestive of BA. Due to limited access to advanced diagnostic modalities, the diagnosis was established based on clinical, laboratory, ultra-sonographic, and intraoperative findings. Extended hilar dissection and a wide Roux-en-Y hepatic portoenterostomy were performed. Postoperative management included corticosteroids and ursodeoxycholic acid. Progressive improvement in liver function tests and clinical status was observed, with complete resolution of jaundice during follow-up. Although KP performed within 60-90 days provides the best outcomes, selected late-presenting patients may still achieve successful bile drainage. This case emphasizes the importance of careful patient selection, meticulous surgical technique, and optimized postoperative management, even beyond the traditional therapeutic window. Delayed presentation should not automatically exclude infants with BA from surgical treatment. Early recognition, referral, and appropriate surgical management remain essential to improve outcomes in late-presenting cases."
- },
- {
-  "date": "2026-09-06",
   "pmid": "42700076",
   "title": "Clinical outcomes and longitudinal growth trajectories in preterm infants fed donor human milk versus formula: A retrospective cohort study.",
   "doi": "10.1097/MD.0000000000050588",
@@ -14998,5 +14983,20 @@
   "corr_email": "",
   "summary": "- 研究目的：为先天性心脏病（CHD）婴儿坏死性小肠结肠炎（NEC）的诊断评估与急性期管理制定临床实践指南，以填补该人群诊疗共识不足。\n- 核心发现/数据：系统综述纳入107篇符合标准文献，生成104条推荐，最终49条达成共识并纳入指南；其中32条为强推荐，但50%的证据质量低或极低；推荐涵盖危险因素、诊断、管理、预后及喂养考虑。\n- 临床启示：该指南为CHD婴儿NEC的住院管理提供共识框架，但诊断和管理仍存在挑战且多数推荐证据质量有限，提示需持续开展相关研究。",
   "abstract": "Necrotising enterocolitis is a significant cause of morbidity and mortality among infants with CHD. There is a lack of consensus regarding the diagnostic workup and management of necrotising enterocolitis in the acute care cardiology setting. The Paediatric Acute Care Cardiology Collaborative undertook the creation of this clinical practice guideline to address this deficit. An expert panel of paediatric cardiologists, general paediatric surgeons, cardiac advanced practice providers, a cardiac intensivist, a cardiothoracic surgeon, a neonatologist, a paediatric radiologist, a cardiac dietician, a paediatric gastroenterologist, and a clinical pharmacist with expertise in cardiology was created. The literature was systematically reviewed for relevant articles about necrotising enterocolitis in the CHD population. Using the modified Delphi technique, recommendations were generated and put through iterative Delphi rounds to achieve consensus for inclusion. Based on the 107 articles that met the inclusion criteria, 104 recommendations were generated, 49 of which achieved consensus and are included in this guideline. These recommendations address risk factors, diagnosis, management, prognosis, and feeding considerations surrounding necrotising enterocolitis in the CHD population. Of the 49 recommendations that met consensus, 32 are strong recommendations, though 50% have low or very low quality of evidence. This clinical practice guideline provides recommendations for the inpatient management of necrotising enterocolitis and also highlights the challenges to diagnosis and management of this condition in the CHD population. Despite exhaustive literature review, most of the recommendations are supported by low or very low quality of evidence, emphasising the need for continued research in this subject."
+ },
+ {
+  "date": "2026-12-19",
+  "pmid": "43210576",
+  "title": "Congenital anomalous fibrous bands causing ileal entrapment and perforation in a 500-gram extremely preterm neonate: A case report.",
+  "doi": "10.1097/MD.0000000000051960",
+  "source": "PubMed",
+  "journal": "Medicine (Baltimore)",
+  "rank": "中科院医学4区(医学：内科4区) · IF 2.0 · JCR Q2",
+  "country": "中国",
+  "institution": "Shanxi Medical University",
+  "corr_author": "Wang L",
+  "corr_email": "",
+  "summary": "- 研究目的：报道一例500 g极早产儿因先天性异常纤维带导致回肠嵌顿和穿孔的病例，强调极低出生体重儿气腹需扩大鉴别诊断。\n- 核心发现/数据：患儿为24 1/7周、500 g男婴，生后第10天出现进行性腹胀、腹壁青紫、少尿及气腹，初期考虑自发性肠穿孔和坏死性小肠结肠炎；开腹发现2条先天性异常纤维带嵌顿回肠段及其系膜，伴局部坏死和2处相邻穿孔，行纤维带离断、约3 cm回肠切除及双筒回肠造口，病理示非特异性透壁坏死、出血和急性炎症。单次床旁腹腔穿刺抽出约20 mL血性液体但未置管，持续气腹和腹部情况恶化后行手术；术后严重凝血病持续、临床疑诊弥散性血管内凝血，约30小时后家属撤除生命支持。\n- 临床启示：极低出生体重儿出现不明原因气腹时，应将先天性机械性病变（包括先天性异常纤维带）纳入鉴别诊断；腹腔穿刺仅可临时减压而不能确诊，需及时重新评估并考虑外科探查。",
+  "abstract": "In extremely low birth weight (ELBW) neonates, pneumoperitoneum commonly prompts consideration of spontaneous intestinal perforation (SIP) and necrotizing enterocolitis (NEC). Congenital fibrous or adhesion bands are recognized mechanical causes of neonatal intestinal obstruction but may be difficult to diagnose preoperatively. Mechanical intestinal lesions caused by congenital structural abnormalities may progress rapidly and can have serious consequences in physiologically vulnerable preterm neonates. This case highlights the importance of maintaining a broad differential diagnosis in ELBW neonates with acute abdominal deterioration and pneumoperitoneum. A male neonate born at 24 1/7 weeks' gestation and weighing 500 grams developed progressive abdominal distension, bluish discoloration of the abdominal wall, oliguria, and pneumoperitoneum on postnatal day 10. SIP and NEC were initially considered. Laparotomy identified 2 congenital anomalous fibrous bands (CAFBs) entrapping an ileal segment and its mesentery, with localized necrosis and 2 closely spaced perforations. Enteral feeding was stopped, gastrointestinal decompression was initiated, intravenous fluid therapy was adjusted, and antibiotics were escalated to meropenem. A single bedside peritoneal needle aspiration (PNA) yielded approximately 20 mL of hemorrhagic fluid without drain placement. Persistent pneumoperitoneum and worsening abdominal findings prompted laparotomy, band division, resection of approximately 3 cm of ileum, and double-barrel ileostomy. Histopathology showed nonspecific transmural necrosis, hemorrhage, and acute inflammation. Severe perioperative coagulopathy persisted despite transfusion and hemostatic support, with disseminated intravascular coagulation suspected clinically. Approximately 30 hours after surgery, the family withdrew life-sustaining treatment and took the neonate home; the exact time of death was unknown. Congenital mechanical lesions, including CAFBs, should remain in the differential diagnosis for ELBW neonates with pneumoperitoneum of uncertain cause. PNA provided temporary decompression without establishing the diagnosis; the mechanical lesion was identified at surgical exploration after reassessment."
  }
 ]
