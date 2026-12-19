@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-09-06",
-  "pmid": "42700234",
-  "title": "Automated fetal magnetic resonance imaging lung segmentation for rapid lung volume estimation across diverse pulmonary hypoplasia phenotypes.",
-  "doi": "10.1007/s00247-026-06765-1",
-  "source": "PubMed",
-  "journal": "Pediatr Radiol",
-  "rank": "中科院医学3区(儿科2区/核医学3区) · IF 2.5 · JCR Q1",
-  "country": "美国",
-  "institution": "Department of Radiology and Medical Imaging",
-  "corr_author": "Choi JJ",
-  "corr_email": "jungwhan.choi@cchmc.org",
-  "summary": "- 研究目的：评估自动化胎儿MRI肺分割能否在多种肺发育不全表型中实现快速可靠的肺容积评估。\n- 核心发现/数据：基于906例胎儿MRI（平均孕周27.1周，范围16–38周），自动化总肺容积（TLV）估计与人工测量一致性优异（ICC 0.955，平均DSC 0.81±0.10，中位APE 11.1%），推理时间平均每例4秒；预测肺容积百分比（PPLV）性能较低（ICC 0.727，DSC 0.76±0.12，APE 14.5%），人工修正25个最差TLV结果平均耗时3.1分钟/例。\n- 临床启示：自动化肺分割可快速估算TLV，提升临床工作流程效率，同时保留对疑难病例的专家审核环节。",
-  "abstract": "Fetal magnetic resonance imaging (MRI)-derived lung volume measurements are used for prenatal risk stratification in conditions associated with pulmonary hypoplasia, but manual segmentation is time-intensive. To evaluate whether automated fetal MRI lung segmentation enables rapid and reliable volumetric assessment across diverse pulmonary hypoplasia phenotypes. In this retrospective study, fetal MRI examinations performed from 2016 to 2025 with expert-adjudicated lung segmentations obtained during clinical care were used for model development and testing. Automated segmentation pipelines were developed for total lung volume (TLV) and percent predicted lung volume (PPLV). Performance was assessed using Dice similarity coefficient (DSC), absolute percentage error (APE), Bland-Altman analysis, intraclass correlation coefficient (ICC), case-level risk-category agreement, and inference time. Lowest-performing TLV outputs were adjudicated by a fetal radiologist to simulate a human-in-the-loop workflow. The final dataset included 906 fetal MRI examinations with complete and recoverable lung segmentations, acquired at a mean gestational age of 27.1 weeks, range 16-38 weeks. Automated TLV estimation showed excellent agreement with manual volumetry (ICC, 0.955; mean DSC, 0.81±0.10; median APE 11.1%). Automated PPLV estimation showed lower performance (ICC, 0.727; mean DSC, 0.76±0.12; median APE 14.5%). Mean inference time was 4 s per examination. Correction of the 25 lowest-performing TLV outputs required 3.1 min per case. Automated fetal MRI lung segmentation enables rapid TLV estimation across diverse pulmonary hypoplasia phenotypes and may improve clinical workflow efficiency while preserving expert oversight for challenging cases."
- },
- {
-  "date": "2026-09-06",
   "pmid": "42699809",
   "title": "Pericardial-diaphragmatic malformation with intrapericardial diaphragmatic eventration in a cat.",
   "doi": "未提供",
@@ -14998,5 +14983,20 @@
   "corr_email": "amaral.douglas@unifesp.br",
   "summary": "- 研究目的：系统评价并荟萃分析食管闭锁（EA）修复术后儿童经活检人群嗜酸性食管炎（EoE）的患病率，并探讨活检策略、分母及病例定义对其影响。\n- 核心发现/数据：共纳入13个队列，其中11个具有活检分母（946例接受活检儿童，146例诊断为EoE）；EoE合并患病率为15.9%（95%CI 12.9%–19.4%），相当于约每6例活检儿童中1例，证据确定性为中等。活检策略和病例定义与患病率无显著关联（但统计效能有限）；采用全队列分母增加了异质性，但未改变合并估计。长段型解剖证据尚不充分。\n- 临床启示：EA修复术后应重视EoE筛查，尤其在规范化随访活检人群中患病率较高；临床研究与随访需采用基于方案的监测和明确分母，以提高估计可比性。",
   "abstract": "Eosinophilic esophagitis (EoE) is reported far more often in children with repaired esophageal atresia (EA) than in unselected children. Published estimates range from 4% to more than 40%, the extremes reflecting different denominators and case definitions. We estimated EoE prevalence among biopsied children and its relation to biopsy strategy, denominator, and case definition. We searched four databases to July 4, 2026, for cohorts reporting EoE (≥15 eosinophils per high-power field) after repair. The primary analysis included only cohorts with a biopsied denominator; cohorts with only a whole-cohort denominator entered a sensitivity analysis. Random-effects models were used; certainty was rated with the Grading of Recommendations Assessment, Development and Evaluation approach. Of 13 cohorts, 11 (946 biopsied children; 146 with EoE) had a biopsied denominator. Prevalence was 15.9% (95% confidence interval 12.9%-19.4%; I EoE is found in approximately one in six biopsied children after EA repair under surveillance or mixed biopsy practices (moderate certainty). Biopsy strategy and case definition were not associated with prevalence, although power was limited; whole-cohort denominators increased heterogeneity without changing the estimate. Comparable estimates require protocol-based surveillance with defined denominators. Evidence on long-gap anatomy is inconclusive."
+ },
+ {
+  "date": "2026-12-19",
+  "pmid": "43212367",
+  "title": "Can chest CT differentiate between low-risk and higher risk congenital lung lesions in infants?",
+  "doi": "10.1007/s00383-026-06734-7",
+  "source": "PubMed",
+  "journal": "Pediatr Surg Int",
+  "rank": "中科院医学3区(儿科3区/外科3区) · IF 1.8 · JCR Q2",
+  "country": "美国",
+  "institution": "Indiana University School of Medicine",
+  "corr_author": "Karmazyn B",
+  "corr_email": "Bkarmazy@iu.edu",
+  "summary": "- 研究目的：评估胸部CT能否区分婴幼儿低危先天性肺病变（肺隔离症和CPAM 2型）与较高危病变（CPAM 1型和胸膜肺母细胞瘤[PPB]），以支持保守治疗患者的选择。\n- 核心发现/数据：回顾性纳入83例经胸部CT并有病理证实的婴幼儿，低危73例（CPAM 2型伴/不伴隔离51例、孤立性隔离18例、其他良性4例），较高危10例（CPAM 1型8例、I型PPB 2例）。在中高诊断置信度下，两名放射科医师的敏感性均为100%，特异性分别为89.2%和93.1%，阴性预测值均为100%；观察者间一致性几乎完美（98.4%，κ=0.95）。CT将系统动脉供血或显著过度充气归为低危，将单发囊肿、囊肿>2 cm或无系统供血的复杂囊肿归为较高危。\n- 临床启示：胸部CT可可靠区分较高危与低危先天性肺病变，并支持筛选适合保守治疗的患儿。中高置信度CT评估的阴性预测值为100%，有助于排除较高危病变，但仍需结合临床和病理/随访综合判断。",
+  "abstract": "To determine whether chest CT can differentiate low-risk congenital lung lesions (pulmonary sequestration and CPAM type 2) from higher-risk lesions (CPAM type 1 and pleuropulmonary blastoma [PPB]) and thereby support the selection of patients for conservative management. In this retrospective study (2003-2024), we identified infants with congenital lung lesions who underwent chest CT and subsequent pathologic confirmation. Two pediatric radiologists independently reviewed the anonymized CT scans, blinded to clinical and pathologic data. Lesions with a systemic arterial supply or predominant hyperinflation were classified as low risk; those with a solitary cyst, a cyst > 2 cm, or a complex cyst without systemic supply were classified as higher risk. Diagnostic confidence was graded as low, moderate, or high. Pathologic diagnosis served as the reference standard, and Cohen's kappa was used to assess interobserver agreement. Eighty-three children (52 male) were included. Low-risk lesions (n = 73) comprised CPAM type 2 with or without sequestration (n = 51), isolated sequestration (n = 18), and other benign lesions (n = 4). Higher-risk lesions (n = 10) included CPAM type 1 (n = 8) and type I PPB (n = 2). For moderate-to-high-confidence diagnoses, sensitivity was 100% for both radiologists; specificity was 89.2% and 93.1%; and the negative predictive value was 100%. Interobserver agreement was almost perfect (98.4%; κ = 0.95). Chest CT enables reliable differentiation of higher-risk from low-risk congenital lung lesions and can guide the selection of candidates for conservative management."
  }
 ]
