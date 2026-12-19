@@ -2206,5 +2206,21 @@
  "human pathology": {
   "badge": "中科院医学3区(病理学2区) · IF 3.0 · JCR Q2",
   "_ts": "2026-12-18"
+ },
+ "anaesthesia, critical care & pain medicine": {
+  "badge": "中科院医学2区(麻醉学3区/危重病医学3区) · IF 5.4 · JCR Q1",
+  "_ts": "2026-12-19"
+ },
+ "nanomedicine : nanotechnology, biology, and medicine": {
+  "badge": "中科院医学3区(医学：研究与实验3区/纳米科技3区) · IF 4.3 · JCR Q2",
+  "_ts": "2026-12-19"
+ },
+ "toxicon : official journal of the international society on toxinology": {
+  "badge": "",
+  "_ts": "2026-12-19"
+ },
+ "journal of obstetric, gynecologic, and neonatal nursing : jognn": {
+  "badge": "",
+  "_ts": "2026-12-19"
  }
 }
