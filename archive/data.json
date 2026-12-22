@@ -1,20 +1,5 @@
 [
  {
-  "date": "2026-09-08",
-  "pmid": "42706730",
-  "title": "Prevalence of cytomegalovirus in infants with cholestasis and response to oral antiviral therapy: A prospective cohort study.",
-  "doi": "10.1002/jpn3.70572",
-  "source": "PubMed",
-  "journal": "J Pediatr Gastroenterol Nutr",
-  "rank": "中科院医学3区(儿科3区/胃肠肝病学4区/营养学4区) · IF 3.1 · JCR Q1",
-  "country": "印度",
-  "institution": "All India Institute of Medical Sciences",
-  "corr_author": "Mishra B",
-  "corr_email": "",
-  "summary": "- 研究目的：评估婴儿胆汁淤积症中巨细胞病毒（CMV）的感染率，以及口服抗病毒治疗对CMV相关胆汁淤积的疗效。  \n- 核心发现/数据：在147例胆汁淤积婴儿中，CMV感染率为50%（74/147），其中外科亚组为65%（40/62）；口服抗病毒治疗后，51%（38/74）实现病毒清除和生化改善，且无严重不良反应。18个月自体肝存活率方面，内科亚组为66%，外科亚组为30%；CMV阳性且接受抗病毒治疗的外科亚组存活率与CMV阴性者相当（HR 0.91, 95%CI 0.51-1.61），而CMV阳性内科亚组即使治疗存活率仍更低（HR 2.86, 95%CI 1.34-6.12）。  \n- 临床启示：CMV感染在婴儿胆汁淤积中常见且地区差异明显；对胆汁淤积婴儿筛查CMV并考虑口服抗病毒治疗可能有助于改善外科相关病例的预后，但内科病例中CMV阳性提示更差预后，需进一步多中心随机对照研究验证。",
-  "abstract": "Cholestasis of infancy is characterized by abnormal production or obstruction to bile flow. The link between cytomegalovirus infection and the effectiveness of oral antiviral therapy in cytomegalovirus-related cholestasis remains unclear. This study assessed cytomegalovirus prevalence and antiviral response in infants with cholestasis. This single-center prospective study enrolled 147 consecutive cases of infantile cholestasis between May 2023 and December 2024. Participants were subcategorized into those with surgical or medical causes of cholestasis. Cytomegalovirus infection was identified using one of three methods: qualitative urine cytomegalovirus DNA polymerase chain reaction, cytomegalovirus immunoglobulin M, or liver biopsy for inclusion bodies. All cytomegalovirus-positive cases received oral antiviral therapy for 3 months. The outcomes evaluated included viral and biochemical clearance and survival at 18-month follow-up. Cytomegalovirus infection was detected in 50% (74/147) of the cholestatic cohort, with 65% (40/62) prevalence in the surgical subgroup. Viral clearance and improvement in biochemical profile were observed in 51% (38/74) of cytomegalovirus-positive antiviral-treated cases without serious adverse effects. Eighteen months' native liver survival was 66% (56/85) in the medical subgroup and 30% (19/62) in the surgical subgroup, irrespective of cytomegalovirus infection status. Survival rates in the cytomegalovirus-positive treated surgical subgroup matched those of the cytomegalovirus-negative counterparts (hazard ratio [HR] 0.91, 95% confidence interval [CI] 0.51-1.61; p = 0.73). In contrast, the cytomegalovirus-positive medical subgroup demonstrated lower survival than their cytomegalovirus-negative counterparts despite antiviral therapy (HR 2.86, 95% CI 1.34-6.12; p < 0.01). The prevalence of cytomegalovirus infection in infantile cholestasis varies regionally. Native liver survival was not worse in cytomegalovirus-positive antiviral-treated surgical cases than in cytomegalovirus-negative infants, however a multicentre randomized control trial is needed to confirm these findings."
- },
- {
   "date": "2026-09-09",
   "pmid": "42709694",
   "title": "Factors Associated With Mortality in Patients Requiring Extracorporeal Membrane Oxygenation Following the Norwood Procedure: A Systematic Review and Meta-Analysis.",
@@ -14998,5 +14983,20 @@
   "corr_email": "jazou@utmb.edu",
   "summary": "- 研究目的：比较儿童胆总管囊肿切除术后行肝管十二指肠吻合术（HD）与肝管空肠吻合术（HJ）的术后并发症及再手术结局。\n- 核心发现/数据：基于TriNetX多机构数据库2004—2024年数据，共纳入187例患儿（HJ 157例，HD 30例），女性占76.5%，中位年龄2岁。与HJ相比，HD组术后180天内胆道梗阻（40.0% vs 12.7%，P<0.001）、吻合口狭窄（16.7% vs 4.5%，P=0.027）及反流/胃炎（23.3% vs 7.0%，P=0.012）的发生率均显著更高，但两组总体再手术率均较低。\n- 临床启示：在儿童胆总管囊肿切除后的胆道重建中，HD相较于HJ与更高的胆道梗阻、吻合口狭窄及反流/胃炎风险相关，提示HJ可能为更优选择；但受限于样本量及手术指征等潜在混杂因素，结果需谨慎解读并进一步验证。",
   "abstract": "Choledochal cysts, affecting one in 100,000-150,000 births, are typically managed with excision and biliary-enteric reconstruction via hepaticoduodenostomy (HD) or hepaticojejunostomy (HJ). Currently, there is limited evidence comparing the two reconstructive approaches, leaving selection to surgeon experience and preference. Pediatric patients (<18 y) who underwent choledochal cyst excision with HD or HJ from 2004 to 2024 were identified using the TriNetX database. Rates of complications, reoperations, and infections occurring up to six months postoperatively were compared between the two techniques. A total of 157 patients underwent HJ, and 30 underwent HD. Choledochal cysts were most commonly diagnosed in females (76.5%), with a median age of 2. Compared to HJ, pediatric patients who underwent HD were more likely to develop biliary obstruction (40.0% versus 12.7%, P < 0.001), anastomotic strictures (16.7% versus 4.5%, P = 0.027), and reflux/gastritis (23.3% versus 7.0%, P = 0.012). Overall, reoperation rates were low in both groups. In this multi-institutional cohort, HD was associated with higher 180-day rates of biliary obstruction, anastomotic strictures, and reflux/gastritis than HJ. These findings may help inform surgical decision-making; however, they should be interpreted cautiously given limitations in cohort size and potential confounders related to surgical indication."
+ },
+ {
+  "date": "2026-12-22",
+  "pmid": "43225897",
+  "title": "The Intraoperative Cholangiogram as the First Clue: Identification and Endoscopic Management of an Incidental Type 3 Choledochal Cyst in the Setting of Periampullary Diverticulum.",
+  "doi": "10.14309/crj.0000000000002435",
+  "source": "PubMed",
+  "journal": "ACG Case Rep J",
+  "rank": "中科院医学4区(胃肠肝病学4区) · IF 0.6",
+  "country": "美国",
+  "institution": "Baylor College of Medicine",
+  "corr_author": "Ayoub F",
+  "corr_email": "",
+  "summary": "- 研究目的：报告一例术中胆道造影作为首个诊断线索识别偶然性3型胆总管囊肿并合并壶腹周围憩室、随后经内镜管理的病例。\n- 核心发现/数据：77岁女性因右上腹痛疑诊急性胆囊炎合并胆总管结石，CT、超声及MRCP均未明确诊断，外院ERCP因壶腹周围憩室伴憩室内乳头失败；术中胆道造影显示造影剂未进入小肠，成为关键诊断线索，后续ERCP确认壶腹周围憩室与偶然性3型胆总管囊肿共存。行胆道括约肌切开并置入覆膜金属支架后，2个月随访影像学完全缓解。\n- 临床启示：术中胆道造影对识别隐匿性壶腹部病变具有重要价值；壶腹周围憩室与3型胆总管囊肿罕见共存可扭曲壶腹解剖并延误诊断，需结合内镜评估与治疗。",
+  "abstract": "Type 3 choledochal cysts (choledochoceles) are the rarest Todani subtype and are frequently missed on cross-sectional imaging. We report a 77-year-old woman with dementia presenting with right upper quadrant pain attributed to acute cholecystitis with choledocholithiasis. Computed tomography, ultrasound, and magnetic resonance cholangiopancreatography failed to identify the underlying diagnosis. Endoscopic retrograde cholangiopancreatography (ERCP) at an outside institution failed due to a periampullary diverticulum with an intradiverticular ampulla. An intraoperative cholangiogram demonstrated absent contrast flow into the small bowel, serving as the sentinel diagnostic clue. Subsequent endoscopic retrograde cholangiopancreatography confirmed coexisting periampullary diverticulum and an incidental type 3 choledochal cyst. Biliary sphincterotomy with covered metal stent placement achieved complete radiographic resolution at 2-month follow-up. This case underscores the underrecognized diagnostic role of intraoperative cholangiography in identifying occult ampullary pathology, and highlights the rare and diagnostically challenging coexistence of a juxtapapillary diverticulum and a type 3 choledochal cyst-2 distinct anomalies that together distorted ampullary anatomy and delayed diagnosis."
  }
 ]
