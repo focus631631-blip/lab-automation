@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-09-09",
-  "pmid": "42709694",
-  "title": "Factors Associated With Mortality in Patients Requiring Extracorporeal Membrane Oxygenation Following the Norwood Procedure: A Systematic Review and Meta-Analysis.",
-  "doi": "10.1177/21501351261472471",
-  "source": "PubMed",
-  "journal": "World J Pediatr Congenit Heart Surg",
-  "rank": "中科院医学4区(心脏和心血管系统4区) · IF 0.9",
-  "country": "英国",
-  "institution": "University College London",
-  "corr_author": "Thani SA",
-  "corr_email": "",
-  "summary": "- 研究目的：探讨Norwood术后需要体外膜肺氧合（ECMO）支持的患者中，与住院存活率相关的因素。\n- 核心发现/数据：共纳入8项研究、1614例新生儿，ECMO后存活率为41%。非存活组的心肺转流时间和ECMO支持时间显著更长（平均差=-24.33，95%CI -39.19至-9.47）。\n- 临床启示：ECMO支持时间延长及术中转流时间延长提示预后较差，临床应关注此类患者的风险分层与支持策略优化。",
-  "abstract": "IntroductionExtracorporeal membrane oxygenation (ECMO) is becoming more prevalent post-Norwood procedure, and its use has been linked to reduced survival, with wide variability between centres. The reasons for this variability, particularly the roles of anatomy, surgical technique and ECMO indication, remain poorly understood. This study examines associated factors with survival to discharge in patients undergoing post-Norwood ECMO.MethodsWe systematically searched PubMed, EMBASE, Cochrane Central and Web of Science for relevant variables. The analysed variables included operative parameters, ECMO variables and postoperative complications during ECMO support post-Norwood procedure. Statistical analyses were performed using RevMan 5.4 to calculate pooled risk ratios, odds ratios (OR) or mean differences (MD) with 95% confidence intervals (CIs) using random-effects models.ResultsA total of 8 studies were included (1614 neonates; 41% post-Norwood ECMO survivors). Cardiopulmonary bypass and ECMO durations were significantly longer in the non-survivor group (MD = -24.33, CI = -39.19 to -9.47,"
- },
- {
-  "date": "2026-09-09",
   "pmid": "42708884",
   "title": "Clinical characteristics and outcomes of uterine compression sutures for postpartum hemorrhage during cesarean delivery.",
   "doi": "10.1080/14767058.2026.2726056",
@@ -14998,5 +14983,20 @@
   "corr_email": "",
   "summary": "- 研究目的：报告一例术中胆道造影作为首个诊断线索识别偶然性3型胆总管囊肿并合并壶腹周围憩室、随后经内镜管理的病例。\n- 核心发现/数据：77岁女性因右上腹痛疑诊急性胆囊炎合并胆总管结石，CT、超声及MRCP均未明确诊断，外院ERCP因壶腹周围憩室伴憩室内乳头失败；术中胆道造影显示造影剂未进入小肠，成为关键诊断线索，后续ERCP确认壶腹周围憩室与偶然性3型胆总管囊肿共存。行胆道括约肌切开并置入覆膜金属支架后，2个月随访影像学完全缓解。\n- 临床启示：术中胆道造影对识别隐匿性壶腹部病变具有重要价值；壶腹周围憩室与3型胆总管囊肿罕见共存可扭曲壶腹解剖并延误诊断，需结合内镜评估与治疗。",
   "abstract": "Type 3 choledochal cysts (choledochoceles) are the rarest Todani subtype and are frequently missed on cross-sectional imaging. We report a 77-year-old woman with dementia presenting with right upper quadrant pain attributed to acute cholecystitis with choledocholithiasis. Computed tomography, ultrasound, and magnetic resonance cholangiopancreatography failed to identify the underlying diagnosis. Endoscopic retrograde cholangiopancreatography (ERCP) at an outside institution failed due to a periampullary diverticulum with an intradiverticular ampulla. An intraoperative cholangiogram demonstrated absent contrast flow into the small bowel, serving as the sentinel diagnostic clue. Subsequent endoscopic retrograde cholangiopancreatography confirmed coexisting periampullary diverticulum and an incidental type 3 choledochal cyst. Biliary sphincterotomy with covered metal stent placement achieved complete radiographic resolution at 2-month follow-up. This case underscores the underrecognized diagnostic role of intraoperative cholangiography in identifying occult ampullary pathology, and highlights the rare and diagnostically challenging coexistence of a juxtapapillary diverticulum and a type 3 choledochal cyst-2 distinct anomalies that together distorted ampullary anatomy and delayed diagnosis."
+ },
+ {
+  "date": "2026-12-22",
+  "pmid": "43226115",
+  "title": "The septic neonate in the operating room: Physiology-guided haemodynamic resuscitation beyond blood pressure-a narrative review.",
+  "doi": "10.1177/19345798261517768",
+  "source": "PubMed",
+  "journal": "J Neonatal Perinatal Med",
+  "rank": "IF 1.0",
+  "country": "United Arab Emirates",
+  "institution": "Tawam Hospital",
+  "corr_author": "Munagala N",
+  "corr_email": "",
+  "summary": "- 研究目的：评估脓毒症新生儿急诊手术的围术期血流动力学管理，并提出生理学导向的推理方法。\n- 核心发现/数据：直接围术期结局证据仍稀疏；多模态临床评估辅以靶向新生儿超声或重点床旁超声可减少诊断不确定性，但多数干预-结局数据来自新生儿重症监护人群。近期一项新生儿休克随机试验显示，功能性超声心动图指导治疗可改善72小时无正性肌力药生存，但出院生存无显著差异；围术期脉搏变异度证据仅限小型非脓毒症手术研究。综述提出证据标签化表型解读、资源分层监测，并在诱导、通气、手术和转运全程反复评估。\n- 临床启示：生理学导向管理应补充而非替代胎龄特异性方案；该框架为概念性且尚未验证，高级监测宜仅用于可能改变管理且不延误复苏或感染源控制的情形。",
+  "abstract": "BackgroundA septic neonate requiring emergency surgery presents a distinctive haemodynamic challenge because sepsis, developmental myocardial limitations, transitional circulation, anaesthesia, positive-pressure ventilation, bleeding and fluid shifts may alter the dominant circulatory mechanism within minutes. This review evaluates perioperative haemodynamic management and defines a physiology-guided reasoning approach.MethodsA structured narrative search of PubMed and Scopus on 1 December 2026 supplemented existing literature. Evidence was selected for clinical relevance and classified by directness: septic surgical neonates, neonatal sepsis or shock, broader neonatal and preterm studies, paediatric extrapolation, and physiological or expert inference. No formal certainty grading was performed.ResultsDirect perioperative outcome evidence remains sparse. Multimodal clinical assessment, supplemented by targeted neonatal echocardiography or focused point-of-care ultrasound when available, can reduce diagnostic uncertainty, but most intervention-outcome data come from neonatal intensive-care populations. A recent randomised trial of neonatal shock found improved 72-hour survival without inotropes with functional echocardiography-guided care, without a significant discharge-survival difference. Perioperative pleth variability evidence is limited to small non-septic surgical studies. The review therefore proposes evidence-labelled phenotype interpretation, resource-tiered monitoring and repeated assessment across induction, ventilation, surgery and transfer.ConclusionPhysiology-guided management should complement, not replace, gestation-specific protocols. The framework is conceptual and unvalidated; advanced monitoring is best reserved for situations in which it is likely to change management without delaying resuscitation or source control."
  }
 ]
