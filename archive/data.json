@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-09-10",
-  "pmid": "42714861",
-  "title": "Comparison of a Modified Regimen of Prophylactic Phenylephrine Boluses Versus Variable Rate Infusion During Elective Cesarean Delivery Under Spinal Anesthesia: A Noninferiority Randomized Double-Blind Study.",
-  "doi": "10.1213/XAA.0000000000002272",
-  "source": "PubMed",
-  "journal": "A A Pract",
-  "rank": "中科院医学4区(麻醉学4区) · IF 0.7",
-  "country": "印度",
-  "institution": "University College of Medical Sciences and Guru Teg Bahadur Hospital",
-  "corr_author": "Aggarwal A",
-  "corr_email": "",
-  "summary": "- 研究目的：在择期剖宫产脊麻下，比较改良预防性去氧肾上腺素间断推注方案与可变速率输注方案在维持目标收缩压所需医生干预次数方面是否非劣效。\n- 核心发现/数据：共纳入80例，推注组医生干预次数中位数3次（2-4），显著低于输注组6次（5-8）（P<0.001），差值中位数为-3次（95%CI -4至-2），满足非劣效界值2次。推注组去氧肾上腺素用量更低（300 μg vs 630 μg，P<0.001）。两组低血压、高血压、心动过缓、新生儿结局及母体并发症无差异，血压控制总体准确性亦无差异。\n- 临床启示：改良预防性去氧肾上腺素推注方案可减少医生干预和药物用量，且不劣于可变速率输注，可作为脊麻下择期剖宫产预防低血压的可行方案。",
-  "abstract": "Prophylactic phenylephrine boluses have been found to be as effective as variable rate infusions during elective cesarean delivery but require a higher number of physician interventions to maintain blood pressure near baseline values. Therefore, there is a need to find a feasible regimen of bolus administration that is equally efficacious to the infusion regimen while at the same time requires a comparable number of physician interventions and is thus non-inferior to the infusion regimen. Healthy pregnant women with term, uncomplicated, singleton pregnancies undergoing elective cesarean delivery under spinal anesthesia were randomly divided into two groups. The Bolus group received a phenylephrine bolus 100 μg immediately after spinal anesthesia and then at every systolic blood pressure value <90% of the baseline. The infusion group received a prophylactic variable-rate infusion of phenylephrine beginning at 50 μg/min and titrated to maintain systolic blood pressure at 90-99% of baseline. The primary outcome was the number of physician interventions needed to maintain the target systolic blood pressure; the secondary outcomes included phenylephrine requirements, incidence of hypotension/hypertension/bradycardia, umbilical arterial and venous blood gas analysis, Apgar scores, and maternal complications. The primary outcome was analyzed in terms of non-inferiority using a non-inferiority margin of two interventions. Eighty patients were included in the study. The median (interquartile range [IQR]) number of physician interventions was 6 (5-8) in the infusion group and 3 (2-4) in the bolus group (P < .001). The difference of medians (95% confidence interval [CI]) between the two groups was -3 (-4 to -2). Phenylephrine requirements were higher in the infusion group (630 [426-765] μg) compared to the bolus group (300 [200-400] μg; P < .001). Blood pressure was higher at certain time points in the infusion group, but overall accuracy of blood pressure control was not different between the groups. Incidence of hypotension, hypertension, and bradycardia, neonatal outcomes, and maternal complications did not differ between the groups. The modified regimen of prophylactic boluses is non-inferior to variable rate prophylactic phenylephrine infusion in terms of physician interventions needed to maintain systolic blood pressure within the target range and maternal and neonatal outcomes."
- },
- {
-  "date": "2026-09-10",
   "pmid": "42714689",
   "title": "Lung ultrasound versus chest radiography for the detection of early postoperative pulmonary complications in children undergoing cardiac surgery.",
   "doi": "10.1007/s00431-026-07353-z",
@@ -14998,5 +14983,20 @@
   "corr_email": "",
   "summary": "- 研究目的：总结胆道闭锁（BA）在病因、诊断和治疗方面的近期研究进展。\n- 核心发现/数据：BA是一种罕见的新生儿炎症性纤维闭塞性胆管病，多数患儿最终需肝移植；其发病机制可能为多因素，包括疾病遗传修饰、新生儿对胆道损伤的特异性易感、毒素或病毒感染等初始触发因素，以及持续促炎和促纤维化反应。新兴筛查手段包括新生儿直接/结合胆红素检测、血清MMP-7和“喂养超声”等；目前尚无延缓BA疾病进展的疗法，研究主要靶向胆汁酸分泌、免疫反应和纤维化相关通路。\n- 临床启示：提高BA诊断时机是关键，临床可关注直接/结合胆红素、MMP-7及喂养超声等新兴筛查方式。现有治疗仍以改善流程和探索靶向通路为主，亟需开发可延缓疾病进展的诊疗策略。",
   "abstract": "Biliary atresia (BA) is a rare, neonatal inflammatory fibro-obliterative cholangiopathy that results in liver transplantation for the majority. This review summarizes recent studies related to the pathogenesis, diagnosis, and treatment of BA. The pathogenesis of BA is likely multifactorial and includes genetic modifiers of disease, a neonatal-specific susceptibility to biliary injury, an initial trigger of bile duct injury (toxin or virus infection), and persistent pro-inflammatory and pro-fibrotic responses. Emerging screening modalities to improve the timing of BA diagnosis include newborn direct/conjugated bilirubin assays, serum MMP-7 and \"feeding ultrasound\", among others. To date, there is no therapy that delays the progression of BA disease, and current investigations are targeting pathways involved in bile acid secretion, immune responses, and fibrogenesis. In conclusion, a clear understanding of the pathobiology of disease will open the door to discovering innovative and targeted diagnostics and therapeutics."
+ },
+ {
+  "date": "2026-12-24",
+  "pmid": "43237599",
+  "title": "Neonatal and Pediatric ECMO Specialist Bedside Management and Mobility: Report of a 2023 International Survey.",
+  "doi": "10.1097/PCC.0000000000004140",
+  "source": "PubMed",
+  "journal": "Pediatr Crit Care Med",
+  "rank": "",
+  "country": "荷兰",
+  "institution": "Cardiovascular Research Institute Maastricht (CARIM)",
+  "corr_author": "Lorusso R",
+  "corr_email": "",
+  "summary": "- 研究目的：通过2023年国际横断面调查，了解新生儿和儿科ECMO中心的配置、床边ECMO专员背景、ECMO期间活动/移动实践及清醒ECMO策略使用情况。\n- 核心发现/数据：共收到来自23个国家119名ECMO专员的回复；床边ECMO专员最常见背景为护理（57/113，50.4%），最常负责床边管理（60/113，53.1%）和紧急故障处理（63/114，55.3%），而灌注师多负责管路预充（49/113，43.4%），人员与ECMO管路比最常见为2:1（51/112，45.5%）。超过70%受访者对翻身 repositioning 有绝对信心，51%对被动活动有同等信心；活动时最担忧ECMO插管脱出（27/101，26.7%），年病例量>30例的中心中有16/34开展主动活动项目，家庭参与未被视作清醒ECMO的障碍。\n- 临床启示：儿科ECMO床边专员认为活动实践可行，但需针对插管脱出等安全风险进行密切监测；建议制定标准化流程、加强教育并促进证据落地，同时多数项目应保证每条ECMO管路至少配备一名床边ECMO专员并提供本地认证。",
+  "abstract": "Awake extracorporeal membrane oxygenation (ECMO) is widely used in adult patient critical care practice, but limited data support its use in children. We aimed to survey neonatal and pediatric ECMO practitioners to identify center infrastructure and organizational characteristics, as well as resources available for children's mobility while on ECMO. We developed a cross-sectional, international survey comprising 51 questions focused on center configuration, ECMO bedside specialist background, mobility practice during ECMO, and use of an awake ECMO strategy. In 2023, the survey was distributed to 370 neonatal and/or pediatric ECMO centers worldwide. Overall, 119 ECMO specialists from 23 countries responded. Centers were divided into groups based on population and annual center volume. None. The most common professional background of bedside ECMO specialists was nursing (57/113, 50.4%). The ECMO specialist was responsible for bedside management (60/113; 53.1%) and emergency troubleshooting (63/114; 55.3%), whereas the perfusionist was responsible for ECMO circuit priming (49/113; 43.4%). The staff-to-ECMO circuit ratio was most commonly 2:1 (51/112; 45.5%). More than 70% of respondents reported absolute confidence in bed repositioning, whereas 51% expressed the same level of confidence in passive mobilization. ECMO cannula dislodgement during mobility was the highest concern (27/101; 26.7%). Physiotherapists were more involved in centers with neonatal/pediatric-only programs and annual volume greater than 30 cases/yr. Centers with volume greater than 30 cases/yr had active mobilization programs in 16 of 34. Family involvement was not viewed as a hindrance during awake ECMO. This 2023 cross-sectional international survey indicates that bedside ECMO specialists consider mobility practices in pediatric ECMO feasible, but safety concerns necessitate close monitoring. Most ECMO programs have at least one ECMO bedside specialist assigned to each circuit and provide local certification. The concerns during mobility are mainly related to cannula dislodgement. Standardized protocols, education, and better implementation of evidence are recommended."
  }
 ]
