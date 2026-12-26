@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-09-10",
-  "pmid": "42716577",
-  "title": "Longitudinal dynamics of respiratory microbiome composition in infants after new tracheostomy placement.",
-  "doi": "10.1136/bmjresp-2026-004378",
-  "source": "PubMed",
-  "journal": "BMJ Open Respir Res",
-  "rank": "中科院医学3区(呼吸系统3区) · IF 4.0 · JCR Q2",
-  "country": "美国",
-  "institution": "Medical College of Wisconsin Department of Paediatrics",
-  "corr_author": "Russell CJ",
-  "corr_email": "cjruss@stanford.edu",
-  "summary": "- 研究目的：描述婴儿新置气管造口后呼吸道微生物组的纵向动态变化。\n- 核心发现/数据：研究纳入15例≤12月龄婴儿，收集置管后第1天至3-4个月的84份气管吸出物，采用16S rRNA基因测序评估细菌组成及α、β多样性。结果显示气管造口置入后立即出现并持续存在细菌群落改变。该研究首次提示新气管造口置入可导致婴儿气道微生物组快速且长期破坏。\n- 临床启示：提示气管造口术后存在既往未充分认识的呼吸道易感窗口，可能影响呼吸健康。临床实践中应关注术后气道微生物群监测及感染和呼吸并发症风险管理。",
-  "abstract": "This prospective longitudinal study characterised respiratory microbiome dynamics following new tracheostomy placement among infants. A tertiary care paediatric hospital system in the United States. Fifteen infants ≤12 months of age contributed 84 tracheal aspirate samples collected from day 1 through 3-4 months post-placement. Bacterial composition, including abundance, from 16S rRNA gene sequencing; alpha and beta diversity measures over time. 16S rRNA gene sequencing revealed immediate and sustained bacterial community shifts.  This study provides novel evidence that new tracheostomy placement induces rapid and prolonged airway microbiome disruption in infants, highlighting a previously uncharacterised window of vulnerability with implications for respiratory health."
- },
- {
-  "date": "2026-09-10",
-  "pmid": "42715741",
-  "title": "Mental health in children born with gastroschisis.",
-  "doi": "10.1016/j.earlhumdev.2026.106661",
-  "source": "PubMed",
-  "journal": "Early Hum Dev",
-  "rank": "中科院医学3区(妇产科学3区/儿科3区) · IF 2.1 · JCR Q2",
-  "country": "Gothenburg",
-  "institution": "Queen Silvia Children's Hospital",
-  "corr_author": "Bräutigam M",
-  "corr_email": "matilda.a.brautigam@vgregion.se",
-  "summary": "- 研究目的：评估腹裂患儿的心理健康困难发生情况及其相关临床因素。\n- 核心发现/数据：父母报告的57名3-17岁腹裂患儿中，22.8%的SDQ总困难得分升高；23名11-17岁患儿自评中，17.4%总困难得分升高。子量表升高比例分别为儿童自评13.0–30.4%、父母报告10.5–33.3%，儿童自评以多动/注意力不集中最突出，父母报告以情绪症状最突出。复杂术后病程伴感染和肠缺血与情绪（p=0.047）、品行（p=0.0074）、多动/注意力不集中（p=0.036）困难更多显著相关，腹痛也与更多心理健康困难相关（p=0.013）。\n- 临床启示：腹裂患儿，尤其新生儿期病程复杂或伴腹痛者，随访中应关注并筛查心理健康问题；未来需多中心、结合自评与父母评的研究进一步确认。",
-  "abstract": "Children born with gastroschisis face multiple challenges when newborn which may increase the risk of mental health issues. This study assessed the prevalence of mental health difficulties in children with gastroschisis and associated clinical factors. Parents of 57 children with gastroschisis aged 3-17 years and 23 children aged 11-17 years from a tertiary pediatric surgical center completed the Strength and Difficulties Questionnaire (SDQ), a screening instrument for mental health difficulties with four scales focusing on difficulties (Hyperactivity/inattention; Conduct problems; Emotional Symptoms; Peer relationships) and one focusing on strengths (Prosocial behavior). Clinical data were retrieved from medical records. Data was analyzed descriptively and using univariable association analysis. Significance level was considered p < 0.05. On child-report, 17.4% and on parent-report, 22.8%, of children with GS had elevated scores on the total difficulties scale of the SDQ. The prevalence of elevated scores on SDQ subscales varied between 13.0 and 30.4% on child-report and 10.5-33.3% on parent-report, with greatest difficulties on the Hyperactivity/Inattention subscale (child-report) and Emotional Symptoms subscale (parent-report). A more complicated postoperative period with infection and bowel ischemia were significantly associated with more difficulties on the Emotional (p = 0.047), Conduct (p = 0.0074), and Hyperactivity/Inattention (p = 0.036) subscales. Children with reports of stomach pain also had more mental health difficulties (p = 0.013). Some children born with GS experience mental health difficulties, particularly following a complicated neonatal period, suggesting a need to screen for mental health issues in the follow-up. However, future multi-centre studies including self- and parent-reported assessments are needed to confirm these findings."
- },
- {
-  "date": "2026-09-10",
   "pmid": "42717248",
   "title": "Induction of labour versus expectant management after one previous caesarean birth maternal and neonatal outcomes in a population-based cohort study.",
   "doi": "10.1038/s41598-026-70966-9",
@@ -14998,5 +14968,35 @@
   "corr_email": "gaynor@chop.edu",
   "summary": "- 研究目的：综述新生儿体外循环（CPB）近期的技术进展与主要争议。\n- 核心发现/数据：该叙述性综述检索2016年以来Embase、PubMed和Medline/OVID文献，识别出新生儿因生理储备有限、循环血容量低、炎症调节机制不成熟及术前缺氧而具有独特脆弱性。尽管技术和总体生存已有显著进步，长期神经发育结局仍不理想，且CPB回路管理（氧合目标、流量策略、酸碱管理）、炎症防治、血液学后果、神经监测及主动脉弓重建中的脑保护等方面仍缺乏共识。研究还提出新兴前沿与持续研究方向。\n- 临床启示：新生儿CPB管理虽已取得实质进展，但关键知识缺口仍存；需继续开展转化与临床研究，优化系统层面和患者个体因素，以改善这一脆弱人群的结局。",
   "abstract": "Use of cardiopulmonary bypass (CPB) during neonatal cardiac surgery exposes the newborn to significant physiologic stresses. Vulnerabilities specific to the neonate, including limited physiologic reserve, low circulating blood volume, immature inflammation regulatory mechanisms, and preoperative hypoxia, distinguish this population from older children and adults. Despite significant advances in techniques and overall survival outcomes, long-term neurodevelopmental outcomes remain suboptimal, and several aspects of neonatal CPB lack consensus. This invited narrative review was conducted via query of Embase, PubMed, and Medline/OVID databases for studies published since 2016, using relevant keywords including \"neonatal cardiopulmonary bypass\", \"pediatric cardiopulmonary bypass\", and \"pediatric cardiac surgery\". An iterative process was used to incorporate relevant historical references to contextualize contemporary findings. Several active areas of investigation and debate were identified, including CPB circuit management (oxygenation targets, flow strategy, optimal acid-base management strategies), the prevention and attenuation of CPB-associated inflammation, hematologic consequences of CPB, neurologic monitoring and cerebral protection during aortic arch reconstruction, emerging frontiers and ongoing areas of investigation. While substantial progress has been made in neonatal CPB management, critical knowledge gaps persist. Continued translational and clinical research is essential to optimize both system-level and patient-specific factors to improve outcomes in this vulnerable population."
+ },
+ {
+  "date": "2026-12-26",
+  "pmid": "43241842",
+  "title": "Graft and Patient Survival Outcomes In Liver Transplant For Pediatric Primary Sclerosing Cholangitis with Inflammatory Bowel Disease.",
+  "doi": "10.1016/j.jpedsurg.2026.163676",
+  "source": "JPS 圣刊",
+  "journal": "J Pediatr Surg",
+  "rank": "中科院医学2区(儿科1区/外科2区) · IF 2.3 · JCR Q2",
+  "country": "Salt Lake City",
+  "institution": "University of Utah",
+  "corr_author": "Wallace MW",
+  "corr_email": "Marshall.Wallace@hsc.utah.edu",
+  "summary": "- 研究目的：评估儿童原发性硬化性胆管炎（PSC）合并炎症性肠病（IBD）肝移植后的移植物和患者生存结局，并与单纯PSC及其他慢性肝病比较。\n- 核心发现/数据：共纳入321例患儿（PSC+IBD 210例，单纯PSC 111例）。与单纯PSC相比，PSC+IBD的移植物和患者Kaplan-Meier生存率更低（p<0.01），且独立关联移植物丢失（aHR 2.29，95% CI：1.26–4.15，p<0.01）和死亡（aHR 2.68，95% CI：1.37–5.28，p<0.01）；但与倾向匹配的其他慢性肝病受者相比，移植物或患者生存无统计学显著差异。\n- 临床启示：合并IBD标识了PSC肝移植后更高风险的亚组，需更密切的移植后监测和 coordinated IBD 管理；肝移植仍是合适治疗，总体结局与其他适应证相当。",
+  "abstract": "Pediatric Primary Sclerosing Cholangitis (PSC) is a progressive immune-mediated liver disease associated with Inflammatory Bowel Disease (IBD). Concomitant IBD may increase recurrent PSC and graft failure risk after liver transplant (LT), but pediatric outcomes data are limited. We hypothesized that LT for PSC with IBD (PSC+IBD) would be associated with increased graft failure and mortality compared to PSC only, but not compared to other chronic liver disease. Retrospective review of children (≤18 years) undergoing LT in the SRTR database. All-cause graft survival (graft failure or death) and patient survival were compared between PSC+IBD and PSC only, then with other chronic liver disease using 2:1 propensity matching on recipient acuity-, transplant- and donor-related factors. Outcomes were evaluated using Kaplan-Meier and Cox proportional hazards analyses. 321 patients met primary inclusion criteria (PSC+IBD: 210, PSC only: 111). Compared to PSC only, PSC+IBD had lower Kaplan-Meier graft and patient survival (p<0.01) and was independently associated with graft loss (aHR 2.29, 95% CI: 1.26-4.15, p<0.01) and mortality (aHR 2.68, 95% CI: 1.37-5.28, p<0.01). Compared to matched chronic liver disease recipients, PSC+IBD was not associated with statistically significant differences in graft or patient survival. Pediatric LT for PSC+IBD is associated with lower graft and patient survival than PSC only, but outcomes not statistically significantly different from LT for other chronic liver disease. Concomitant IBD identifies a higher-risk PSC subgroup that warrants closer post-transplant surveillance and coordinated IBD care, while LT remains an appropriate therapy with generally favorable outcomes, comparable to other indications. Level 3 - Retrospective Comparative Study."
+ },
+ {
+  "date": "2026-12-26",
+  "pmid": "43242374",
+  "title": "Increased Survival With a Male Disadvantage in Extremely Preterm Infants From Multiple Births in Sweden.",
+  "doi": "10.1111/apa.70881",
+  "source": "PubMed",
+  "journal": "Acta Paediatr",
+  "rank": "中科院医学4区(儿科4区) · IF 1.8 · JCR Q2",
+  "country": "瑞典",
+  "institution": "Department of Clinical Sciences",
+  "corr_author": "Björklund LJ",
+  "corr_email": "",
+  "summary": "- 研究目的：探讨瑞典10年间多胎极早产儿生存率是否提升至单胎水平，并分析生存结局是否与性别相关。\n- 核心发现/数据：2004-2007年至2014-2016年，活产多胎1年生存率由61%升至76%（p=0.003），达到与单胎相似水平；但存活至24小时仍低于单胎（91% vs 96%，p=0.014）。在后一时期入院的多胎中，男孩1年生存率及无重大新生儿并发症生存率均低于女孩（76% vs 88%，p=0.032；27% vs 43%，p=0.019）。\n- 临床启示：极早产多胎的总体生存明显改善，但生后24小时内仍较脆弱，需强化围产期早期救治；多胎男孩预后较差，临床风险评估与家属咨询应纳入性别因素。",
+  "abstract": "To examine if survival of extremely preterm infants from multiple births increased to the same level as in infants from singleton births over a 10-year interval in Sweden and to examine if survival was related to sex. We analysed two Swedish population-based cohorts of infants born at 22-26 weeks' gestation in 2004-2007 and 2014-2016. Main outcomes were survival to 24 hours, to 1 year and to 1 year without major neonatal morbidity. Between the two study periods, 1-year survival of liveborn multiples increased substantially, from 61% to 76% (p = 0.003), and reached a level similar to that of singletons. However, survival to 24 hours was still lower in multiples than in singletons, 91% versus 96% (p = 0.014). Among admitted multiples in the later period, 1-year survival and survival without major morbidity occurred less often in boys than in girls, 76% versus 88%, p = 0.032, and 27% versus 43%, p = 0.019, respectively. Survival of extremely preterm multiples improved markedly over time, remained lower at 24 hours of age but reached the level of singletons at 1 year. Among multiples, girls had more favourable outcomes than boys."
  }
 ]
