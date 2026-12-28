@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-09-10",
-  "pmid": "42717045",
-  "title": "Historical evolution of thoracoscopic repair for congenital diaphragmatic hernia: an era-based systematic review and meta-analysis.",
-  "doi": "10.1007/s00464-026-13342-y",
-  "source": "PubMed",
-  "journal": "Surg Endosc",
-  "rank": "",
-  "country": "534-0021",
-  "institution": "Osaka City General Hospital",
-  "corr_author": "Yamoto M",
-  "corr_email": "ped.surg1018@gmail.com",
-  "summary": "- 研究目的：通过基于时代的系统综述和荟萃分析，评估胸腔镜修补先天性膈疝（CDH）的结局随时间的变化，并与开放修补进行比较。\n- 核心发现/数据：共纳入27项研究、9,396例患者。总体分析显示胸腔镜修补复发率显著高于开放修补（RR 2.43，95% CI 1.88-3.14，p < 0.001）；但2015年后研究中两组复发率趋于接近（RR 1.43，95% CI 0.81-2.54）。Meta回归显示胸腔镜的复发劣势随时间显著降低（p = 0.0059），胸腔镜组死亡率较低但可能反映选择偏倚。\n- 临床启示：在经验丰富中心严格选择生理稳定患者时，当代胸腔镜CDH修补的复发结局可能接近开放修补；但总体复发风险仍较高，术式选择需个体化。",
-  "abstract": "Thoracoscopic repair for congenital diaphragmatic hernia (CDH) has increasingly gained acceptance; however, earlier studies demonstrated higher recurrence rates than open repair. Because thoracoscopic CDH repair has evolved substantially over time, historical outcomes may not reflect contemporary practice. We evaluated temporal changes in outcomes after thoracoscopic repair through an era-based systematic review and meta-analysis. Embase, MEDLINE/PubMed, Web of Science, and Cochrane Library databases were systematically searched for studies comparing thoracoscopic and open CDH repair. Random-effects meta-analyses, era-based subgroup analyses (pre-2015 vs post-2015), meta-regression analyses, and temporal trend analyses of conversion rates were performed. Twenty-seven studies involving 9,396 patients were included. Overall pooled analysis demonstrated significantly higher recurrence after thoracoscopic repair than open repair (RR 2.43, 95% CI 1.88-3.14, p < 0.001). However, recurrence rates became more comparable in post-2015 studies (RR 1.43, 95% CI 0.81-2.54). Meta-regression demonstrated a significant temporal reduction in recurrence disadvantage over time (p = 0.0059). Mortality was lower in the thoracoscopic group, although this finding likely reflected selection bias favoring physiologically stable patients. Although thoracoscopic repair remains associated with higher overall recurrence rates, its relative recurrence disadvantage has decreased substantially over time. Contemporary thoracoscopic repair may achieve recurrence outcomes approaching those of open repair in carefully selected patients treated at experienced centers."
- },
- {
-  "date": "2026-09-11",
-  "pmid": "42721384",
-  "title": "What determines survival in transposition of the great arteries? Insights from a 10-year cohort of prenatally diagnosed cases.",
-  "doi": "10.1080/14767058.2026.2722568",
-  "source": "PubMed",
-  "journal": "J Matern Fetal Neonatal Med",
-  "rank": "",
-  "country": "土耳其",
-  "institution": "University of Health Sciences",
-  "corr_author": "Ozdemir I",
-  "corr_email": "",
-  "summary": "- 研究目的：评估产前诊断大动脉转位（TGA）胎儿的产前及产后结局，并识别影响新生儿生存的预后因素。\n- 核心发现/数据：共分析116例产后确诊d-TGA新生儿，男性63例（54.3%）、女性53例（45.7%）；23例（19.8%）行球囊房间隔造口术（BAS），限制性房间交通需BAS提示循环混合不足。冠脉异常见于8例（6.9%），在非存活者中显著更常见（30.8% vs 4.9%；OR 11.0，95% CI 2.35-51.56）。产前诊断支持三级中心分娩、即刻前列腺素支持和及时干预，早期结局主要取决于有效循环混合与冠脉解剖。\n- 临床启示：对产前诊断d-TGA应计划三级中心分娩并即刻给予前列腺素支持，产后重点评估房间交通/循环混合及冠脉解剖，及时行BAS和手术干预以改善生存。",
-  "abstract": "To evaluate prenatal and postnatal outcomes of fetuses with transposition of the great arteries (TGA) and to identify prognostic factors affecting neonatal survival. This retrospective study included fetuses prenatally diagnosed with TGA between January 2015 and December 2024 at a tertiary referral center. Diagnosis was based on fetal echocardiography demonstrating normal atrioventricular connections with ventriculo-arterial discordance and a parallel course of the great arteries. Perinatal management included planned delivery at a tertiary center, prostaglandin E A total of 116 neonates with postnatally confirmed d-TGA were analyzed. Of these, 63 (54.3%) were male and 53 (45.7%) female. BAS was performed in 23/116 (19.8%), not performed in 66/116 (56.9%), and data were not available in 27/116 (23.3%) cases. BAS was required in neonates with restrictive interatrial communication, indicating inadequate intercirculatory mixing. Coronary artery anomalies were identified in 8/116 (6.9%) cases and were significantly more frequent among non-survivors (30.8% vs 4.9%; OR 11.0, 95% CI 2.35-51.56;  Prenatal diagnosis of d-TGA enables delivery in tertiary centers with immediate prostaglandin support and timely intervention. Early outcome is primarily determined by effective intercirculatory mixing and coronary artery anatomy."
- },
- {
   "date": "2026-09-11",
   "pmid": "42721205",
   "title": "Outcomes of infants undergoing surgery for oesophageal atresia and trachea-oesophageal fistula at a tertiary referral hospital in Tanzania.",
@@ -14998,5 +14968,35 @@
   "corr_email": "",
   "summary": "- 研究目的：询问现有文献是否支持将脐动脉舒张末期血流反向视为比血流缺失更晚期、并据此促分娩的区分。\n- 核心发现/数据：共筛查193个研究单元（220篇报告），提取54个；仅12/54将两种波形作为完全独立组别报告，24/54说明分组规则。50项被归类为控制胎龄的效应中仅8项（来自4项研究）实际比较了两种波形的差异；全文核验后持续存在与无效各4项，事后复读新增1项含该对比的效应。分组一致性Kappa分别为0.96（可分离性）、0.84（对比覆盖）和0.39（分组规则），且有5个研究单元贡献了两项按是否包含分娩前死亡分组的死亡分析。\n- 临床启示：指导分娩时机的关键比较仅依赖少数研究中的少量效应，证据不足以强力支持将反向血流与缺失血流截然分级。临床报告应分别呈现两种波形、预先固定分组规则并单独报告死产，以便比较。",
   "abstract": "Reversed end-diastolic flow is treated as a more advanced stage than absent flow and often prompts delivery. We asked whether the literature supports that distinction. We searched eight databases through July 2026 without language or design restrictions. This registered evidence map followed PRISMA (OSF osf.io/syqp5, PROSPERO CRD420261446978). Eligible reports described human pregnancies with absent or reversed umbilical artery end-diastolic flow and perinatal, neonatal or neurodevelopmental outcomes. Three indicators were prespecified: whether studies reported separate arms, whether they identified the Doppler examination used to assign them, and how many effects classified as controlling for gestational age addressed the contrast. Two raters coded independently, with adjudication. Agreement was measured using Cohen's kappa. Of 193 study units in 220 reports, 54 were extracted. Twelve of 54 reported the two waveforms as fully separate arms and 24 stated the arm assignment rule. Eight of 50 effects classified as gestational-age controlled addressed the contrast across four studies. Five were coded as persisting after control and three as null. Full-text verification revised this to four in each category. A post-hoc re-read added one contrast-bearing effect. Kappa was 0.96 for separability, 0.84 for contrast coverage and 0.39 for the assignment rule. Five units contributed to two separate mortality analyses, grouped by whether the outcome included deaths before delivery. The comparison that governs delivery timing relies on a small number of effects from few studies. Reporting the waveforms separately, fixing the assignment rule in advance, and reporting stillbirth separately would facilitate comparison of the two waveforms."
+ },
+ {
+  "date": "2026-12-28",
+  "pmid": "43243821",
+  "title": "Medical management of meconium related obstruction of prematurity: a systematic review of the literature.",
+  "doi": "10.1016/j.jpedsurg.2026.163658",
+  "source": "JPS 圣刊",
+  "journal": "J Pediatr Surg",
+  "rank": "中科院医学2区(儿科1区/外科2区) · IF 2.3 · JCR Q2",
+  "country": "美国",
+  "institution": "University of California",
+  "corr_author": "Reynolds E",
+  "corr_email": "elreynolds@heatlh.ucdavis.edu",
+  "summary": "- 研究目的：系统总结胎粪相关性早产儿肠梗阻（MROP）的非手术治疗方案，并评估这些方案在早产儿和低出生体重儿中的安全性与有效性。\n- 核心发现/数据：共筛查2780条记录、审阅383篇全文，最终纳入21项研究、1606例患儿（平均胎龄25周至33周，出生体重668 g至2125 g）。非手术治疗的有效率差异很大（43%–100%），其中灌肠疗法研究最多（16项）：作为一线治疗时，泛影葡胺（Gastrografin）有效率为88%（81/92，7项研究），N-乙酰半胱氨酸（NAC）为87%（54/62，4项研究），生理盐水仅为35%（11/31，2项研究）；肠道给药策略共评估5项研究，NAC有效率为73%（34/46，4项研究）。疗效可能受同期或序贯联合使用多种疗法的情况影响；坏死性小肠结肠炎、自发性肠穿孔、脓毒症及死亡等并发症的报告情况不一，通常归因于患儿基础疾病，而非治疗本身。\n- 临床启示：多种非手术策略对MROP具有一定疗效，但治疗方案的选择存在显著异质性；仍需建立标准化选择标准，并开展前瞻性多中心研究，以确立循证的治疗性和预防性管理方案。",
+  "abstract": "Meconium-related obstruction of prematurity (MROP) is increasing in incidence with the growing population of premature neonates. Patients with MROP may require surgery and prolonged hospitalizations. Evidence for non-operative management is heterogeneous. This systematic review characterizes non-operative therapies for MROP and evaluates their safety and efficacy in premature and low birth weight infants. This systematic review was conducted according to PRISMA guidelines. MEDLINE, Embase, and Cochrane were searched from inception through April 1, 2026. Eligible studies described premature and/or low birth weight neonates with MROP who underwent non-operative management. Of 2,780 records screened, 383 full texts were reviewed and 21 studies comprising 1,606 neonates were included. Reported mean gestational ages ranged from 25 to 33 weeks and birth weights from 668 to 2,125 g. Effectiveness of non-operative management varied widely (43%-100%). Enema therapies were most commonly studied (16 studies). Gastrografin was effective in 88% of cases (n=81/92, 7 studies), N-acetylcysteine (NAC) in 87% (n=54/62, 4 studies), and saline in 35% (n=11/31, 2 studies) when used as primary therapy. Enteral strategies were evaluated in 5 studies, with NAC effective in 73% (n=34/46, 4 studies). Effectiveness may have been confounded by simultaneous or stepwise use of multiple therapies. Complications, including necrotizing enterocolitis, spontaneous intestinal perforation, sepsis, and mortality, were variably reported and generally attributed to the underlying population rather than the therapies. Multiple non-operative strategies appear effective for MROP, but substantial heterogeneity exists in treatment selection. Standardized criteria and prospective multicenter studies are needed to establish evidence-based prophylactic and therapeutic management."
+ },
+ {
+  "date": "2026-12-28",
+  "pmid": "43244347",
+  "title": "Vacuum-assisted closure therapy for mediastinitis following congenital heart surgery in neonates and young children: a single-centre experience.",
+  "doi": "10.1017/S1047951126125608",
+  "source": "PubMed",
+  "journal": "Cardiol Young",
+  "rank": "中科院医学4区(心脏和心血管系统4区/儿科4区) · IF 0.8 · JCR Q4",
+  "country": "Ukraine",
+  "institution": "Ukrainian Children's Cardiac Center",
+  "corr_author": "Maksymenko AV",
+  "corr_email": "",
+  "summary": "- 研究目的：评估低压力真空辅助闭合（VAC）疗法在先天性心脏病术后合并深部胸骨伤口感染的新生儿及幼儿中的安全性和有效性。\n\n- 核心发现/数据：本回顾性单中心研究纳入2012年1月至2025年12月间29例先天性心脏病术后深部胸骨伤口感染患儿（发生率0.32%），其年龄中位数1.5个月（范围0–103.2个月），体重中位数4.5 kg（范围2.97–30 kg），VAC治疗时长的中位数7天（范围2–45天）。其中26例（89.6%）感染得到控制并完成确定性胸骨闭合；未发生与治疗相关的血流动力学不稳定、出血或心脏破裂；革兰阴性病原菌占34.5%。住院总死亡率为34.5%（10/29），主要死因为心力衰竭和多器官功能障碍，与VAC治疗无关；延迟胸骨闭合与死亡率显著相关（100% vs. 20.8%，p=0.002）。\n\n- 临床启示：低压力VAC疗法用于先天性心脏病术后深部胸骨伤口感染是安全、有效的，即使对新生儿和小婴儿也能良好耐受，不会引起血流动力学受累，并可获得较高的感染控制率。临床上对这类患儿应尽早实现胸骨闭合，避免因延迟闭合而增加死亡风险。",
+  "abstract": "Deep sternal wound infection remains a rare but life-threatening complication after congenital heart surgery. This study evaluated the safety and efficacy of low-pressure vacuum-assisted closure therapy in paediatric patients with deep sternal wound infection. This retrospective, single-centre study included 29 consecutive paediatric patients with deep sternal wound infection after congenital heart surgery who were treated with low-pressure vacuum-assisted closure therapy from January 2012 to December 2025. The incidence of deep sternal wound infection was 0.32% (29/8). Median age was 1.5 months (range 0-103.2 months), and median weight was 4.5 kg (range 2.97-30 kg). The median duration of vacuum-assisted closure therapy was 7 days (range 2-45 days). Twenty-six patients (89.6%) achieved successful infection control with definitive sternal closure. No therapy-related haemodynamic instability, bleeding, or cardiac rupture occurred. Gram-negative pathogens were isolated in 34.5% of cases. Overall in-hospital mortality was 34.5% (10/29), primarily due to cardiac failure and multiple organ dysfunction unrelated to the therapy. Delayed sternal closure was significantly associated with mortality (100% vs. 20.8%, p = 0.002). Low-pressure vacuum-assisted closure therapy appears safe and effective for deep sternal wound infection after congenital heart surgery, even in neonates and young children. It was well tolerated without haemodynamic compromise and achieved high rates of infection control."
  }
 ]
