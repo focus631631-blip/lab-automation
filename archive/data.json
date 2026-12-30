@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-09-11",
-  "pmid": "42722772",
-  "title": "Maternal neighborhood deprivation and its association with early childhood neurodevelopmental impairment in extremely preterm infants.",
-  "doi": "10.1038/s41372-026-02898-1",
-  "source": "PubMed",
-  "journal": "J Perinatol",
-  "rank": "",
-  "country": "美国",
-  "institution": "University of Virginia School of Medicine",
-  "corr_author": "Brackett C",
-  "corr_email": "cgbrackett14@gmail.com",
-  "summary": "- 研究目的：评估母亲地区剥夺指数（ADI）是否与极早产儿2岁时神经发育损害（NDI）相关。\n- 核心发现/数据：多中心回顾性队列纳入1278例<29周早产儿，其中275例完成2岁Bayley评估；较低出生体重、男性和本院出生与完成评估相关。较高ADI、较低出生体重、男性和晚发性脓毒症与更严重NDI相关，且ADI与NDI风险独立相关。\n- 临床启示：临床在极早产儿神经发育风险分层和随访中应纳入母亲社区剥夺等社会经济因素，并对高ADI家庭提供更早、更密集的发育监测与支持。",
-  "abstract": "Evaluate whether maternal Area Deprivation Index (ADI) is associated with neurodevelopmental impairment (NDI) at age 2 in extremely preterm infants. Retrospective cohort study of infants <29 weeks' gestation at four NICUs spanning multiple US regions. We analyzed the relationship between ADI and NDI, defined as no/mild, moderate, or severe based on the lowest component score on the Bayley Scales of Infant and Toddler Development exam, using a Bayesian ordinal cumulative logit hurdle model. Adjustments included sex, birthweight, maternal race/ethnicity, outborn, severe intraventricular hemorrhage, and late-onset sepsis or necrotizing enterocolitis. Of 1278 infants studied, 275 underwent a Bayley exam. Lower birthweight, male sex, and inborn status were associated with undergoing a Bayley exam. Higher ADI, lower birthweight, male sex, and late-onset sepsis were linked to more severe NDI. ADI was independently associated with NDI risk. Maternal deprivation measured by ADI was associated with NDI risk."
- },
- {
-  "date": "2026-09-12",
-  "pmid": "42727055",
-  "title": "Role of Fetoscopic Airway Evaluation Immediately Preceding EXIT Procedure in Fetuses With Suspected Airway Obstruction.",
-  "doi": "10.1002/pd.70243",
-  "source": "PubMed",
-  "journal": "Prenat Diagn",
-  "rank": "中科院医学2区(遗传学2区/妇产科学3区) · IF 3.1 · JCR Q1",
-  "country": "西班牙",
-  "institution": "BCNatal Fetal Medicine Research Center (Hospital Clínic and Hospital Sant Joan de Déu)",
-  "corr_author": "Gratacos E",
-  "corr_email": "",
-  "summary": "- 研究目的：评估在疑似气道梗阻胎儿中，EXIT前即刻行胎儿镜气道评估的临床作用。\n- 核心发现/数据：该单中心回顾性研究纳入9例在EXIT前接受胎儿镜评估的胎儿，中位孕周为35+6周（IQR 34+4, 37+1），最常见指征为颈部畸胎瘤（n=3）和淋巴管瘤（n=3）。胎儿镜确认1例（11.1%）气道通畅并降级为常规剖宫产，7例（77.8%）经气管插管建立气道，1例（11.1%）需气管切开。产房存活率为100%，1例新生儿出院前死亡。\n- 临床启示：EXIT前胎儿镜气道评估可确认EXIT必要性、优化气道进入路径，并可能避免气管切开，从而提高疑似气道梗阻胎儿气道管理的安全性和效率。",
-  "abstract": "This study describes the role of pre-EXIT (Ex Utero Intrapartum Treatment) fetoscopic airway evaluation in fetuses with suspected airway obstruction. Single center, retrospective, observational study including fetuses with suspected airway obstruction undergoing fetoscopic airway evaluation prior to EXIT between 2013 and 2025. Nine fetuses underwent EXIT with previous fetoscopy at a median gestational age of 35 + 6 weeks (IQR 34 + 4, 37 + 1). The most frequent indications were cervical teratoma (n = 3) and lymphangioma (n = 3). Fetoscopy confirmed airway patency in one case (11.1%), allowing de-escalation to conventional cesarean section. Airway was secured by endotracheal intubation in seven cases (77.8%) and tracheostomy was required in one (11.1%). Survival at the delivery room was 100%, and one neonate died prior to discharge. Fetoscopic airway evaluation prior to EXIT is a valuable adjunct in fetuses with suspected airway obstruction. It can confirm the need for EXIT, optimize the trajectory for airway access, and potentially avoid tracheostomy, improving the safety and efficiency of airway management."
- },
- {
   "date": "2026-09-12",
   "pmid": "42726232",
   "title": "Fetal Echocardiography Enhances Perinatal Care for Coarctation of the Aorta: Balancing Risk of Hemodynamic Compromise and Resource Utilization.",
@@ -14998,5 +14968,35 @@
   "corr_email": "",
   "summary": "- 研究目的：评估肠旋转不良（IM）患儿伴或不伴中肠扭转术后长期患者报告的胃肠道结局及粘连性小肠梗阻（ASBO）患病情况。\n- 核心发现/数据：共38/124例（30.6%）完成问卷，存在选择偏倚可能；其中IM不伴扭转21例（男性66.7%，中位年龄15.6岁，IQR 8.8–19.2），IM伴扭转17例（男性70.6%，中位年龄13.6岁，IQR 5.9–21.0）。与健康对照相比，IM不伴扭转者症状总评分更差（d=-0.58）；术后胃肠道症状负担随临床表现而异，无中肠扭转者呈更重趋势。两组ASBO均较常见，提示终生风险。\n- 临床启示：IM术后需长期随访胃肠道症状及ASBO风险，尤其关注无中肠扭转但症状负担可能更重者。应加强家长宣教和持续警惕，并注意解释本研究应答率低带来的选择偏倚。",
   "abstract": "Intestinal malrotation (IM) is a congenital midgut anomaly which can be complicated by midgut volvulus, both associated with short-term gastrointestinal sequelae. This study aimed to evaluate long-term patient-reported gastrointestinal outcomes and adhesive small bowel obstruction (ASBO) prevalence in children after IM surgery with and without midgut volvulus. All children treated surgically for IM with midgut volvulus (IM + ) and IM without midgut volvulus (IM - ) between 1997 and 2022 were invited to complete the Pediatric Quality of Life Inventory GI Module consisting of 12 domains. Parent proxy-reports or child self-reports were sent by mail, appropriate for the participants' age. Results were compared with a predefined American healthy cohort ( In total, 38/124 (30.6%) respondents completed the questionnaire, precluding exclusion of selection bias. Twenty-one had IM - (66.7% male; median age 15.6 years [interquartile range, IQR = 8.8-19.2]) and 17 IM + (70.6% male; median age: 13.6 years [IQR = 5.9-21.0]). Compared with healthy controls, IM - participant scored worse on the symptom total score (d = - 0.58,  Gastrointestinal symptom burden after IM surgery varied by presentation, with a trend toward greater burden in children without midgut volvulus. ASBO occurred frequently in both groups, representing a lifelong risk that warrants continued vigilance and parental counseling."
+ },
+ {
+  "date": "2026-12-30",
+  "pmid": "43253339",
+  "title": "Psychological wellbeing and associated factors among women with a history of adverse pregnancy outcomes in Gedeo Zone public hospitals, Southern Ethiopia.",
+  "doi": "10.1371/journal.pmen.0000814",
+  "source": "PubMed",
+  "journal": "PLOS Ment Health",
+  "rank": "",
+  "country": "Ethiopia",
+  "institution": "College of Health Sciences and Medicine",
+  "corr_author": "Redela A",
+  "corr_email": "",
+  "summary": "- 研究目的：评估埃塞俄比亚南部Gedeo区公立医院中有不良妊娠结局（APO）史女性的心理幸福感不佳患病率及其相关因素。\n- 核心发现/数据：一项纳入422名APO女性的机构横断面研究显示，58.3%（95%CI：53.5-62.9）心理幸福感不佳；按DASS-21标准2倍计分后，抑郁、焦虑和压力筛查阳性率分别为46.2%、38.6%和32.7%。多因素分析中，缺乏社会支持（AOR=3.42）、既往围产期丧失（AOR=2.89）、月家庭收入<2000 ETB（AOR=2.56）、APO后未接受咨询（AOR=2.34）及离异/丧偶（AOR=1.76）与心理幸福感不佳独立相关。\n- 临床启示：超过半数APO女性存在临床显著心理困扰，应将心理健康筛查和心理社会支持整合进常规孕产妇保健，并重点覆盖社会支持不足、经济困难、既往围产期丧失及未获咨询者。",
+  "abstract": "Adverse pregnancy outcomes (APO) including stillbirth, early neonatal death, and recurrent miscarriage are highly psychologically destabilizing, yet psychological care remains marginal within maternal health services in low-resource settings such as Ethiopia. This study assessed the prevalence of poor psychological wellbeing and factors associated with it among women with a history of APO attending public hospitals in the Gedeo Zone. An institution-based cross-sectional study was conducted among 422 women with documented APO across three public hospitals between January and March 2021, selected via systematic random sampling from maternity registers (2016-2020) with participant tracing via health extension workers. Psychological wellbeing was measured with the WHO-5 Index; depression, anxiety, and stress were measured with the DASS-21 (applying the standard 2x score multiplier); social support was evaluated using the Oslo 3-item Social Support Scale (OSS-3). Bivariate followed by multivariable logistic regression identified independent predictors (p < 0.05). Multicollinearity was verified using Variance Inflation Factor (VIF < 2.0). Poor psychological wellbeing was found in 58.3% of participants (95% CI: 53.5-62.9); after applying the required DASS-21 score multiplier of 2, 46.2%, 38.6%, and 32.7% screened positive for depression, anxiety, and stress, respectively. Lack of social support (AOR = 3.42, 95% CI: 2.11-5.54), prior perinatal loss (AOR = 2.89, 95% CI: 1.76-4.74), monthly household income below 2,000 ETB (AOR = 2.56, 95% CI: 1.62-4.05), absence of post-APO counselling (AOR = 2.34, 95% CI: 1.45-3.78), and divorced/widowed status (AOR = 1.76, 95% CI: 1.02-3.04) were independently associated with poor psychological wellbeing. More than half of women with APO in Gedeo Zone experience clinically significant psychological distress, supporting the integration of mental health screening and psychosocial support into routine maternal care."
+ },
+ {
+  "date": "2026-12-30",
+  "pmid": "43253232",
+  "title": "Postnatal Sonographic Findings in Infants Diagnosed With Antenatal Ovarian Torsion.",
+  "doi": "10.1097/RUQ.0000000000000757",
+  "source": "PubMed",
+  "journal": "Ultrasound Q",
+  "rank": "中科院医学4区(核医学4区) · IF 1.1 · JCR Q4",
+  "country": "土耳其",
+  "institution": "University of Health Sciences",
+  "corr_author": "Yardimci AH",
+  "corr_email": "",
+  "summary": "- 研究目的：描述产前卵巢扭转（AOT）新生儿和婴儿出生后的超声特征，并评估超声作为主要诊断工具的价值。\n- 核心发现/数据：回顾293例疑似卵巢囊肿婴儿，30例确诊AOT（右14例、左16例），初始超声平均最大囊肿直径38.6 mm（17–60 mm）；17例择期手术、13例保守治疗。特征性超声表现包括厚回声壁（83.3%）、分层碎屑（70%）、失去膨胀（56.7%）、分隔（56.7%）、囊内血块（43.3%）和壁钙化（26.7%）。\n- 临床启示：超声可提供AOT的关键诊断线索，特征性表现有助于识别该病并指导保守或手术治疗决策。",
+  "abstract": "Antenatal ovarian torsion (AOT) is an understudied condition with limited literature available. This study aims to characterize the postnatal sonographic features of AOT in newborns and infants and evaluate ultrasound (US) as the primary diagnostic tool. We retrospectively reviewed 293 infants (0 to 12 mo) who underwent US for suspected ovarian cysts. Thirty patients were confirmed to have AOT based on surgical findings with pathology and/or clinical follow-up. The analysis included a comprehensive range of data sources, including recorded ultrasound images, imaging reports, surgical notes, and pathology records. Among the 30 AOT cases, 14 involved the right ovary and 16 the left. The mean maximal cyst diameter at initial imaging was 38.6 mm (range: 17 to 60 mm). Seventeen patients underwent elective surgery, while 13 were managed conservatively. Characteristic sono\\graphic findings were: thick echogenic wall (83.3%), layering debris (70%), loss of distension (56.7%), septations (56.7%), intracystic clot (43.3%), and wall calcification (26.7%). In one of the largest imaging series of AOT to date, we confirm that ultrasound provides essential diagnostic clues. Characteristic features such as layering debris, echogenic thickened walls, septations, and wall calcifications can be observed. Ultrasound remains the cornerstone of diagnosis and guides both conservative and surgical management."
  }
 ]
