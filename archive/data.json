@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-09-16",
-  "pmid": "42742750",
-  "title": "Comparison of long-term outcomes and nutritional status between primary and non-primary fascial closure in omphalocele.",
-  "doi": "10.1007/s00383-026-06642-w",
-  "source": "PubMed",
-  "journal": "Pediatr Surg Int",
-  "rank": "中科院医学3区(儿科3区/外科3区) · IF 1.8 · JCR Q2",
-  "country": "泰国",
-  "institution": "Khon Kaen University",
-  "corr_author": "Chusilp S",
-  "corr_email": "sinoch@kku.ac.th",
-  "summary": "- 研究目的：比较脐膨出一期与非一期筋膜闭合的术后及长期结局和营养状态。\n- 核心发现/数据：纳入41例（一期15例、非一期26例），两组缺损大小和肝疝无显著差异，但非一期组更常合并非发绀型心脏畸形。非一期组首次肠内喂养时间和住院时间显著更长。长期随访中，非一期组婴儿期（76% vs 40%）和幼儿期（62.5% vs 23.1%）生长发育迟缓率显著更高，但腹壁疝、呼吸及神经发育问题无显著差异。\n- 临床启示",
-  "abstract": "Operative strategies for omphalocele vary, and long-term outcomes remain limited. We aimed to compare postoperative and long-term outcomes of omphalocele repair with primary versus non-primary fascial closure. A retrospective study of omphalocele at 2 institutions between 2006 and 2021 was conducted. After excluding patients with genetic disorders and severe associated anomalies, 41 patients (15 primary fascial and 26 non-primary fascial closures) were reviewed. Although there were no significant differences in defect size or liver herniation, non-primary fascial closure was significantly associated with a concomitant non-cyanotic cardiac anomaly. Time to first enteral feeding and length of hospital stay were significantly longer in non-primary fascial closure. For long-term outcomes, non-primary fascial closure was associated with significantly higher rates of failure to thrive during infancy (76% vs. 40%) and toddlerhood (62.5% vs. 23.1%). However, there were no significant differences in ventral hernia, respiratory, or neurodevelopmental problems. Non-primary fascial closure is associated with higher rates of failure to thrive, underscoring need for long-term follow-up of nutritional status; however, the higher incidence of cardiac anomalies in this group may reflect a bias toward selecting this closure technique. When feasible and not complicated, primary fascial closure might be preferred option for omphalocele."
- },
- {
-  "date": "2026-09-16",
   "pmid": "42742678",
   "title": "Age-dependent injury mechanisms and injury patterns in pediatric window falls.",
   "doi": "10.1007/s00068-026-03322-1",
@@ -14998,5 +14983,20 @@
   "corr_email": "hassan.monalisa@mayo.edu",
   "summary": "- 研究目的：建立可重复的幼年大鼠先天性膈疝（CDH）修补模型，用于在生长发育过程中长期评估候选补片材料。\n- 核心发现/数据：56只幼年Sprague-Dawley大鼠纳入分析（PTFE修补27只、假手术29只），建立4 mm膈肌缺损并即刻以6 mm Gore-Tex（PTFE）补片修补；随访12周，PTFE组疝复发率为0，体重增长637%–673%，符合正常生长曲线。假手术组与PTFE组在平静呼吸及屏气时膈肌功能指标Pdi无差异，提示修补后膈肌功能保留；随经验积累手术时间降至1小时以内。\n- 临床启示：该产后幼鼠模型可规避胎儿及致畸剂诱导模型的肺病理混杂，为评估可随儿童生长的补片材料、修补耐久性及再手术风险提供长期研究平台。其意义在于支持更接近临床生长需求的CDH补片研发与转化评价。",
   "abstract": "Congenital diaphragmatic hernia (CDH) often requires patch-based repair for large diaphragmatic defects. An ideal patch material would grow with the child, preventing recurrence and the morbidity of reoperation. The ideal patch material is still being developed. The aim of this study was to establish a reproducible juvenile rat model of CDH repair for long-term evaluation of candidate patch materials during growth. The postnatal design avoids the confounding pulmonary pathology of fetal and teratogen-induced models. Juvenile Sprague-Dawley rats underwent creation of a 4-mm diaphragmatic defect via aortic punch, immediately repaired with a 6 mm Gore-Tex (PTFE) patch, or sham laparotomy without defect creation. Animals were followed for 12 weeks with serial weights, then underwent  Fifty-six rats were analyzed (27 PTFE, 29 sham). There were zero hernia recurrences among PTFE-repaired animals. Animals gained weight at a rate consistent with normal growth curves, a 637-673% increase over 12 weeks. Pdi did not differ between sham and PTFE groups during eupnea or breath hold, confirming preserved diaphragmatic function after repair. Operative times decreased to under an hour with experience. This is the first postnatal rodent model of CDH repair to combine"
+ },
+ {
+  "date": "2027-01-01",
+  "pmid": "43263608",
+  "title": "Severe fetal abdominal distension in antenatally diagnosed prune belly syndrome managed with massive intrapartum decompression to facilitate vaginal delivery.",
+  "doi": "10.1136/bcr-2026-276694",
+  "source": "PubMed",
+  "journal": "BMJ Case Rep",
+  "rank": "中科院医学4区(医学：内科4区) · IF 0.4",
+  "country": "Tamil Nadu",
+  "institution": "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER)",
+  "corr_author": "P S",
+  "corr_email": "sivaranjani645@gmail.com",
+  "summary": "- 研究目的：报道产前诊断的梅干腹综合征（PBS）胎儿因自发性膀胱破裂和大量尿性腹水导致严重腹胀时，采用超声引导产时胎儿腹部减压以促进阴道分娩的病例及个体化多学科管理经验。\n- 核心发现/数据：单绒毛膜双羊膜囊双胎妊娠中，一男胎产前诊断PBS并并发自发性膀胱破裂和大量尿性腹水；孕32周自然早产临产，因严重胎儿腹胀预计阻碍阴道分娩，行超声引导产时胎儿腹部减压，抽出4700 mL尿性腹水；尽管减压后仍有残余腹胀，最终成功阴道分娩。\n- 临床启示：当大量胎儿腹部膨胀是阴道分娩的主要机械性障碍时，个体化多学科规划和产时胎儿腹部减压可能促进阴道分娩。",
+  "abstract": "Prune belly syndrome (PBS) is a rare congenital disorder characterised by the triad of deficient abdominal wall musculature, urinary tract abnormalities and bilateral cryptorchidism. Massive fetal urinary ascites causing significant intrapartum obstruction is an uncommon presentation and presents a challenge in determining the optimal mode of delivery. We report a monochorionic diamniotic twin pregnancy in which one male fetus was antenatally diagnosed with PBS complicated by spontaneous bladder rupture and massive urinary ascites. The patient presented in spontaneous preterm labour at 32 weeks of gestation. In view of severe fetal abdominal distension anticipated to obstruct vaginal delivery, ultrasound-guided intrapartum decompression of the fetal abdomen was performed, resulting in aspiration of 4700 mL of urinary ascitic fluid. Despite residual abdominal distension following decompression, vaginal delivery was successfully achieved. This case highlights the importance of individualised multidisciplinary planning and demonstrates that intrapartum fetal abdominal decompression may facilitate vaginal delivery when massive fetal abdominal distension is the primary mechanical impediment."
  }
 ]
