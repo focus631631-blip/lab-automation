@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-09-16",
-  "pmid": "42747049",
-  "title": "A Value-Based Health Care Maternity Program and Perinatal Outcomes in Brazil.",
-  "doi": "10.1056/CAT.25.0119",
-  "source": "PubMed",
-  "journal": "NEJM Catal Innov Care Deliv",
-  "rank": "IF 4.4",
-  "country": "巴西",
-  "institution": "",
-  "corr_author": "Nicolela A",
-  "corr_email": "",
-  "summary": "- 研究目的：评估巴西私立医院中以价值",
-  "abstract": "The Brazilian private health sector is characterized by cesarean delivery rates approaching 88% and fragmented maternity care models, contributing to preventable perinatal complications and high health care costs. Value-based health care (VBHC) frameworks offer a structured approach to aligning care delivery with outcomes that matter to patients. The authors conducted a propensity score-matched cohort study using data from 5477 consecutive pregnancies delivered between January 2022 and March 2026 at Hospital and Maternity São Joaquim, Franca, São Paulo, Brazil. The matched analysis was restricted to 2022-2024 (N=3791), the period in which balanced 1:1 matching was achievable; later years are reported descriptively. To reduce selection bias, propensity score matching incorporated maternal age, multiple gestation, prior cesarean delivery, gestational age at first prenatal visit, gestational comorbidities, and year of delivery (area under the curve=0.770). Program participants were matched 1:1 to nonparticipants using nearest-neighbor matching with a caliper of 0.2 standard deviations of the logit of the propensity score, yielding 678 matched pairs. Primary outcomes included preterm birth rate (<37 weeks), early-term birth rate (37 0 days to 38 weeks 6 days), full-term delivery rate (≥39 weeks), and maternal ICU and NICU admissions. Secondary outcomes included mode of delivery, ED utilization, and direct medical costs. Reporting follows the Strengthening the Reporting of Observational Studies in Epidemiology guidelines. After matching, participants demonstrated significantly lower rates of preterm birth (6.0% vs. 12.4%; odds ratio 0.46, 95% confidence interval [CI], 0.31 to 0.68; P<0.001), higher rates of full-term delivery (58.8% vs. 52.2%; odds ratio 1.31, 95% CI, 1.06 to 1.63; P=0.016), and lower NICU admission rates (2.8% vs. 7.2%; odds ratio 0.37, 95% CI, 0.22 to 0.64; P<0.001). Maternal ICU admissions were also significantly reduced (0.3% vs. 2.2%; odds ratio 0.13, 95% CI, 0.03 to 0.58; P=0.004). Early-term births accounted for approximately 35% of deliveries in both groups (35.1% vs. 35.4%), unchanged by participation. The overall cesarean delivery rate remained high (82.4% vs. 87.6%; odds ratio 0.67, 95% CI, 0.49 to 0.90; P=0.010), with no significant difference in ED utilization after matching (P=0.097). Findings for preterm birth, full-term delivery, and both ICU outcomes were reproduced under inverse probability of treatment weighting. Across the 2023-2024 program period, mean direct cost per birth episode differed by R$2879 between participants (R$11,834) and nonparticipants (R$14,713), corresponding to an estimated total direct cost difference of R$4,764,830 across the 1655 participants delivering in that period; however, that population-level comparison is unadjusted and its difference was not demonstrable within matched pairs, where median per-episode costs were comparable. Notably, the study shows that participation in a coordinated, VBHC-oriented maternity program was independently associated with improved perinatal outcomes and reduced high-acuity health care utilization, even after accounting for selection bias. Strategies specifically targeting delivery mode decisions, intrapartum care organization, and early-term delivery remain essential for comprehensive VBHC implementation."
- },
- {
-  "date": "2026-09-16",
-  "pmid": "42745097",
-  "title": "Feasibility and procedural outcomes of ultrasound-guided brachiocephalic vein cannulation in neonates weighing less than 1,000 g: a prospective study.",
-  "doi": "10.1007/s00431-026-07425-0",
-  "source": "PubMed",
-  "journal": "Eur J Pediatr",
-  "rank": "中科院医学3区(儿科2区) · IF 2.9 · JCR Q1",
-  "country": "Naples",
-  "institution": "Department of Translational Medical Sciences",
-  "corr_author": "Grasso F",
-  "corr_email": "fiorentino.grasso89@gmail.com",
-  "summary": "- 研究目的：评估体重<1,000 g新生儿中超声引导下右头臂静脉置入非隧道式中心静脉导管的解剖可行性与操作结局。\n- 核心发现/数据：60例新生儿（中位体重865 g）右头臂静脉解剖可行性为100%，中位直径2.8 mm；<750 g组直径显著小于750–1,000 g组（2.6 mm vs 2.95 mm，p<0.001）。47例婴儿共完成52次置管，技术成功率100%，首针成功率76.9%，两体重组无显著差异（77.3% vs 76.7%，p=1.00），无即刻并发症（0/52）。\n- 临床启示：超声引导右头臂静脉置管在<1,000 g新生儿中解剖可行且安全，采用标准化“micro-access”方案可提供可重复的中心静脉通路。该技术尤其可能惠及微早产儿，但仍需更大样本评估长期结局。",
-  "abstract": "To evaluate the anatomical feasibility and procedural outcomes of ultrasound-guided right brachiocephalic vein cannulation for placing non-tunnelled centrally inserted central catheters in neonates weighing less than 1,000 g. This single-center, prospective observational study assessed right BCV diameter using high-frequency ultrasound (Phase 1), defining anatomical feasibility as a diameter ≥ 2.0 mm (suitable for a 2 French catheter). Subsequently, ultrasound-guided cannulation was evaluated using a standardized \"micro-access\" bundle (Phase 2), measuring technical success, first-pass rate, and immediate complications. Sixty neonates were enrolled (median weight, 865 g [interquartile interval, 620 to 970 g]). Anatomical feasibility was 100% (60/60); median diameter was 2.8 mm (interquartile interval, 2.6 to 3.0 mm). Right brachiocephalic vein diameter was significantly smaller in neonates weighing less than 750 g (n = 22) than in those weighing 750 to 1,000 g (n = 38) (median, 2.6 mm [interquartile interval, 2.4 to 2.7 mm] versus 2.95 mm [interquartile interval, 2.8 to 3.1 mm]; p < 0.001). Fifty-two catheterization procedures were performed in 47 infants. Technical success was 100% (52/52), with a first-pass success rate of 76.9% (40/52). No statistically significant difference in first-pass success was detected between the two weight groups (77.3% [17/22] in < 750 g versus 76.7% [23/30] in ≥ 750 g; p = 1.00). No immediate complications were observed (0/52). Ultrasound-guided right brachiocephalic vein cannulation is anatomically feasible and safe in neonates weighing less than 1,000 g, providing a reproducible central venous access pathway when performed with a standardized micro-access protocol. • Centrally inserted central catheters offer superior performance compared to peripherally inserted central catheters in infants, although clinical data regarding their placement in micro-preterm neonates remain limited. • The right brachiocephalic vein caliber consistently exceeds 2.0 mm in neonates weighing < 1,000 g, and a standardized \"micro-access\" bundle yields high technical success without immediate mechanical complications."
- },
- {
   "date": "2026-09-17",
   "pmid": "42747565",
   "title": "Botulinum toxin, progressive pneumoperitoneum and RTL closure for ventral hernias secondary to giant omphalocele in children: a 10-patient series.",
@@ -14998,5 +14968,35 @@
   "corr_email": "",
   "summary": "- 研究目的：评估术前血清胆汁酸比值对胆道闭锁（BA）的诊断价值，并评价整合纤维化、炎症及Kasai术后3个月黄疸清除情况的三层风险系统对术后3年自体肝生存（3y-NLS）的预后分层作用。\n- 核心发现/数据：单中心回顾性研究纳入60例BA患儿和60例胆汁淤积对照，采用UHPLC-MS/MS定量术前胆汁酸；GGT每升高100 IU/L的OR=1.688（P<0.001），并将逻辑回归筛选的独立预测因子构建列线图并行1,000次bootstrap内部校准。研究构建三层风险系统，采用Kaplan-Meier和Cox回归分析3y-NLS；摘要文本截断，胆汁酸比值及列线图的完整诊断效能数据未完全呈现。\n- 临床启示：术前胆汁酸比值联合GGT等指标可能辅助BA早期诊断，三层风险系统可能用于Kasai术后预后分层和个体化管理；但该探索性单中心回顾性研究结果尚需外部验证。",
   "abstract": "Early diagnosis of biliary atresia (BA) and prediction of post-Kasai outcomes remain challenging. This exploratory study evaluated the diagnostic utility of preoperative serum bile acid ratios for BA, and assessed a composite three-tier risk system for 3-year native liver survival (3y-NLS) after Kasai portoenterostomy (KPE). This single-center retrospective study enrolled 60 BA infants and 60 cholestatic controls. Preoperative bile acids were quantified by ultra-high-performance liquid chromatography-tandem mass spectrometry (UHPLC-MS/MS). Independent diagnostic predictors identified by logistic regression were incorporated into a nomogram with 1,000 bootstrap internal calibration. A three-tier risk system integrating fibrosis, inflammation, and jaundice clearance at 3 months post-KPE (3m-JC) was constructed. 3y-NLS was analyzed by Kaplan-Meier and Cox regression. Gamma-glutamyl transferase (GGT) [odds ratio (OR) =1.688 per 100 IU/L, P<0.001] and log The nomogram [log"
+ },
+ {
+  "date": "2027-01-02",
+  "pmid": "43266501",
+  "title": "Bacteriological Profile and Antimicrobial Susceptibility Patterns of Ear Discharge Isolates at a Tertiary Care Hospital in Mogadishu, Somalia: A Six-Year Retrospective Study (2020-2025).",
+  "doi": "10.2147/IDR.S648926",
+  "source": "PubMed",
+  "journal": "Infect Drug Resist",
+  "rank": "中科院医学3区(药学3区/传染病学4区) · IF 3.2 · JCR Q2",
+  "country": "Somalia",
+  "institution": "Department of Clinical Microbiology Laboratory",
+  "corr_author": "Mohamud SM",
+  "corr_email": "",
+  "summary": "- 研究目的：调查索马里摩加迪沙一家三级医院耳分泌物分离菌的细菌学谱及抗菌药物敏感性模式。\n- 核心发现/数据：608份耳分泌物标本中，467份（76.8%）细菌培养阳性，71份（11.7%）真菌生长，70份（11.5%）无生长；排除1株肠球菌后分析466株细菌，其中革兰阴性菌374株（80.3%）、革兰阳性菌92株（19.7%）。主要分离菌为假单胞菌属（40.8%），革兰阴性菌尤其假单胞菌属占主导，并存在显著抗菌药物耐药；部分抗菌药仍保持较高体外活性，但受检测分母不一及缺乏临床结局数据限制，需谨慎解读。\n- 临床启示：应强调依据培养结果选择抗菌药物、加强抗菌药物管理，并在索马里持续开展抗菌药物耐药监测。",
+  "abstract": "Long-term surveillance data on bacterial isolates and antimicrobial resistance (AMR) in ear discharge specimens remain limited in Somalia. This study investigated the bacteriological profile and antimicrobial susceptibility patterns of ear discharge isolates at a tertiary hospital in Mogadishu. This retrospective laboratory-based study analyzed ear discharge specimens submitted for bacterial culture and antimicrobial susceptibility testing at Mogadishu Somali Türkiye Recep Tayyip Erdoğan Training and Research Hospital from January 2020 to December 2025. Bacterial identification was performed using conventional microbiological methods. Antimicrobial susceptibility was assessed using Kirby-Bauer disk diffusion and MIC gradient diffusion according to CLSI M100, 30 Of 608 specimens, 467 (76.8%) yielded bacterial growth, 71 (11.7%) fungal growth, and 70 (11.5%) no growth. After excluding one Enterococcus spp. isolate, 466 bacterial isolates were analyzed, comprising 374 (80.3%) Gram-negative and 92 (19.7%) Gram-positive bacteria. The predominant isolates were Pseudomonas spp. (40.8%),  Gram-negative bacteria, particularly Pseudomonas spp. predominated, with substantial antimicrobial resistance. Although several antibiotics retained high in vitro activity, findings should be interpreted cautiously given variable testing denominators and unavailable clinical outcome data. These findings emphasize culture-guided antimicrobial selection, antimicrobial stewardship, and continuous AMR surveillance in Somalia."
+ },
+ {
+  "date": "2027-01-02",
+  "pmid": "43265827",
+  "title": "A Homozygous SMAD3 Splice-Altering Variant in a Neonate With Severe Congenital Cardiovascular Malformations: A Third Family and a Review of Biallelic Phenotypes in Transforming Growth Factor-β Pathway Genes.",
+  "doi": "10.1111/cge.70301",
+  "source": "PubMed",
+  "journal": "Clin Genet",
+  "rank": "中科院医学3区(遗传学3区) · IF 2.1 · JCR Q3",
+  "country": "土耳其",
+  "institution": "Acibadem Altunizade Hospital",
+  "corr_author": "Yeşilyurt A",
+  "corr_email": "",
+  "summary": "- 研究目的：报道一例伴严重先天性心血管畸形的纯合SMAD3剪接变异新生儿，并系统回顾TGF-β通路基因双等位变异相关表型。\n- 核心发现/数据：患儿为近亲婚配父母所生女性新生儿，产前发现B型主动脉弓中断和膜周部室间隔缺损，生后见Gerbode缺损、腭裂、小颌/下颌后缩、严重肌张力低下和膝内翻，术后仍于生后52天死亡。患儿为SMAD3 c.207-11C>A纯合变异，父母均为杂合携带者，未检出22q11.2缺失；minigene试验提示该变异产生新的外显子2受体上游AG位点并主要使用该位点，预测p.(Pro68_Arg69insSerProGly)，但被归类为意义未明变异且未行蛋白功能评估。系统综述共识别SMAD3双等位变异3个家系（含本例）、TGFBR1 1个家系、TGFB3 2例和SMAD6 6例。\n- 临床启示：对近亲婚配或严重先心伴多发畸形的新生儿，应考虑TGF-β通路基因双等位变异的可能，尤其是SMAD3，并需结合家系验证和功能实验判断意义未明变异。SMAD3相关表型向先天性心血管畸形的扩展目前仍属假说，需更多家系和功能研究证实。",
+  "abstract": "Heterozygous SMAD3 variants cause Loeys-Dietz syndrome type 3, whereas biallelic variants have been reported in only two families. We describe a female neonate of first-cousin parents with interrupted aortic arch type B and a perimembranous ventricular septal defect detected prenatally, and a Gerbode defect, cleft palate, micrognathia, retrognathia, profound hypotonia, and genu varum after birth; she died on postnatal day 52 despite surgery. She was homozygous for the SMAD3 c.207-11C>A variant. Both parents were heterozygous for the variant, and parental exomes showed no other shared candidate variant. A recurrent 22q11.2 deletion was not detected by chromosomal microarray. The substitution creates a new AG dinucleotide upstream of the exon 2 acceptor, and a minigene assay showed predominant use of this site, predicting p.(Pro68_Arg69insSerProGly) in the Mad homology 1 domain. The variant was classified as a variant of uncertain significance; protein function was not assessed, and hypomorphic or altered-function effects remain possible. A systematic review identified biallelic variants in SMAD3 (three families, including ours), TGFBR1 (one family), TGFB3 (two patients), and SMAD6 (six patients). Extension of the SMAD3-related spectrum toward congenital cardiovascular malformation remains a hypothesis requiring additional families and functional studies."
  }
 ]
